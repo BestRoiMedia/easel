@@ -1,0 +1,740 @@
+{
+ "id": "hair.volume_styles",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "803ca087734571f7",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "afro_front",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.02
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/afro_front.png",
+       "sha": "921fec3f682b6ff5",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "braids_side",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.354
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/braids_side.png",
+       "sha": "7a778266441e181c",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "spiky_wind",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_LOCAL, TANGENT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.119
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/spiky_wind.png",
+       "sha": "a7af093f82785952",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "ponytail_elder",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_LOCAL, TANGENT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "no palette colour named hair covers the head",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/ponytail_elder.png",
+       "sha": "dfd8902e8f7b81e1",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:13:57"
+    },
+    {
+     "auto": "PASS",
+     "body": "803ca087734571f7",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "afro_front",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.02
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/afro_front.png",
+       "sha": "921fec3f682b6ff5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "braids_side",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.354
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/braids_side.png",
+       "sha": "7a778266441e181c",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "spiky_wind",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.119
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/spiky_wind.png",
+       "sha": "a7af093f82785952",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "ponytail_elder",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no palette colour named hair covers the head",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/ponytail_elder.png",
+       "sha": "dfd8902e8f7b81e1",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:16:38"
+    },
+    {
+     "auto": "PASS",
+     "body": "6bbc8f9526c9ef1a",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "afro_front",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.015
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/afro_front.png",
+       "sha": "9ccd199d2fbdac27",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "braids_side",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.279
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/braids_side.png",
+       "sha": "3f8adc13ceb0660b",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "spiky_wind",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.119
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/spiky_wind.png",
+       "sha": "61b33a7f2dfef631",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "ponytail_elder",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no palette colour named hair covers the head",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/ponytail_elder.png",
+       "sha": "4f589dbc0b180d8c",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:19:06"
+    },
+    {
+     "auto": "PASS",
+     "body": "6bbc8f9526c9ef1a",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "afro_front",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.015
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/afro_front.png",
+       "sha": "9ccd199d2fbdac27",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "braids_side",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.279
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/braids_side.png",
+       "sha": "3f8adc13ceb0660b",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "spiky_wind",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "0 long thin hair pieces",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {
+          "count": 0,
+          "thin_share": 0.119
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/spiky_wind.png",
+       "sha": "61b33a7f2dfef631",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "ponytail_elder",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no palette colour named hair covers the head",
+         "gate": "benchmark.hair_ribbon",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "hair.volume_styles/eval/1.0.0/ponytail_elder.png",
+       "sha": "4f589dbc0b180d8c",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:24:09"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": {
+      "detail": "reported: ['HAIR_NO_CLEARANCE']",
+      "gate": "engine_codes",
+      "measured": {
+       "codes": [
+        "CROSS_HARSH",
+        "FILLS_DOUBLE_OUTLINE",
+        "FILLS_SEAM",
+        "FILLS_SLIVER",
+        "FILLS_UNCOVERED",
+        "HAIR_DETACHED_LOCK",
+        "HAIR_NO_CLEARANCE",
+        "LIGHT_CROSS_FORM",
+        "LINE_NO_HIERARCHY",
+        "MATERIAL_FLAT",
+        "NEAR_MISS",
+        "SILHOUETTE_LOCAL"
+       ]
+      },
+      "status": "FAIL"
+     },
+     "confirmed": true,
+     "good": {
+      "detail": "none of the named codes reported",
+      "gate": "engine_codes",
+      "measured": {
+       "codes": [
+        "CROSS_HARSH",
+        "FILLS_DOUBLE_OUTLINE",
+        "FILLS_SEAM",
+        "FILLS_SLIVER",
+        "FILLS_UNCOVERED",
+        "LIGHT_CROSS_FORM",
+        "LINE_NO_HIERARCHY",
+        "MATERIAL_FLAT",
+        "NEAR_MISS",
+        "SILHOUETTE_CONTRAST",
+        "SILHOUETTE_LOCAL"
+       ]
+      },
+      "status": "PASS"
+     },
+     "id": "helmet_hair",
+     "note": ""
+    },
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "ribbon_hair",
+     "note": "even 14 flyaways measured 0 long thin pieces: engine strands taper and root, so this recipe does not reproduce ribbons; the pair is rendered and judged by looking"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "6bbc8f9526c9ef1a",
+     "name": "default",
+     "params": {
+      "style": "bob"
+     },
+     "png": "regress/1.0.0/default.png",
+     "sha": "90d6a9acc20b7d26"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

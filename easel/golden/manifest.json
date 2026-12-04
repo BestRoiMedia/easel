@@ -1,0 +1,528 @@
+{
+ "version": 1,
+ "hash_method": "sha1 of np.round(render.composite(state, frame) * 255).astype(uint8).tobytes(), first 16 hex: identical to the canvas_hash of easel.py replay",
+ "environment": {
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "shapely": "2.2.0",
+  "scikit-image": "0.26.0",
+  "pillow": "13.0.0",
+  "geos": "3.14.1",
+  "resvg": "0.49.0"
+ },
+ "pinned_notes": "resvg rasterises vector layers; shapely/GEOS build every vector shape; numpy composites and rounds; scipy, scikit-image and pillow are recorded for completeness",
+ "docs": [
+  {
+   "name": "poker",
+   "ops": [
+    "examples/poker/poker.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "a5cf3193727ad00086a6430e508c9ea3c506022e"
+   ],
+   "canvas": {
+    "w": 100,
+    "h": 210,
+    "ppu": 3,
+    "seed": 4
+   },
+   "canvas_source": "ops header",
+   "png": "examples/poker/poker@2x.png",
+   "engine_level": 1,
+   "ops_applied": 10,
+   "hashes": {
+    "canvas": "c32af449b435cf09"
+   }
+  },
+  {
+   "name": "lantern",
+   "ops": [
+    "examples/lantern/lantern.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "e77b641f869dc608d6833e301450d3c16c8183b3"
+   ],
+   "canvas": {
+    "w": 240,
+    "h": 280,
+    "ppu": 2,
+    "seed": 7
+   },
+   "canvas_source": "ops header",
+   "png": "examples/lantern/lantern@2x.png",
+   "engine_level": 1,
+   "ops_applied": 79,
+   "hashes": {
+    "canvas": "bdafaec84ef3185a",
+    "frame:1": "c73a855c9855c7ff",
+    "frame:2": "a099bd8c64e88680",
+    "frame:3": "a5e772b8014c4b12"
+   }
+  },
+  {
+   "name": "kai",
+   "ops": [
+    "examples/kai/kai.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "1df476cb2b6db716c2914d67afa63bd4177391e6"
+   ],
+   "canvas": {
+    "w": 320,
+    "h": 420,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "ops header",
+   "png": "examples/kai/kai@2x.png",
+   "engine_level": 1,
+   "ops_applied": 54,
+   "hashes": {
+    "canvas": "ff58831638fc0027"
+   }
+  },
+  {
+   "name": "ghost",
+   "ops": [
+    "examples/ghost/ghost.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "ecdb83bcd88819009acf624b772b2d041d0ee133"
+   ],
+   "canvas": {
+    "w": 240,
+    "h": 280,
+    "ppu": 2,
+    "seed": 13
+   },
+   "canvas_source": "original meta.json; replay at this canvas equals examples/ghost/ghost@2x.png pixel-exact",
+   "png": "examples/ghost/ghost@2x.png",
+   "engine_level": 1,
+   "ops_applied": 35,
+   "hashes": {
+    "canvas": "f8e98d179207b24b"
+   }
+  },
+  {
+   "name": "kai_anime",
+   "ops": [
+    "examples/kai/kai_anime.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "a8ec7967c84d1f202c28841f1a3f71b7909ffd74"
+   ],
+   "canvas": {
+    "w": 320,
+    "h": 420,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "canvas from kai_anime@2x.png dimensions; seed 31 assumed (every kai document); PNG not pixel-exact (older engine, bg layer not in log)",
+   "png": "examples/kai/kai_anime@2x.png",
+   "engine_level": 1,
+   "ops_applied": 55,
+   "hashes": {
+    "canvas": "6e3e48065f312bdd"
+   }
+  },
+  {
+   "name": "kai_anime_v2",
+   "ops": [
+    "examples/kai/kai_anime_v2.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "f7a8503b808b476a5acdb97f6fc8b50691055e1b"
+   ],
+   "canvas": {
+    "w": 320,
+    "h": 420,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "canvas from kai_anime_v2@2x.png dimensions; seed 31 assumed; PNG not pixel-exact",
+   "png": "examples/kai/kai_anime_v2@2x.png",
+   "engine_level": 1,
+   "ops_applied": 58,
+   "hashes": {
+    "canvas": "0ac509c081e8b722"
+   }
+  },
+  {
+   "name": "kai_anime_v3",
+   "ops": [
+    "examples/kai/kai_anime_v3.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "833f8af1d5d7d13c9e6d73d895a5f65d0a2a250f"
+   ],
+   "canvas": {
+    "w": 320,
+    "h": 420,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "canvas from kai_anime_v3@2x.png dimensions; seed 31 assumed; PNG not pixel-exact",
+   "png": "examples/kai/kai_anime_v3@2x.png",
+   "engine_level": 1,
+   "ops_applied": 58,
+   "hashes": {
+    "canvas": "0bfdeb5dd00d95df"
+   }
+  },
+  {
+   "name": "kai_anime_v4",
+   "ops": [
+    "examples/kai/kai_anime_v4.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "2794901bfcb2eb735c07e532b34b680e04ebf770"
+   ],
+   "canvas": {
+    "w": 320,
+    "h": 420,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "canvas from kai_anime_v4@2x.png dimensions; seed 31 assumed; PNG not pixel-exact (bg_present layer not in log)",
+   "png": "examples/kai/kai_anime_v4@2x.png",
+   "engine_level": 1,
+   "ops_applied": 60,
+   "hashes": {
+    "canvas": "c705cbdbf02835a4"
+   }
+  },
+  {
+   "name": "kai_anime_v5",
+   "ops": [
+    "examples/kai/kai_anime_v5.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "7cfecf8b7ebc3bc0e51ef3b90ec55d2ef510d627"
+   ],
+   "canvas": {
+    "w": 400,
+    "h": 460,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "replay at this canvas equals kai_anime_v5@2x.png pixel-exact",
+   "png": "examples/kai/kai_anime_v5@2x.png",
+   "engine_level": 1,
+   "ops_applied": 92,
+   "hashes": {
+    "canvas": "2612bd602c38c770"
+   }
+  },
+  {
+   "name": "kai_anime_v6",
+   "ops": [
+    "examples/kai/kai_anime_v6.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "cc23b3762ddea21ec8395d42e0efa54012078f17"
+   ],
+   "canvas": {
+    "w": 400,
+    "h": 460,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "replay at this canvas equals kai_anime_v6@2x.png pixel-exact",
+   "png": "examples/kai/kai_anime_v6@2x.png",
+   "engine_level": 1,
+   "ops_applied": 96,
+   "hashes": {
+    "canvas": "445e994f09526c9f"
+   }
+  },
+  {
+   "name": "kai_anime_v7",
+   "ops": [
+    "examples/kai/kai_anime_v7.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "03f9299cb56f6e48043993bc8ad635f33b63edfd"
+   ],
+   "canvas": {
+    "w": 400,
+    "h": 460,
+    "ppu": 2,
+    "seed": 31
+   },
+   "canvas_source": "replay at this canvas equals kai_anime_v7@2x.png pixel-exact (the audit's 320x420 canvas was wrong)",
+   "png": "examples/kai/kai_anime_v7@2x.png",
+   "engine_level": 1,
+   "ops_applied": 96,
+   "hashes": {
+    "canvas": "8131d6ecaa2f6020"
+   }
+  },
+  {
+   "name": "vesna_v1",
+   "ops": [
+    "examples/vesna/vesna_v1.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "67017ba3d89673f1b76ab7b35520493d9350b325"
+   ],
+   "canvas": {
+    "w": 320,
+    "h": 520,
+    "ppu": 2,
+    "seed": 1
+   },
+   "canvas_source": "replay at this canvas equals vesna_v1@2x.png pixel-exact; the hash does not depend on the seed for this log",
+   "png": "examples/vesna/vesna_v1@2x.png",
+   "engine_level": 1,
+   "ops_applied": 77,
+   "hashes": {
+    "canvas": "e58c49d22d046db0"
+   }
+  },
+  {
+   "name": "vesna_portrait_v1",
+   "ops": [
+    "examples/vesna/vesna_portrait_v1.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "53587ccc292515f28394f9d29802a5bb4375a305"
+   ],
+   "canvas": {
+    "w": 400,
+    "h": 300,
+    "ppu": 2,
+    "seed": 1
+   },
+   "canvas_source": "replay at this canvas equals vesna_portrait_v1@2x.png pixel-exact",
+   "png": "examples/vesna/vesna_portrait_v1@2x.png",
+   "engine_level": 1,
+   "ops_applied": 205,
+   "hashes": {
+    "canvas": "ff22b87e3049885d"
+   }
+  },
+  {
+   "name": "vesna_authored_v1",
+   "ops": [
+    "examples/vesna/vesna_authored_v1.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "ed06083f636cbb562c211744e17145a12768b9d1"
+   ],
+   "canvas": {
+    "w": 720,
+    "h": 900,
+    "ppu": 2,
+    "seed": 1
+   },
+   "canvas_source": "canvas width from the log's 720-wide sky and PNG dimensions (1080x1350 = 0.75 scale at ppu 2); seed not recoverable, default 1 used; 99% of PNG pixels equal",
+   "png": "examples/vesna/vesna_authored_v1.png",
+   "engine_level": 1,
+   "ops_applied": 325,
+   "hashes": {
+    "canvas": "5284fe7a2e6a39fd"
+   }
+  },
+  {
+   "name": "vesna_portrait_front",
+   "ops": [
+    "examples/vesna/portrait/vesna_front.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "088dd39c920a6df2b2b4376e6bd561bb753bbab4"
+   ],
+   "canvas": {
+    "w": 800,
+    "h": 1000,
+    "ppu": 2,
+    "seed": 3
+   },
+   "canvas_source": "original meta.json (/private/tmp/portrait); replay equals vesna_front.png pixel-exact",
+   "png": "examples/vesna/portrait/vesna_front.png",
+   "engine_level": 1,
+   "ops_applied": 4,
+   "hashes": {
+    "canvas": "894fb26930e671aa"
+   }
+  },
+  {
+   "name": "vesna_portrait_3q_left",
+   "ops": [
+    "examples/vesna/portrait/vesna_3q_left.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "a446471c077041aab5f2aa4661b80da70632cceb"
+   ],
+   "canvas": {
+    "w": 800,
+    "h": 1000,
+    "ppu": 2,
+    "seed": 3
+   },
+   "canvas_source": "original meta.json; replay equals vesna_3q_left.png pixel-exact",
+   "png": "examples/vesna/portrait/vesna_3q_left.png",
+   "engine_level": 1,
+   "ops_applied": 4,
+   "hashes": {
+    "canvas": "e6a565f055188185"
+   }
+  },
+  {
+   "name": "vesna_portrait_near_profile_60",
+   "ops": [
+    "examples/vesna/portrait/vesna_near_profile_60.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "f4d39885151fb73a7291e1f4792ce07f44242524"
+   ],
+   "canvas": {
+    "w": 800,
+    "h": 1000,
+    "ppu": 2,
+    "seed": 3
+   },
+   "canvas_source": "original meta.json; replay equals vesna_near_profile_60.png pixel-exact",
+   "png": "examples/vesna/portrait/vesna_near_profile_60.png",
+   "engine_level": 1,
+   "ops_applied": 4,
+   "hashes": {
+    "canvas": "f454e08c4603c313"
+   }
+  },
+  {
+   "name": "vesna_portrait_hero_3q_right",
+   "ops": [
+    "examples/vesna/portrait/vesna_hero_3q_right.ops.jsonl"
+   ],
+   "ops_sha1": [
+    "0780b255ede4cadc9daf69e4546cb86e7fa4c1e0"
+   ],
+   "canvas": {
+    "w": 800,
+    "h": 1000,
+    "ppu": 2,
+    "seed": 3
+   },
+   "canvas_source": "original meta.json; replay equals vesna_hero_3q_right.png pixel-exact",
+   "png": "examples/vesna/portrait/vesna_hero_3q_right.png",
+   "engine_level": 1,
+   "ops_applied": 4,
+   "hashes": {
+    "canvas": "5951d781a93c5744"
+   }
+  },
+  {
+   "name": "template_fam",
+   "ops": [
+    "examples/templates/fam.jsonl"
+   ],
+   "ops_sha1": [
+    "19a6d1079d5abe58a0d7e9a85ce2ec0f42e80c7a"
+   ],
+   "canvas": {
+    "w": 600,
+    "h": 280,
+    "ppu": 2,
+    "seed": 1
+   },
+   "canvas_source": "original meta.json (/private/tmp/families/fam.easel)",
+   "png": null,
+   "engine_level": 1,
+   "ops_applied": 18,
+   "hashes": {
+    "canvas": "6ebf7684ca0a8e4f"
+   }
+  },
+  {
+   "name": "template_scene",
+   "ops": [
+    "examples/templates/scene.jsonl"
+   ],
+   "ops_sha1": [
+    "c0758f95b3ed74f871bb40d45c67eba9854704d4"
+   ],
+   "canvas": {
+    "w": 400,
+    "h": 280,
+    "ppu": 2,
+    "seed": 1
+   },
+   "canvas_source": "original meta.json (/private/tmp/families/scene.easel)",
+   "png": null,
+   "engine_level": 1,
+   "ops_applied": 10,
+   "hashes": {
+    "canvas": "c7340f2413e0923a"
+   }
+  },
+  {
+   "name": "lantern_process_v1",
+   "ops": [
+    "examples/lantern/process_v1/01_setup_lines.jsonl",
+    "examples/lantern/process_v1/02_fix_lines.jsonl",
+    "examples/lantern/process_v1/03_flats.jsonl",
+    "examples/lantern/process_v1/04_paint.jsonl",
+    "examples/lantern/process_v1/05_fix_paint.jsonl",
+    "examples/lantern/process_v1/06_light_fix.jsonl",
+    "examples/lantern/process_v1/07_rivets.jsonl",
+    "examples/lantern/process_v1/08_smooth_glows.jsonl",
+    "examples/lantern/process_v1/10_band.jsonl",
+    "examples/lantern/process_v1/11_flame_anim.jsonl"
+   ],
+   "ops_sha1": [
+    "4227019e12415352adf762bad6bfd94831cee999",
+    "97ea6d741e4bf7e92220686aef46b479ab1446c1",
+    "655aaa3df8646adcfb410337d2343b1d201702c2",
+    "c9c276d7f99ade9920a58220b9fa6ef84d42f954",
+    "0de7d2ed0faecfc14252e47a66d072c4be4d0fab",
+    "c544907201446606687f8678a65f156079084009",
+    "bd324ba17ac29a853be73b32dbb2bb32bfc48969",
+    "a95ce3285cfc600147534caa1c486a19e412731a",
+    "8534e7e3e3482e8b1f1d77cdfe7aed356084f877",
+    "68d7ed1decf61ddb3a6b4c269e5827cdff01123a"
+   ],
+   "canvas": {
+    "w": 240,
+    "h": 280,
+    "ppu": 2,
+    "seed": 7
+   },
+   "canvas_source": "lantern canvas (README and the lantern ops header); the numbered fragments concatenated in order replay PASS",
+   "png": null,
+   "engine_level": 1,
+   "ops_applied": 83,
+   "hashes": {
+    "canvas": "e4d9b6bc2003ab2c",
+    "frame:1": "86e912fd477f69bc",
+    "frame:2": "87af54ea1d29fb78",
+    "frame:3": "c64a9b1b9fdd75ca"
+   }
+  }
+ ],
+ "excluded": [
+  {
+   "path": "examples/kai/bg_present.jsonl",
+   "reason": "an add-on background fragment appended to the kai variant logs by variants.sh; not a document of its own"
+  },
+  {
+   "path": "examples/lantern/process/01_lines_flats.jsonl",
+   "reason": "numbered process fragments of lantern; concatenated they fail ('seed point lands outside every closed region') because ins_handle was inserted at an op position that is not recorded"
+  },
+  {
+   "path": "examples/lantern/process/02_paint.jsonl",
+   "reason": "numbered process fragments of lantern; concatenated they fail ('seed point lands outside every closed region') because ins_handle was inserted at an op position that is not recorded"
+  },
+  {
+   "path": "examples/lantern/process/03_fix.jsonl",
+   "reason": "numbered process fragments of lantern; concatenated they fail ('seed point lands outside every closed region') because ins_handle was inserted at an op position that is not recorded"
+  },
+  {
+   "path": "examples/lantern/process/04_flame.jsonl",
+   "reason": "numbered process fragments of lantern; concatenated they fail ('seed point lands outside every closed region') because ins_handle was inserted at an op position that is not recorded"
+  },
+  {
+   "path": "examples/lantern/process/ins_handle.jsonl",
+   "reason": "numbered process fragments of lantern; concatenated they fail ('seed point lands outside every closed region') because ins_handle was inserted at an op position that is not recorded"
+  }
+ ]
+}

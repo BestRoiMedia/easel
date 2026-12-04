@@ -1,0 +1,79 @@
+{
+ "pen_brush": 1,
+ "name": "Pencil",
+ "mode": "stamp",
+ "size": 2.2,
+ "size_effector": {
+  "min": 0.1,
+  "pressure": [
+   [
+    0,
+    0.1
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "opacity": 0.75,
+ "opacity_effector": {
+  "min": 0.3,
+  "pressure": [
+   [
+    0,
+    0.2
+   ],
+   [
+    0.6,
+    0.8
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "interval": 0.3,
+ "tips": [
+  {
+   "type": "polygon",
+   "points": [
+    [
+     -0.5,
+     -0.2
+    ],
+    [
+     0.1,
+     -0.5
+    ],
+    [
+     0.5,
+     0.1
+    ],
+    [
+     -0.1,
+     0.5
+    ]
+   ]
+  },
+  {
+   "type": "ellipse"
+  }
+ ],
+ "tip_order": "random",
+ "rotation": {
+  "follow": false,
+  "jitter": 180
+ },
+ "texture": {
+  "density": 0.35,
+  "scale": 0.8,
+  "stress": 0.6
+ },
+ "taper": {
+  "in": 3,
+  "out": 4,
+  "unit": "units"
+ }
+}

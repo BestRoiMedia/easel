@@ -1,0 +1,61 @@
+{
+ "easel_brief": 1,
+ "title": "Vesna on the rooftop at last light",
+ "request": "Vesna at dusk above the city, a quiet head-and-shoulders portrait. She has just decided not to go back.",
+ "subjects": [
+  {
+   "id": "vesna", "entity": "v", "kind": "character", "name": "Vesna",
+   "description": "young woman with long dark magenta hair lifting in the evening wind",
+   "identifying_features": ["long dark magenta hair", "emerald green eyes", "winged upper lash on the outer corner", "gold chain with a kite-shaped emerald pendant"],
+   "age": "young_adult", "sex": "f",
+   "build": {"value": "slim", "origin": "ai", "binding": "choice"},
+   "costume": ["one-shoulder midnight navy dress with a gold edge", "pale shawl fallen off one arm"],
+   "personality": ["reserved", "wistful", "proud"],
+   "action": {"value": "standing still, the head turned back over one shoulder", "origin": "ai", "binding": "choice", "explore": ["a hand at the pendant"]},
+   "expression": "wistful", "gaze": "back toward the viewer, not quite meeting the eye",
+   "focal": ["eyes", "pendant"]
+  }
+ ],
+ "story": {
+  "moment": "the second after she decides not to go back",
+  "emotional_start": "attached", "emotional_end": "resolved and lonely", "central_character": "vesna"
+ },
+ "mood": {"value": "affection", "origin": "ai", "binding": "choice", "why": "longing for what she is leaving: emotion_palettes affection, unrequited love case", "explore": ["sadness"]},
+ "environment": {
+  "place": "a rooftop above a city of small lit windows",
+  "setting_tags": ["urban"],
+  "time_of_day": "dusk", "season": {"value": "autumn", "origin": "ai", "binding": "choice"},
+  "atmosphere": {"value": "cooling air, the last warm band of light going down behind the blocks", "origin": "ai", "binding": "choice"},
+  "weather": {"value": "wind", "origin": "ai", "binding": "choice", "why": "a light lift in the hair, not a gale"}
+ },
+ "camera": {
+  "height": "eye", "angle": "eye_level", "viewpoint": "three_quarter", "shot": "MCU",
+  "framing": {"value": "head high and off-centre right, shoulders cut by the frame, skyline low behind her", "origin": "ai", "binding": "choice"}
+ },
+ "output": {"w": 800, "h": 600, "ppu": 2.0, "target_px": 1600, "use": "portrait illustration", "formats": ["png"]},
+ "lighting": {
+  "key": {"value": "the last sky glow, low and behind her on the left", "origin": "ai", "binding": "choice"}, "direction": {"value": "behind, left", "origin": "ai", "binding": "choice"},
+  "quality": "soft", "temperature": "warm",
+  "intent": {"value": "her face in gentle shadow, warmth at the edges of the hair; the eyes are the coolest brightest thing", "origin": "ai", "binding": "choice"}
+ },
+ "colour": {
+  "intent": "rose and violet dusk, magenta hair close to the sky, emerald as the single cool accent",
+  "saturation": {"value": "balanced", "origin": "ai", "binding": "choice"},
+  "key_colours": ["dark magenta", "navy", "emerald", "gold"]
+ },
+ "treatment": {
+  "idiom": "anime",
+  "realism": {"value": 0.3, "origin": "ai", "binding": "choice"}, "exaggeration": {"value": 0.25, "origin": "ai", "binding": "choice"}, "simplification": {"value": 0.45, "origin": "ai", "binding": "choice"}
+ },
+ "requirements": [
+  {"text": "emerald pendant on a gold chain", "entity": "v.pendant", "attr": "pendant", "source": "Mitch, Vesna character"},
+  {"text": "one-shoulder dark dress with a gold edge", "entity": "v.dress", "attr": "dress", "source": "Mitch, Vesna character"}
+ ],
+ "prohibitions": [
+  {"text": "do not change the hair to a bright pink", "entity": "v.hair", "attrs": ["hair.colour"], "match": ["pink hair"], "source": "Mitch, Vesna character"},
+  {"text": "no smile", "entity": "v.mouth", "match": ["smile", "smiling", "grin"], "source": "request: quiet portrait"}
+ ],
+ "goals": {"likeness": 4, "mood": 3, "detail": 2, "readability": 1},
+ "goals_origin": "given",
+ "corrections": []
+}

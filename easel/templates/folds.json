@@ -1,0 +1,464 @@
+{
+ "id": "folds",
+ "kind": "folds",
+ "source_spec": "TEMPLATES/costumes_props_effects_scenes.md (+ templates_measure/props marks)",
+ "provenance_rule": "a value is MEASURED when its dict carries mean/sd/n with provenance 'measured...'; bare numbers and [lo, hi] ranges are book/estimated (cites in 'source'/'provenance')",
+ "data": {
+  "template": "fold_engine",
+  "families": [
+   "fold_v",
+   "pull",
+   "twist",
+   "gather",
+   "pile",
+   "drape"
+  ],
+  "fold_v": {
+   "trigger_deg": 160,
+   "bands": [
+    {
+     "theta": [
+      130,
+      160
+     ],
+     "n": 1,
+     "open_deg": [
+      50,
+      60
+     ],
+     "arm": [
+      0.2,
+      0.25
+     ],
+     "weight": "inner*1.0"
+    },
+    {
+     "theta": [
+      100,
+      130
+     ],
+     "n": [
+      1,
+      2
+     ],
+     "open_deg": [
+      40,
+      50
+     ],
+     "arm": [
+      0.25,
+      0.35
+     ],
+     "weight": "inner*1.15"
+    },
+    {
+     "theta": [
+      0,
+      100
+     ],
+     "n": [
+      2,
+      3
+     ],
+     "open_deg": [
+      35,
+      45
+     ],
+     "arm": [
+      0.3,
+      0.4
+     ],
+     "weight": "outer*0.9"
+    }
+   ],
+   "thickness_step_if_thick_ge": 0.6,
+   "provenance": "estimated; family rules book [C] p30-31,p34"
+  },
+  "pull_pairs": [
+   [
+    "neck",
+    "armpit_X",
+    "armpit"
+   ],
+   [
+    "sh_X",
+    "el_X",
+    "el_X"
+   ],
+   [
+    "armpit_X",
+    "el_X",
+    "el_X"
+   ],
+   [
+    "wr_X",
+    "el_X",
+    0.8
+   ],
+   [
+    "waist",
+    "chest_peak_X",
+    "chest_peak_X"
+   ],
+   [
+    "crotch",
+    "kn_X",
+    "kn_X"
+   ],
+   [
+    "buttock_X",
+    "kn_X",
+    "kn_X"
+   ]
+  ],
+  "pull": {
+   "activate_deg": 20,
+   "count": [
+    1,
+    3
+   ],
+   "stop_t": [
+    0.7,
+    0.85
+   ],
+   "weight": "detail",
+   "source": "book [C] p34"
+  },
+  "twist": {
+   "yaw_deg": 15,
+   "lines": [
+    2,
+    4
+   ],
+   "cross_centre_deg": 45,
+   "source": "book [C] p35"
+  },
+  "checks": {
+   "FOLD_SIDE": "FAIL",
+   "FOLD_WEIGHT": "WARN",
+   "PULL_OVERSHOOT_hu": 0.05,
+   "HEM_UNIFORM_cv": 0.08
+  },
+  "fold_count_by_theta": {
+   "130-160": {
+    "mean": 1,
+    "sd": 0.0,
+    "n": 3,
+    "min": 1,
+    "max": 1,
+    "provenance": "measured(n=3) DATA/costumes"
+   },
+   "100-130": {
+    "mean": 1.8,
+    "sd": 0.447,
+    "n": 5,
+    "min": 1,
+    "max": 2,
+    "provenance": "measured(n=5) DATA/costumes"
+   },
+   "<100": {
+    "mean": 2.278,
+    "sd": 0.669,
+    "n": 18,
+    "min": 1,
+    "max": 4,
+    "provenance": "measured(n=18) DATA/costumes"
+   },
+   "max": 4
+  },
+  "pull_off_axis_deg": {
+   "mean": 12.786,
+   "sd": 6.278,
+   "n": 14,
+   "min": 5,
+   "max": 30,
+   "provenance": "measured(n=14) DATA/costumes"
+  },
+  "pleats": {
+   "open_face": {
+    "value": 0.37,
+    "n": 1,
+    "provenance": "measured-weak(n=1); book rule 1/3"
+   },
+   "fan_deg": {
+    "mean": 65,
+    "sd": 7.071,
+    "n": 2,
+    "min": 60,
+    "max": 70,
+    "provenance": "measured(n=2) DATA/costumes"
+   }
+  },
+  "cloth": {
+   "_doc": "cloth behaviour by material. stiff/thick from TEMPLATES material table where listed. Book rows: NOTES_costumes_weapons A3 + DATA/costumes folds.json material_behaviour_book. Numeric pipe/depth values are estimated artistic defaults.",
+   "silk": {
+    "stiff": 0.2,
+    "thick": 0.1,
+    "pipe_n": [
+     9,
+     12
+    ],
+    "pipe_depth": 0.05,
+    "pipe_width": 0.82,
+    "sharp": 0.35,
+    "curve": 0.9,
+    "medium_n": 0.9,
+    "small_n": 1.0,
+    "gather_n": 9,
+    "highlight": "crest",
+    "hl_alpha": 0.85,
+    "hl_width": 0.16,
+    "shadow_alpha": 0.85,
+    "step": false,
+    "line": "detail",
+    "valley_len": 0.75,
+    "prov": "estimated counts; silk/satin long curved folds, narrow high-contrast crest (NOTES A3 general; TEMPLATES material table satin row)"
+   },
+   "sheer": {
+    "stiff": 0.1,
+    "thick": 0.05,
+    "pipe_n": [
+     11,
+     15
+    ],
+    "pipe_depth": 0.03,
+    "pipe_width": 0.65,
+    "sharp": 0.8,
+    "curve": 0.25,
+    "medium_n": 1.2,
+    "small_n": 1.4,
+    "gather_n": 11,
+    "highlight": "none",
+    "hl_alpha": 0.0,
+    "hl_width": 0.0,
+    "shadow_alpha": 0.6,
+    "step": false,
+    "line": "detail",
+    "valley_len": 0.85,
+    "prov": "chiffon: many fine sharp folds, hangs straight ([C] p86/p87 via NOTES A3); counts estimated"
+   },
+   "cotton": {
+    "stiff": 0.3,
+    "thick": 0.2,
+    "pipe_n": [
+     7,
+     9
+    ],
+    "pipe_depth": 0.06,
+    "pipe_width": 0.75,
+    "sharp": 0.65,
+    "curve": 0.4,
+    "medium_n": 0.8,
+    "small_n": 0.9,
+    "gather_n": 7,
+    "highlight": "matte",
+    "hl_alpha": 0.3,
+    "hl_width": 0.42,
+    "shadow_alpha": 0.75,
+    "step": false,
+    "line": "detail",
+    "valley_len": 0.65,
+    "prov": "shirt cotton: sharp smaller folds ([C] p50-51); counts estimated"
+   },
+   "linen": {
+    "stiff": 0.42,
+    "thick": 0.25,
+    "pipe_n": [
+     6,
+     8
+    ],
+    "pipe_depth": 0.07,
+    "pipe_width": 0.72,
+    "sharp": 0.85,
+    "curve": 0.2,
+    "medium_n": 1.0,
+    "small_n": 1.2,
+    "gather_n": 6,
+    "highlight": "matte",
+    "hl_alpha": 0.22,
+    "hl_width": 0.4,
+    "shadow_alpha": 0.8,
+    "step": false,
+    "line": "detail",
+    "valley_len": 0.6,
+    "crumple": 0.5,
+    "prov": "general: crisp, angular, creases hold (books silent on linen; between cotton and twill, estimated)"
+   },
+   "twill": {
+    "stiff": 0.6,
+    "thick": 0.3,
+    "pipe_n": [
+     5,
+     7
+    ],
+    "pipe_depth": 0.05,
+    "pipe_width": 0.68,
+    "sharp": 0.9,
+    "curve": 0.1,
+    "medium_n": 0.5,
+    "small_n": 0.5,
+    "gather_n": 5,
+    "highlight": "none",
+    "hl_alpha": 0.1,
+    "hl_width": 0.3,
+    "shadow_alpha": 0.8,
+    "step": false,
+    "line": "detail",
+    "valley_len": 0.55,
+    "prov": "stiffer than shirt, folds straight ([C] p42 via TEMPLATES table)"
+   },
+   "knit": {
+    "stiff": 0.35,
+    "thick": 0.5,
+    "pipe_n": [
+     5,
+     7
+    ],
+    "pipe_depth": 0.05,
+    "pipe_width": 0.85,
+    "sharp": 0.15,
+    "curve": 0.5,
+    "medium_n": 0.6,
+    "small_n": 0.6,
+    "gather_n": 6,
+    "highlight": "none",
+    "hl_alpha": 0.0,
+    "hl_width": 0.0,
+    "shadow_alpha": 0.7,
+    "step": false,
+    "line": "detail_soft",
+    "valley_len": 0.55,
+    "prov": "polo/knit soft rounded folds ([C] p48, p52-53 via NOTES A3)"
+   },
+   "wool": {
+    "stiff": 0.7,
+    "thick": 0.8,
+    "pipe_n": [
+     4,
+     5
+    ],
+    "pipe_depth": 0.12,
+    "pipe_width": 0.95,
+    "sharp": 0.25,
+    "curve": 0.3,
+    "medium_n": 0.35,
+    "small_n": 0.15,
+    "gather_n": 3,
+    "highlight": "none",
+    "hl_alpha": 0.0,
+    "hl_width": 0.0,
+    "shadow_alpha": 0.9,
+    "step": true,
+    "line": "inner",
+    "valley_len": 0.7,
+    "prov": "coat/blazer few thick folds, thickness step ([C] p46-47, p88-89; TEMPLATES table)"
+   },
+   "leather": {
+    "stiff": 0.8,
+    "thick": 0.7,
+    "pipe_n": [
+     3,
+     4
+    ],
+    "pipe_depth": 0.08,
+    "pipe_width": 0.9,
+    "sharp": 0.4,
+    "curve": 0.2,
+    "medium_n": 0.3,
+    "small_n": 0.2,
+    "gather_n": 2,
+    "highlight": "streak",
+    "hl_alpha": 0.65,
+    "hl_width": 0.22,
+    "shadow_alpha": 0.85,
+    "step": true,
+    "line": "inner",
+    "valley_len": 0.5,
+    "creases": true,
+    "prov": "general: thick springy, broad ridges, 2-3 stacked creases at bends, soft elongated streak (NOTES A3 general; TEMPLATES table)"
+   },
+   "stiff": {
+    "stiff": 0.9,
+    "thick": 0.6,
+    "pipe_n": [
+     3,
+     4
+    ],
+    "pipe_depth": 0.04,
+    "pipe_width": 0.7,
+    "sharp": 0.95,
+    "curve": 0.05,
+    "medium_n": 0.2,
+    "small_n": 0.2,
+    "gather_n": 2,
+    "highlight": "none",
+    "hl_alpha": 0.0,
+    "hl_width": 0.0,
+    "shadow_alpha": 0.85,
+    "step": true,
+    "line": "inner",
+    "valley_len": 0.45,
+    "prov": "estimated: heavy starched/stiff fabric holds few straight folds (extrapolated from twill row [C] p42)"
+   },
+   "metal": {
+    "stiff": 1.0,
+    "thick": 1.0,
+    "pipe_n": [
+     0,
+     0
+    ],
+    "pipe_depth": 0.0,
+    "pipe_width": 0.5,
+    "sharp": 1.0,
+    "curve": 0.0,
+    "medium_n": 0.0,
+    "small_n": 0.0,
+    "gather_n": 0,
+    "highlight": "none",
+    "hl_alpha": 0.0,
+    "hl_width": 0.0,
+    "shadow_alpha": 0.0,
+    "step": false,
+    "line": "inner",
+    "valley_len": 0.0,
+    "prov": "metal plate does not fold (TEMPLATES table)"
+   }
+  },
+  "drapery_styles": {
+   "_doc": "simplification by style: which fold ranks are kept (NOTES_inking_effects_horror per-material simplification; DATA/speed SPD-R02 select, do not complete). density multiplies medium/small counts. Numbers estimated.",
+   "graphic": {
+    "ranks": [
+     "large"
+    ],
+    "density": 0.55,
+    "highlight": false,
+    "line_mul": 1.15
+   },
+   "anime": {
+    "ranks": [
+     "large",
+     "medium"
+    ],
+    "density": 0.85,
+    "highlight": true,
+    "line_mul": 1.0
+   },
+   "painted": {
+    "ranks": [
+     "large",
+     "medium",
+     "small"
+    ],
+    "density": 1.0,
+    "highlight": true,
+    "line_mul": 0.9
+   }
+  },
+  "drapery_hem_bow": {
+   "distance_hu": 12.0,
+   "eye_below_neck_hu": 0.4,
+   "max_pitch_deg": 24.0,
+   "provenance": "estimated: a viewer about 1.7 figure heights away at chest height; hem ellipse rule TEMPLATES step 5 (hems follow cross() ellipses)"
+  }
+ }
+}

@@ -1,0 +1,973 @@
+{
+ "id": "props",
+ "kind": "props",
+ "source_spec": "TEMPLATES/costumes_props_effects_scenes.md (+ templates_measure/props marks)",
+ "provenance_rule": "a value is MEASURED when its dict carries mean/sd/n with provenance 'measured...'; bare numbers and [lo, hi] ranges are book/estimated (cites in 'source'/'provenance')",
+ "data": {
+  "template": "prop_axis",
+  "axis": "t:0=butt..1=tip",
+  "band_at_every_boundary": true,
+  "hand": {
+   "L_hu": [
+    0.75,
+    0.8
+   ],
+   "W_over_L": 0.42,
+   "grip_diam_L": [
+    0.22,
+    0.42
+   ],
+   "grip_diam_fail_L": [
+    0.15,
+    0.55
+   ],
+   "grip_len_per_hand_W": 1.1,
+   "seat_tol_L": 0.12,
+   "sword_forearm_deg": [
+    70,
+    120
+   ]
+  },
+  "types": {
+   "sword": {
+    "total_hu": [
+     3.5,
+     4.5
+    ],
+    "hilt_frac": {
+     "mean": 0.226,
+     "sd": 0.044,
+     "min": 0.161,
+     "max": 0.294,
+     "n": 8,
+     "provenance": "measured(n=8) [W] p8-10"
+    },
+    "grip_frac": {
+     "mean": 0.142,
+     "sd": 0.035,
+     "min": 0.084,
+     "max": 0.189,
+     "n": 8,
+     "provenance": "measured(n=8) [W] p8-10"
+    },
+    "guard_span_frac": {
+     "mean": 0.101,
+     "sd": 0.019,
+     "min": 0.076,
+     "max": 0.133,
+     "n": 8,
+     "provenance": "measured(n=8) [W] p8-10"
+    },
+    "fantasy": {
+     "hilt_frac": {
+      "mean": 0.397,
+      "sd": 0.109,
+      "n": 6
+     },
+     "guard_span_frac": {
+      "mean": 0.212,
+      "sd": 0.024,
+      "n": 6
+     },
+     "provenance": "measured(n=6) [W] p128"
+    },
+    "bevel": 0.28,
+    "fuller": [
+     0.08,
+     0.6
+    ]
+   },
+   "dagger": {
+    "total_hu": [
+     1.2,
+     1.8
+    ],
+    "grip_hu": [
+     0.45,
+     0.55
+    ],
+    "blade_frac": [
+     0.55,
+     0.65
+    ],
+    "guard_span_frac": [
+     0.15,
+     0.25
+    ]
+   },
+   "greatsword": {
+    "total_hu": [
+     5.0,
+     6.5
+    ],
+    "grip_W": [
+     2.5,
+     3.0
+    ],
+    "blade_frac": [
+     0.7,
+     0.75
+    ]
+   },
+   "axe": {
+    "total_hu": [
+     2.5,
+     3.5
+    ],
+    "grip_zone": [
+     0.0,
+     0.4
+    ],
+    "head_zone": [
+     0.8,
+     1.0
+    ],
+    "head_h_frac": [
+     0.2,
+     0.3
+    ]
+   },
+   "spear": {
+    "total_hu": [
+     7,
+     10
+    ],
+    "hand_gap_hu": [
+     1.5,
+     2.5
+    ],
+    "head_frac": {
+     "mean": 0.244,
+     "sd": 0.067,
+     "min": 0.153,
+     "max": 0.359,
+     "n": 7,
+     "provenance": "measured(n=7) [W] p22"
+    },
+    "collar_frac": 0.04,
+    "butt_frac": 0.03
+   },
+   "staff": {
+    "total_body": [
+     1.0,
+     1.15
+    ],
+    "ornament": [
+     "ribbon",
+     "tassel"
+    ],
+    "source": "[W] p137-139"
+   },
+   "bow": {
+    "total_body": [
+     0.8,
+     1.1
+    ],
+    "riser_t": [
+     0.45,
+     0.5
+    ],
+    "limb_taper": [
+     1.0,
+     0.4
+    ]
+   },
+   "pistol": {
+    "total_L": 1.0,
+    "grip_h_L": 0.55
+   },
+   "long_gun": {
+    "total_hu": [
+     4,
+     5
+    ]
+   },
+   "lantern": {
+    "body_h_hu": [
+     0.9,
+     1.3
+    ],
+    "w_over_h": [
+     0.55,
+     0.7
+    ],
+    "glass_frac": [
+     0.55,
+     0.65
+    ],
+    "cap_frac": [
+     0.15,
+     0.2
+    ],
+    "base_frac": [
+     0.12,
+     0.15
+    ]
+   },
+   "candlestick": {
+    "total_hu": [
+     0.6,
+     1.2
+    ],
+    "stem_over_base": [
+     0.15,
+     0.25
+    ],
+    "pan_over_base": [
+     0.5,
+     0.7
+    ],
+    "candle_frac": [
+     0.4,
+     0.6
+    ],
+    "flame_over_candle": [
+     0.15,
+     0.25
+    ]
+   },
+   "book": {
+    "h_hu": [
+     0.6,
+     1.0
+    ],
+    "w_over_h": [
+     0.7,
+     0.75
+    ],
+    "spine_over_w": [
+     0.12,
+     0.25
+    ],
+    "overhang_over_h": [
+     0.02,
+     0.04
+    ]
+   },
+   "tool": {
+    "total_hu": [
+     2,
+     5
+    ],
+    "grip_zone": [
+     0.0,
+     0.5
+    ],
+    "head_frac": [
+     0.15,
+     0.25
+    ]
+   }
+  },
+  "scabbard_bands": [
+   1,
+   2.5,
+   1
+  ],
+  "motif_sizes": [
+   1.0,
+   0.55,
+   0.3
+  ],
+  "mass_hierarchy_min": 1.6,
+  "hole_min_frac_width": 0.08,
+  "small_size": {
+   "px": [
+    32,
+    96
+   ],
+   "width_mult": [
+    1.3,
+    1.8
+   ],
+   "hold_angle_deg": [
+    20,
+    45
+   ]
+  },
+  "motion": {
+   "head_lag_frames": [
+    1,
+    2
+   ],
+   "chain_lag_per_link": 0.5
+  },
+  "provenance_default": "general unless tagged",
+  "checks": [
+   "GRIP_DIAMETER",
+   "GRIP_LENGTH",
+   "GRIP_SEAT",
+   "GRIP_THROUGH",
+   "PROP_READ",
+   "PROP_MIN_WIDTH",
+   "EDGE_HIGHLIGHT_READ",
+   "PROP_MERGE",
+   "WEAPON_EDGE_ON",
+   "MASS_HIERARCHY",
+   "DIVISION_EQUAL",
+   "ORNAMENT_ON_EDGE"
+  ],
+  "distributions": {
+   "ancient_swords_7_16": {
+    "n_items": 67,
+    "n_parsed": 51,
+    "elongation_len_over_maxwidth": {
+     "n": 67,
+     "mean": 8.099,
+     "sd": 3.552,
+     "median": 7.526,
+     "p10": 4.281,
+     "p90": 13.007
+    },
+    "blade_frac": {
+     "n": 51,
+     "mean": 0.696,
+     "sd": 0.103,
+     "median": 0.7,
+     "p10": 0.55,
+     "p90": 0.825
+    },
+    "hilt_frac_incl_pommel": {
+     "n": 51,
+     "mean": 0.174,
+     "sd": 0.094,
+     "median": 0.175,
+     "p10": 0.025,
+     "p90": 0.3
+    },
+    "guard_len_frac": {
+     "n": 51,
+     "mean": 0.13,
+     "sd": 0.081,
+     "median": 0.1,
+     "p10": 0.075,
+     "p90": 0.225
+    },
+    "guard_width_over_len": {
+     "n": 51,
+     "mean": 0.151,
+     "sd": 0.053,
+     "median": 0.141,
+     "p10": 0.089,
+     "p90": 0.232
+    },
+    "blade_width_over_len": {
+     "n": 51,
+     "mean": 0.055,
+     "sd": 0.028,
+     "median": 0.049,
+     "p10": 0.028,
+     "p90": 0.085
+    },
+    "guard_width_over_blade_width": {
+     "n": 51,
+     "mean": 3.281,
+     "sd": 1.682,
+     "median": 2.944,
+     "p10": 1.583,
+     "p90": 5.568
+    }
+   },
+   "ancient_knives_17_19": {
+    "n_items": 22,
+    "n_parsed": 13,
+    "elongation_len_over_maxwidth": {
+     "n": 22,
+     "mean": 5.596,
+     "sd": 2.058,
+     "median": 5.601,
+     "p10": 3.146,
+     "p90": 8.036
+    },
+    "blade_frac": {
+     "n": 13,
+     "mean": 0.71,
+     "sd": 0.163,
+     "median": 0.725,
+     "p10": 0.53,
+     "p90": 0.895
+    },
+    "hilt_frac_incl_pommel": {
+     "n": 13,
+     "mean": 0.162,
+     "sd": 0.146,
+     "median": 0.125,
+     "p10": 0.005,
+     "p90": 0.365
+    },
+    "guard_len_frac": {
+     "n": 13,
+     "mean": 0.129,
+     "sd": 0.09,
+     "median": 0.1,
+     "p10": 0.055,
+     "p90": 0.285
+    },
+    "guard_width_over_len": {
+     "n": 13,
+     "mean": 0.198,
+     "sd": 0.073,
+     "median": 0.166,
+     "p10": 0.125,
+     "p90": 0.307
+    },
+    "blade_width_over_len": {
+     "n": 13,
+     "mean": 0.104,
+     "sd": 0.056,
+     "median": 0.083,
+     "p10": 0.057,
+     "p90": 0.166
+    },
+    "guard_width_over_blade_width": {
+     "n": 13,
+     "mean": 2.332,
+     "sd": 1.56,
+     "median": 1.614,
+     "p10": 1.371,
+     "p90": 5.08
+    }
+   },
+   "modern_knives_49_52": {
+    "n_items": 23,
+    "n_parsed": 13,
+    "elongation_len_over_maxwidth": {
+     "n": 23,
+     "mean": 4.351,
+     "sd": 1.462,
+     "median": 3.92,
+     "p10": 2.817,
+     "p90": 6.304
+    },
+    "blade_frac": {
+     "n": 13,
+     "mean": 0.606,
+     "sd": 0.118,
+     "median": 0.575,
+     "p10": 0.48,
+     "p90": 0.8
+    },
+    "hilt_frac_incl_pommel": {
+     "n": 13,
+     "mean": 0.252,
+     "sd": 0.128,
+     "median": 0.25,
+     "p10": 0.085,
+     "p90": 0.42
+    },
+    "guard_len_frac": {
+     "n": 13,
+     "mean": 0.142,
+     "sd": 0.07,
+     "median": 0.1,
+     "p10": 0.08,
+     "p90": 0.265
+    },
+    "guard_width_over_len": {
+     "n": 13,
+     "mean": 0.262,
+     "sd": 0.072,
+     "median": 0.263,
+     "p10": 0.175,
+     "p90": 0.358
+    },
+    "blade_width_over_len": {
+     "n": 13,
+     "mean": 0.132,
+     "sd": 0.079,
+     "median": 0.139,
+     "p10": 0.027,
+     "p90": 0.245
+    },
+    "guard_width_over_blade_width": {
+     "n": 13,
+     "mean": 3.525,
+     "sd": 3.782,
+     "median": 1.877,
+     "p10": 1.386,
+     "p90": 8.59
+    }
+   },
+   "fantasy_blades_125_134": {
+    "n_items": 63,
+    "n_parsed": 55,
+    "elongation_len_over_maxwidth": {
+     "n": 63,
+     "mean": 4.421,
+     "sd": 1.034,
+     "median": 4.257,
+     "p10": 3.166,
+     "p90": 5.836
+    },
+    "blade_frac": {
+     "n": 55,
+     "mean": 0.645,
+     "sd": 0.08,
+     "median": 0.65,
+     "p10": 0.575,
+     "p90": 0.715
+    },
+    "hilt_frac_incl_pommel": {
+     "n": 55,
+     "mean": 0.222,
+     "sd": 0.082,
+     "median": 0.225,
+     "p10": 0.11,
+     "p90": 0.315
+    },
+    "guard_len_frac": {
+     "n": 55,
+     "mean": 0.132,
+     "sd": 0.058,
+     "median": 0.1,
+     "p10": 0.075,
+     "p90": 0.2
+    },
+    "guard_width_over_len": {
+     "n": 55,
+     "mean": 0.236,
+     "sd": 0.054,
+     "median": 0.24,
+     "p10": 0.163,
+     "p90": 0.313
+    },
+    "blade_width_over_len": {
+     "n": 55,
+     "mean": 0.091,
+     "sd": 0.032,
+     "median": 0.092,
+     "p10": 0.052,
+     "p90": 0.128
+    },
+    "guard_width_over_blade_width": {
+     "n": 55,
+     "mean": 2.884,
+     "sd": 1.168,
+     "median": 2.543,
+     "p10": 1.828,
+     "p90": 4.21
+    }
+   },
+   "ancient_polearms_20_22": {
+    "n_items": 13,
+    "n_parsed": 12,
+    "elongation_len_over_maxwidth": {
+     "n": 13,
+     "mean": 10.734,
+     "sd": 8.218,
+     "median": 6.953,
+     "p10": 5.129,
+     "p90": 19.3
+    },
+    "head_frac": {
+     "n": 12,
+     "mean": 0.323,
+     "sd": 0.116,
+     "median": 0.338,
+     "p10": 0.155,
+     "p90": 0.448
+    },
+    "shaft_frac": {
+     "n": 12,
+     "mean": 0.677,
+     "sd": 0.116,
+     "median": 0.663,
+     "p10": 0.552,
+     "p90": 0.845
+    },
+    "butt_frac": {
+     "n": 12,
+     "mean": 0.0,
+     "sd": 0.0,
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.0
+    },
+    "shaft_width_over_len": {
+     "n": 12,
+     "mean": 0.021,
+     "sd": 0.004,
+     "median": 0.022,
+     "p10": 0.017,
+     "p90": 0.026
+    },
+    "head_width_over_shaft_width": {
+     "n": 12,
+     "mean": 6.227,
+     "sd": 2.247,
+     "median": 6.035,
+     "p10": 3.172,
+     "p90": 8.597
+    }
+   },
+   "ancient_axes_maces_23_27": {
+    "n_items": 31,
+    "n_parsed": 31,
+    "elongation_len_over_maxwidth": {
+     "n": 31,
+     "mean": 6.233,
+     "sd": 3.952,
+     "median": 5.237,
+     "p10": 2.686,
+     "p90": 10.536
+    },
+    "head_frac": {
+     "n": 31,
+     "mean": 0.283,
+     "sd": 0.127,
+     "median": 0.25,
+     "p10": 0.15,
+     "p90": 0.525
+    },
+    "shaft_frac": {
+     "n": 31,
+     "mean": 0.639,
+     "sd": 0.146,
+     "median": 0.675,
+     "p10": 0.45,
+     "p90": 0.8
+    },
+    "butt_frac": {
+     "n": 31,
+     "mean": 0.078,
+     "sd": 0.128,
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.3
+    },
+    "shaft_width_over_len": {
+     "n": 31,
+     "mean": 0.039,
+     "sd": 0.015,
+     "median": 0.036,
+     "p10": 0.024,
+     "p90": 0.062
+    },
+    "head_width_over_shaft_width": {
+     "n": 31,
+     "mean": 6.462,
+     "sd": 4.226,
+     "median": 5.08,
+     "p10": 2.68,
+     "p90": 9.87
+    }
+   },
+   "fantasy_axes_polearms_135_138": {
+    "n_items": 19,
+    "n_parsed": 18,
+    "elongation_len_over_maxwidth": {
+     "n": 19,
+     "mean": 8.235,
+     "sd": 5.894,
+     "median": 7.153,
+     "p10": 2.676,
+     "p90": 13.957
+    },
+    "head_frac": {
+     "n": 18,
+     "mean": 0.382,
+     "sd": 0.154,
+     "median": 0.4,
+     "p10": 0.235,
+     "p90": 0.545
+    },
+    "shaft_frac": {
+     "n": 18,
+     "mean": 0.478,
+     "sd": 0.114,
+     "median": 0.5,
+     "p10": 0.325,
+     "p90": 0.608
+    },
+    "butt_frac": {
+     "n": 18,
+     "mean": 0.14,
+     "sd": 0.174,
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.365
+    },
+    "shaft_width_over_len": {
+     "n": 18,
+     "mean": 0.041,
+     "sd": 0.048,
+     "median": 0.022,
+     "p10": 0.009,
+     "p90": 0.09
+    },
+    "head_width_over_shaft_width": {
+     "n": 18,
+     "mean": 9.021,
+     "sd": 10.95,
+     "median": 5.755,
+     "p10": 2.067,
+     "p90": 13.982
+    }
+   },
+   "magic_staves_140_143": {
+    "n_items": 23,
+    "n_parsed": 23,
+    "elongation_len_over_maxwidth": {
+     "n": 23,
+     "mean": 6.716,
+     "sd": 2.665,
+     "median": 6.048,
+     "p10": 3.704,
+     "p90": 9.986
+    },
+    "head_frac": {
+     "n": 23,
+     "mean": 0.292,
+     "sd": 0.116,
+     "median": 0.275,
+     "p10": 0.18,
+     "p90": 0.395
+    },
+    "shaft_frac": {
+     "n": 23,
+     "mean": 0.691,
+     "sd": 0.123,
+     "median": 0.7,
+     "p10": 0.52,
+     "p90": 0.8
+    },
+    "butt_frac": {
+     "n": 23,
+     "mean": 0.016,
+     "sd": 0.049,
+     "median": 0.0,
+     "p10": 0.0,
+     "p90": 0.06
+    },
+    "shaft_width_over_len": {
+     "n": 23,
+     "mean": 0.022,
+     "sd": 0.007,
+     "median": 0.02,
+     "p10": 0.015,
+     "p90": 0.032
+    },
+    "head_width_over_shaft_width": {
+     "n": 23,
+     "mean": 8.093,
+     "sd": 2.915,
+     "median": 8.35,
+     "p10": 3.836,
+     "p90": 11.772
+    }
+   },
+   "guns_45_62": {
+    "n_items": 57,
+    "n_parsed": 13,
+    "elongation_len_over_maxwidth": {
+     "n": 57,
+     "mean": 4.304,
+     "sd": 1.583,
+     "median": 3.823,
+     "p10": 2.775,
+     "p90": 6.766
+    }
+   },
+   "scifi_guns_144_149": {
+    "n_items": 13,
+    "n_parsed": 0,
+    "elongation_len_over_maxwidth": {
+     "n": 13,
+     "mean": 3.562,
+     "sd": 0.614,
+     "median": 3.476,
+     "p10": 2.774,
+     "p90": 4.321
+    }
+   }
+  },
+  "type_groups": {
+   "sword": "ancient_swords_7_16",
+   "sword/fantasy": "fantasy_blades_125_134",
+   "dagger": "ancient_knives_17_19",
+   "dagger/modern": "modern_knives_49_52",
+   "spear": "ancient_polearms_20_22",
+   "spear/fantasy": "fantasy_axes_polearms_135_138",
+   "axe": "ancient_axes_maces_23_27",
+   "axe/fantasy": "fantasy_axes_polearms_135_138",
+   "staff/magic": "magic_staves_140_143"
+  },
+  "distribution_note": "352 weapons profiled automatically (DATA/weapons/weapon_parts.json); medians feed construct_prop, p10-p90 is the allowed band",
+  "grips_source": "estimated (n=11, see hand.json)",
+  "prop3d": {
+   "source": "real-world furniture and vehicle sizes are estimated general knowledge (metres), no book data; adjust per project",
+   "types": {
+    "table": {
+     "w": 1.6,
+     "d": 0.85,
+     "h": 0.76,
+     "top_t": 0.045,
+     "leg": 0.075,
+     "apron": 0.09,
+     "size_range_h": [
+      0.6,
+      1.0
+     ]
+    },
+    "chair": {
+     "seat": 0.45,
+     "seat_h": 0.46,
+     "back_h": 0.92,
+     "leg": 0.045,
+     "slats": 3,
+     "size_range_h": [
+      0.75,
+      1.15
+     ]
+    },
+    "stool": {
+     "r": 0.17,
+     "h": 0.5,
+     "leg": 0.03,
+     "size_range_h": [
+      0.35,
+      0.85
+     ]
+    },
+    "chest": {
+     "w": 0.95,
+     "d": 0.5,
+     "h": 0.5,
+     "t": 0.03,
+     "lid_h": 0.16,
+     "open": 0,
+     "size_range_h": [
+      0.3,
+      0.9
+     ]
+    },
+    "cabinet": {
+     "w": 0.85,
+     "d": 0.42,
+     "h": 0.9,
+     "t": 0.022,
+     "drawers": 3,
+     "open": [],
+     "size_range_h": [
+      0.5,
+      1.4
+     ]
+    },
+    "bookshelf": {
+     "w": 1.0,
+     "d": 0.3,
+     "h": 1.9,
+     "t": 0.024,
+     "shelves": 4,
+     "size_range_h": [
+      0.8,
+      2.4
+     ]
+    },
+    "mug": {
+     "r": 0.042,
+     "h": 0.095,
+     "wall": 0.005,
+     "size_range_h": [
+      0.06,
+      0.18
+     ]
+    },
+    "vase": {
+     "r": 0.09,
+     "h": 0.32,
+     "wall": 0.006,
+     "size_range_h": [
+      0.15,
+      0.8
+     ]
+    },
+    "lantern": {
+     "w": 0.14,
+     "h": 0.26,
+     "size_range_h": [
+      0.12,
+      0.6
+     ]
+    },
+    "hammer": {
+     "len": 0.34,
+     "r": 0.016,
+     "head": [
+      0.12,
+      0.03
+     ],
+     "size_range_h": [
+      0.1,
+      0.7
+     ]
+    },
+    "sword": {
+     "len": 0.95,
+     "size_range_h": [
+      0.5,
+      1.5
+     ]
+    },
+    "axe": {
+     "len": 0.75,
+     "size_range_h": [
+      0.4,
+      1.3
+     ]
+    },
+    "cart": {
+     "w": 1.2,
+     "len": 2.2,
+     "h": 0.65,
+     "wheel_r": 0.42,
+     "size_range_h": [
+      0.6,
+      1.5
+     ]
+    },
+    "car": {
+     "len": 4.2,
+     "w": 1.75,
+     "h": 1.42,
+     "wheel_r": 0.32,
+     "size_range_h": [
+      1.1,
+      2.2
+     ]
+    }
+   },
+   "door": {
+    "w": 0.95,
+    "h": 2.05,
+    "leaf_t": 0.045,
+    "casing": 0.08,
+    "source": "estimated real interior door; opening clearance 2.05 m height"
+   },
+   "window": {
+    "w": 1.1,
+    "h": 1.25,
+    "sill": 0.92,
+    "frame": 0.05,
+    "muntin": 0.018,
+    "source": "estimated"
+   },
+   "stairs": {
+    "rise": 0.18,
+    "run": 0.27,
+    "source": "estimated domestic stair rise and run"
+   },
+   "colours": {
+    "book0": "#6c3a2a",
+    "book1": "#2f4a6a",
+    "book2": "#7a6a3a",
+    "book3": "#3a5a4a",
+    "leather": "#5a3a2a",
+    "skin": "#d8a37c",
+    "glassdark": "#3a3f4a",
+    "car": "#7a2a2a"
+   },
+   "colours_source": "estimated"
+  }
+ }
+}

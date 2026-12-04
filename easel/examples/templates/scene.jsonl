@@ -1,0 +1,10 @@
+{"op":"palette","colors":{"ink":"#1d1830","wall":{"base":"#5a5068","shadow":"#3a3346"},"floor":"#2f2a38","win":"#9fb6d8","ghost":"#e6f3ff","white":"#ffffff","glass":"#f3d27a"}}
+{"op":"construct_scene","kind":"room","name":"room","camera":"eye","points":1}
+{"op":"construct_scene","kind":"values","name":"vals"}
+{"op":"construct_scene","kind":"focal","name":"focal"}
+{"op":"layer","name":"bg","kind":"vector"}
+{"op":"shape","layer":"bg","id":"wall","shape":{"type":"rect","xywh":[0,0,400,280]},"fill":"wall","line":null}
+{"op":"shape","layer":"bg","id":"window","shape":{"type":"rect","xywh":[236,52,44,66]},"fill":"win","line":null}
+{"op":"construct_horror","type":"ghost","name":"g","layer":"ghost","shape":{"type":"blob","points":[[250,70],[262,78],[264,96],[258,112],[250,118],[242,112],[236,96],[238,78]]},"color":"ghost"}
+{"op":"construct_horror","type":"eye_glow","name":"eg","at":[90,180],"head_w":40,"color":"white","glow":"glass"}
+{"op":"construct_horror","type":"room","name":"rm","center":[250,100]}

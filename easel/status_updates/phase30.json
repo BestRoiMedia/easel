@@ -1,0 +1,76 @@
+{
+ "updates": [
+  {
+   "section": 25,
+   "text": "Pencil, graphite, charcoal, ink, marker, pastel, chalk, gouache, watercolor, and oil.",
+   "status": "partial",
+   "evidence": "all ten media plus variants and tools in media.py; one still life each in examples/media, read at 1x/2x/4x close-up. Close-ups show weaknesses: pastel soft/airbrushed, oil lacks fine bristle detail, dry-media grain worm-like at 4x"
+  },
+  {
+   "section": 25,
+   "text": "Brush-tip shape, spacing, rotation, and bristles.",
+   "status": "partial",
+   "evidence": "raster: round/flat/filbert/chisel, aspect, angle/follow, angle_jitter, spacing, bristles (test chisel_tip_angle_sets_line_weight, follow_tip_keeps_width_any_direction). Vector pen brushes not in this phase"
+  },
+  {
+   "section": 25,
+   "text": "Pigment loading, dilution, pickup, and deposition.",
+   "status": "done",
+   "evidence": "load, dilution, reach, pickup, deposition; measured: dilution and load change density, load extends stroke reach, run-out along a stroke (tests dilution_lightens_wash, load_extends_stroke_reach, runout_along_stroke)"
+  },
+  {
+   "section": 25,
+   "text": "Opaque and translucent layering.",
+   "status": "done",
+   "evidence": "watercolour/marker add absorbance (glaze_yellow_blue_goes_green_darker, watercolour_cannot_lighten_dark); gouache and oil opaque over dark, diluted gouache translucent"
+  },
+  {
+   "section": 25,
+   "text": "Wet and dry interactions.",
+   "status": "done",
+   "evidence": "per-layer wet state in L.media survives snapshots; wet-in-wet edge width 17 units vs 1.5 wet-on-dry (wet_in_wet_bleeds_softer_than_wet_on_dry), dry-brush on tooth, drying by strokes and explicit dry"
+  },
+  {
+   "section": 25,
+   "text": "Watercolor pooling, granulation, and blooms.",
+   "status": "done",
+   "evidence": "pooled edge, gravity tilt, granulation in valleys, backrun bloom conserves mass 0.0001 relative (bloom_conserves_pigment), planted leaky bloom caught"
+  },
+  {
+   "section": 25,
+   "text": "Gouache coverage and opaque corrections.",
+   "status": "done",
+   "evidence": "gouache_corrects_dark; lights over darks in examples/media/gouache"
+  },
+  {
+   "section": 25,
+   "text": "Paper and canvas interaction.",
+   "status": "done",
+   "evidence": "spectral surfaces (cartridge cold_press hot_press rough laid canvas); deposit correlates with tooth on 3 surfaces at 2 ppu; ground op lays paper"
+  },
+  {
+   "section": 25,
+   "text": "Blending, smudging, lifting, and erasing.",
+   "status": "done",
+   "evidence": "tools smudge blend lift eraser; lift stronger wet than dry, charcoal lifts, ink barely, eraser reaches paper on a ground and clears a bare layer"
+  },
+  {
+   "section": 25,
+   "text": "Deterministic simulation.",
+   "status": "done",
+   "evidence": "same_ops_same_pixels, wet_snapshot_resumes_identically, doc_replay_with_cache_matches"
+  },
+  {
+   "section": 25,
+   "text": "Consistent behavior across resolutions.",
+   "status": "done",
+   "evidence": "mean values within 0.03 at 1/2/4 ppu, 4 ppu downsampled corr 0.98 with 2 ppu, paper band-limited spectrum in units, dab count independent of ppu; example at 1x/2x/4x"
+  },
+  {
+   "section": 25,
+   "text": "Practical presets with deeper controls available when needed.",
+   "status": "done",
+   "evidence": "MEDIA + VARIANTS, overrides via {medium, ...}, documented in media.py header; preset_override_wins"
+  }
+ ]
+}

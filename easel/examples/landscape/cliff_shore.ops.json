@@ -1,0 +1,362 @@
+{
+ "canvas": [
+  1400,
+  880
+ ],
+ "ops": [
+  {
+   "op": "camera3d",
+   "name": "cam",
+   "eye": [
+    -22,
+    15,
+    -38
+   ],
+   "height": 15,
+   "yaw": 6,
+   "pitch": 2,
+   "fov": 56,
+   "horizon_frac": 0.58,
+   "horizon_locked": true
+  },
+  {
+   "op": "land_env",
+   "camera": "cam",
+   "time": "evening",
+   "season": "summer",
+   "haze_m": 1100,
+   "sun": [
+    -0.72,
+    0.16,
+    -0.4
+   ]
+  },
+  {
+   "op": "sky3d",
+   "camera": "cam"
+  },
+  {
+   "op": "cloud3d",
+   "camera": "cam",
+   "name": "bank",
+   "kind": "cumulus",
+   "alt": 1000,
+   "at": [
+    600,
+    2800
+   ],
+   "size": [
+    1300,
+    420
+   ],
+   "count": 8,
+   "spread": [
+    9000,
+    5000
+   ],
+   "seed": 3
+  },
+  {
+   "op": "cloud3d",
+   "camera": "cam",
+   "name": "streaks",
+   "kind": "cirrus",
+   "alt": 4200,
+   "at": [
+    0,
+    7000
+   ],
+   "size": [
+    3200,
+    700
+   ],
+   "count": 4,
+   "spread": [
+    8000,
+    4000
+   ],
+   "seed": 5
+  },
+  {
+   "op": "terrain3d",
+   "camera": "cam",
+   "name": "land",
+   "seed": 11,
+   "base": 42,
+   "cliffs": [
+    {
+     "line": [
+      [
+       -400,
+       118
+      ],
+      [
+       -190,
+       94
+      ],
+      [
+       -90,
+       84
+      ],
+      [
+       -20,
+       102
+      ],
+      [
+       70,
+       82
+      ],
+      [
+       150,
+       110
+      ],
+      [
+       260,
+       122
+      ],
+      [
+       420,
+       104
+      ]
+     ],
+     "to": -5,
+     "w": 4.5,
+     "side": 1
+    }
+   ],
+   "hills": [
+    {
+     "at": [
+      -120,
+      210
+     ],
+     "h": 26,
+     "r": [
+      120,
+      80
+     ]
+    },
+    {
+     "at": [
+      70,
+      220
+     ],
+     "h": 34,
+     "r": [
+      130,
+      70
+     ]
+    },
+    {
+     "at": [
+      -24,
+      -8
+     ],
+     "h": 13,
+     "r": [
+      32,
+      30
+     ],
+     "after": true,
+     "sharp": 0.8
+    },
+    {
+     "at": [
+      -70,
+      -6
+     ],
+     "h": 8,
+     "r": [
+      28,
+      30
+     ],
+     "after": true
+    }
+   ],
+   "noise": [
+    {
+     "amp": 0.6,
+     "wl": 15
+    },
+    {
+     "amp": 0.22,
+     "wl": 4
+    }
+   ],
+   "water": {
+    "level": 0
+   },
+   "beach_m": 1.2,
+   "tuft_spacing": 30
+  },
+  {
+   "op": "path3d",
+   "camera": "cam",
+   "name": "clifftrail",
+   "points": [
+    [
+     -30,
+     -28
+    ],
+    [
+     -38,
+     -12
+    ],
+    [
+     -26,
+     2
+    ],
+    [
+     -34,
+     14
+    ],
+    [
+     -20,
+     24
+    ]
+   ],
+   "w": 1.4
+  },
+  {
+   "op": "cliff3d",
+   "camera": "cam",
+   "name": "cliffs",
+   "index": 0,
+   "strata": 7,
+   "talus": 24,
+   "seed": 4
+  },
+  {
+   "op": "rock3d",
+   "camera": "cam",
+   "name": "stack1",
+   "at": [
+    10,
+    52
+   ],
+   "size": [
+    12,
+    26,
+    10
+   ],
+   "seed": 6,
+   "fracture": 3,
+   "moss": 0.2,
+   "sink": 0.1
+  },
+  {
+   "op": "rock3d",
+   "camera": "cam",
+   "name": "stack2",
+   "at": [
+    24,
+    58
+   ],
+   "size": [
+    6,
+    10,
+    5
+   ],
+   "seed": 11,
+   "fracture": 1,
+   "moss": 0.2
+  },
+  {
+   "op": "scatter3d",
+   "camera": "cam",
+   "name": "windbreak",
+   "kind": "tree",
+   "species": {
+    "pine": 4,
+    "oak": 1
+   },
+   "region": [
+    [
+     -300,
+     130
+    ],
+    [
+     260,
+     130
+    ],
+    [
+     320,
+     300
+    ],
+    [
+     -360,
+     300
+    ]
+   ],
+   "count": 34,
+   "spacing": 18,
+   "h": [
+    9,
+    16
+   ],
+   "seed": 4
+  },
+  {
+   "op": "tree3d",
+   "camera": "cam",
+   "name": "lonepine",
+   "species": "pine",
+   "at": [
+    -44,
+    2
+   ],
+   "h": 9,
+   "seed": 6
+  },
+  {
+   "op": "plant3d",
+   "camera": "cam",
+   "name": "shoreflowers",
+   "species": "wildflower",
+   "at": [
+    -14,
+    -12
+   ],
+   "h": 0.5,
+   "count": 10,
+   "spread": 3,
+   "seed": 8
+  },
+  {
+   "op": "water3d",
+   "camera": "cam",
+   "name": "water",
+   "terrain": "land",
+   "level": 0,
+   "chop": 0.5,
+   "swell": [
+    0.12,
+    1.0
+   ],
+   "foam": 0.8,
+   "seed": 7
+  },
+  {
+   "op": "story3d",
+   "camera": "cam",
+   "name": "details",
+   "brief": "the working shore of a fishing cove",
+   "path": "clifftrail",
+   "water": "water"
+  },
+  {
+   "op": "frame3d",
+   "camera": "cam",
+   "name": "fg_grass",
+   "kind": "grass",
+   "height": 0.1,
+   "count": 90,
+   "span": [
+    0,
+    520
+   ],
+   "seed": 3,
+   "edge_bias": 0.2
+  }
+ ]
+}

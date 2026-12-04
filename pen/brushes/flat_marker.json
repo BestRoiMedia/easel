@@ -1,0 +1,24 @@
+{
+ "pen_brush": 1,
+ "name": "Flat marker",
+ "mode": "stamp",
+ "size": 7,
+ "nib": {
+  "thickness": 0.3,
+  "angle": 35,
+  "follow": false
+ },
+ "interval": 0.08,
+ "opacity": 0.9,
+ "taper": {
+  "in": 1,
+  "out": 1,
+  "unit": "units"
+ },
+ "tips": [
+  {
+   "type": "rect",
+   "round": 0.3
+  }
+ ]
+}

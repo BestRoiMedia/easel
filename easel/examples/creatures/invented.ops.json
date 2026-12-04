@@ -1,0 +1,34 @@
+{
+ "canvas": [
+  1500,
+  960
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "griffin",
+   "species": "griffin",
+   "at": [
+    330,
+    780
+   ],
+   "scale": 360,
+   "gait": "walk",
+   "yaw": 12,
+   "expression": "alert"
+  },
+  {
+   "op": "creature",
+   "name": "drake",
+   "species": "drake",
+   "at": [
+    1120,
+    780
+   ],
+   "scale": 300,
+   "gait": "stand",
+   "yaw": 14,
+   "pitch": 6
+  }
+ ]
+}

@@ -1,0 +1,2162 @@
+{
+ "id": "body",
+ "kind": "body",
+ "status": "measured: TEMPLATES/bodies.md + DATA/characters (291 bodies)",
+ "note": "Loaded from _research/How-to-draw-books/TEMPLATES/bodies.md (proportion + checks blocks; marks in templates_measure/bodies). Heads in head heights; fractions of total height; knee as a fraction of crotch->sole.",
+ "source_spec": "TEMPLATES/bodies.md",
+ "styles": {
+  "anime": {
+   "heads": {
+    "value": 7.54,
+    "spread": 0.94,
+    "n": 11,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "crotch_frac": {
+    "value": 0.48,
+    "spread": 0.05,
+    "n": 19,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: leg fraction 0.52"
+    ]
+   },
+   "knee_in_leg": {
+    "value": 0.49,
+    "spread": 0.06,
+    "n": 46,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: shin/thigh 0.99 +- 0.20 in anime (the template's 1.22x is replaced)"
+    ]
+   },
+   "elbow_at_waist": {
+    "value": 1.0,
+    "spread": 0.15,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md rules elbow_y = waist_y"
+    ]
+   },
+   "arm_equal": {
+    "value": 0.05,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md checks BONE_PAIR warn 0.05"
+    ]
+   },
+   "lm": {
+    "chin": 1,
+    "neck_pit": 1.3,
+    "shoulder": 1.42,
+    "chest_bottom": 1.85,
+    "waist": 2.55,
+    "navel": 2.7,
+    "crotch": 3.33,
+    "wrist": 3.3,
+    "fingertip": 3.95,
+    "knee": 5.25,
+    "ankle": 6.8,
+    "sole": 7.0
+   },
+   "shoulder_line": {
+    "value": 1.437,
+    "spread": 0.173,
+    "n": 54,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "shoulder_width": {
+    "value": 1.04,
+    "spread": 0.24,
+    "n": 54,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "forearm_to_upper_arm": {
+    "value": 0.83,
+    "spread": 0.18,
+    "n": 50,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: 0.75-0.90"
+    ]
+   },
+   "arm_widths_hu": {
+    "upper_arm": {
+     "value": 0.3,
+     "spread": 0.11,
+     "n": 12,
+     "source": "measured",
+     "cites": [
+      "DATA/characters/SUMMARY.md"
+     ]
+    },
+    "forearm": {
+     "value": 0.29,
+     "spread": 0.13,
+     "n": 12,
+     "source": "measured",
+     "cites": [
+      "DATA/characters/SUMMARY.md"
+     ]
+    }
+   }
+  },
+  "realistic": {
+   "heads": {
+    "value": 8.0,
+    "spread": 1.04,
+    "n": 14,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: real is a RANGE 7.29 +- 1.04; 8.0 is the canon hero"
+    ],
+    "allowed": [
+     6.5,
+     9.0
+    ]
+   },
+   "crotch_frac": {
+    "value": 0.49,
+    "spread": 0.04,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "knee_in_leg": {
+    "value": 0.48,
+    "spread": 0.05,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "elbow_at_waist": {
+    "value": 1.0,
+    "spread": 0.15,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md rules"
+    ]
+   },
+   "arm_equal": {
+    "value": 0.05,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md BONE_PAIR"
+    ]
+   },
+   "lm": {
+    "chin": 1,
+    "neck_pit": 1.3,
+    "shoulder": 1.45,
+    "chest_bottom": 2.0,
+    "waist": 2.75,
+    "navel": 2.95,
+    "crotch": 4.0,
+    "wrist": 3.85,
+    "fingertip": 4.65,
+    "knee": 6.05,
+    "ankle": 7.75,
+    "sole": 8.0
+   },
+   "shoulder_line": {
+    "value": 1.45,
+    "spread": 0.2,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "shoulder_width": {
+    "value": 1.35,
+    "spread": 0.24,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   }
+  },
+  "chibi": {
+   "heads": {
+    "value": 2.48,
+    "spread": 0.73,
+    "n": 17,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "crotch_frac": {
+    "value": 0.65,
+    "spread": 0.05,
+    "n": 6,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "knee_in_leg": {
+    "value": 0.5,
+    "spread": 0.08,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md estimated"
+    ]
+   },
+   "elbow_at_waist": {
+    "value": 1.0,
+    "spread": 0.3,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md rules"
+    ]
+   },
+   "arm_equal": {
+    "value": 0.05,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md BONE_PAIR"
+    ]
+   },
+   "lm": {
+    "chin": 1,
+    "neck_pit": 1.05,
+    "shoulder": 1.12,
+    "chest_bottom": 1.35,
+    "waist": 1.55,
+    "navel": 1.62,
+    "crotch": 1.85,
+    "wrist": 1.9,
+    "fingertip": 2.15,
+    "knee": 2.45,
+    "ankle": 2.88,
+    "sole": 3.0
+   },
+   "shoulder_line": {
+    "value": 1.12,
+    "spread": 0.1,
+    "n": 16,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "shoulder_width": {
+    "value": 0.57,
+    "spread": 0.15,
+    "n": 16,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   }
+  },
+  "anime_hero": {
+   "heads": {
+    "value": 7.54,
+    "spread": 0.73,
+    "n": 13,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "crotch_frac": {
+    "value": 0.49,
+    "spread": 0.06,
+    "n": 15,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "knee_in_leg": {
+    "value": 0.49,
+    "spread": 0.06,
+    "n": 19,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "elbow_at_waist": {
+    "value": 1.0,
+    "spread": 0.15,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md rules elbow_y = waist_y"
+    ]
+   },
+   "arm_equal": {
+    "value": 0.05,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "TEMPLATES/bodies.md checks BONE_PAIR warn 0.05"
+    ]
+   },
+   "lm": {
+    "chin": 1,
+    "neck_pit": 1.3,
+    "shoulder": 1.42,
+    "chest_bottom": 1.85,
+    "waist": 2.55,
+    "navel": 2.7,
+    "crotch": 3.33,
+    "wrist": 3.3,
+    "fingertip": 3.95,
+    "knee": 5.25,
+    "ankle": 6.8,
+    "sole": 7.0
+   },
+   "shoulder_line": {
+    "value": 1.4,
+    "spread": 0.17,
+    "n": 27,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "shoulder_width": {
+    "value": 1.42,
+    "spread": 0.4,
+    "n": 27,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "forearm_to_upper_arm": {
+    "value": 0.83,
+    "spread": 0.18,
+    "n": 19,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   }
+  }
+ },
+ "aliases": {
+  "real": "realistic",
+  "anime_heroine": "anime",
+  "anime_f": "anime",
+  "anime_m": "anime_hero"
+ },
+ "builds": {
+  "heroine": {
+   "neck_w": {
+    "value": 0.4,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "NOTES_characters.md \u00a71.3 heroine neck 0.4 hu"
+    ]
+   },
+   "clavicle_rise": {
+    "value": 0.06,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "NOTES_characters.md \u00a71.2 clavicles like handlebars ([B] p26)"
+    ]
+   }
+  },
+  "hero_m": {
+   "neck_w": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "NOTES_characters.md \u00a71.3 hero neck 0.55 hu"
+    ]
+   },
+   "clavicle_rise": {
+    "value": 0.04,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "NOTES_characters.md \u00a71.2"
+    ]
+   }
+  }
+ },
+ "steps": [
+  "box",
+  "robot",
+  "masses",
+  "landmarks"
+ ],
+ "checks": {
+  "heads_fail": {
+   "value": 0.5,
+   "spread": null,
+   "n": 0,
+   "source": "estimated",
+   "cites": [
+    "TEMPLATES/bodies.md checks HEAD_COUNT fail (heads); measured sd used when larger"
+   ]
+  },
+  "frac_warn": {
+   "value": 0.02,
+   "spread": null,
+   "n": 0,
+   "source": "estimated",
+   "cites": [
+    "TEMPLATES/bodies.md PROPORTION_CROTCH"
+   ]
+  },
+  "frac_fail": {
+   "value": 0.04,
+   "spread": null,
+   "n": 0,
+   "source": "estimated",
+   "cites": [
+    "TEMPLATES/bodies.md PROPORTION_CROTCH"
+   ]
+  }
+ },
+ "ratio_systems": {
+  "measured": {
+   "note": "book-measured / notes tables (default)"
+  },
+  "golden": {
+   "optional": {
+    "legs": {
+     "sets": "legs = 0.618 of the height (crotch_frac = 0.382)",
+     "supported": false,
+     "evidence": "measure aggregate --vs phi: no body division of the book drawings fits phi (n=33 files)"
+    }
+   }
+  },
+  "silver": {
+   "optional": {
+    "legs": {
+     "sets": "crown->crotch : legs = sqrt2 (crotch_frac = 0.586): squat, cute",
+     "supported": false,
+     "evidence": "no body division of the book drawings fits silver; a design option for chibi/mascot"
+    }
+   }
+  }
+ },
+ "hand": {
+  "template": "hand",
+  "version": 1,
+  "unit": "L (hand length)",
+  "size": {
+   "L_hu": {
+    "real": 0.78,
+    "anime": 0.7,
+    "comic": 0.65,
+    "chibi": 0.42,
+    "child": 0.62
+   },
+   "src": "A145,general"
+  },
+  "palm": {
+   "len": 0.447,
+   "len_measured": [
+    0.447,
+    0.023,
+    6
+   ],
+   "w_knuckles": {
+    "m": 0.44,
+    "f": 0.4
+   },
+   "wrist_w": "0.85*w_knuckles",
+   "src": "B43",
+   "tag": "book+estimated"
+  },
+  "fingers": {
+   "middle": 0.553,
+   "index": 0.471,
+   "ring": 0.502,
+   "little": 0.337,
+   "measured_of_middle": {
+    "index": [
+     0.852,
+     0.055,
+     6
+    ],
+    "ring": [
+     0.907,
+     0.047,
+     6
+    ],
+    "little": [
+     0.609,
+     0.077,
+     6
+    ]
+   },
+   "phalanx_split": [
+    0.41,
+    0.32,
+    0.28
+   ],
+   "width_hu": 0.09,
+   "seg12_equal_width": true,
+   "taper_tip": 0.8,
+   "little_width": 0.85,
+   "little_gap_deg": 4,
+   "split_line_stop_before_knuckle": 0.06,
+   "src": "A126,B43-44",
+   "tag": "book+estimated"
+  },
+  "thumb": {
+   "meta_len": 0.3,
+   "prox": 0.16,
+   "dist": 0.14,
+   "mcp_to_tip_measured": [
+    0.3,
+    0.01,
+    2
+   ],
+   "base_level": "knuckle_line_palm_side",
+   "src": "B43-44"
+  },
+  "knuckle_arc": {
+   "sagitta_open": 0.04,
+   "sagitta_closed": 0.12,
+   "parallel_to": "fingertip_arc",
+   "src": "A126,B44"
+  },
+  "poses": {
+   "relaxed": {
+    "curl": {
+     "i": [
+      10,
+      20,
+      10
+     ],
+     "m": [
+      15,
+      28,
+      14
+     ],
+     "r": [
+      20,
+      35,
+      18
+     ],
+     "l": [
+      28,
+      45,
+      24
+     ]
+    },
+    "spread": [
+     -6,
+     0,
+     5,
+     11
+    ],
+    "thumb": [
+     35,
+     10,
+     10
+    ]
+   },
+   "open": {
+    "curl": {
+     "i": [
+      0,
+      5,
+      0
+     ],
+     "m": [
+      0,
+      5,
+      0
+     ],
+     "r": [
+      0,
+      5,
+      0
+     ],
+     "l": [
+      0,
+      5,
+      0
+     ]
+    },
+    "spread": [
+     -18,
+     0,
+     14,
+     30
+    ],
+    "thumb": [
+     60,
+     0,
+     0
+    ]
+   },
+   "flat": {
+    "curl": {
+     "i": [
+      0,
+      0,
+      0
+     ],
+     "m": [
+      0,
+      0,
+      0
+     ],
+     "r": [
+      0,
+      0,
+      0
+     ],
+     "l": [
+      0,
+      0,
+      0
+     ]
+    },
+    "spread": [
+     -2,
+     0,
+     2,
+     4
+    ],
+    "thumb": [
+     20,
+     0,
+     0
+    ]
+   },
+   "point": {
+    "curl": {
+     "i": [
+      0,
+      0,
+      0
+     ],
+     "m": [
+      85,
+      100,
+      60
+     ],
+     "r": [
+      90,
+      100,
+      60
+     ],
+     "l": [
+      95,
+      100,
+      60
+     ]
+    },
+    "thumb": [
+     40,
+     30,
+     20
+    ]
+   },
+   "fist": {
+    "curl": {
+     "i": [
+      85,
+      100,
+      70
+     ],
+     "m": [
+      88,
+      100,
+      70
+     ],
+     "r": [
+      90,
+      100,
+      70
+     ],
+     "l": [
+      92,
+      100,
+      70
+     ]
+    },
+    "thumb": [
+     30,
+     45,
+     30
+    ],
+    "knuckle_step_L": 0.1,
+    "width_hu": 0.7
+   },
+   "claw": {
+    "curl": {
+     "i": [
+      20,
+      70,
+      50
+     ],
+     "m": [
+      20,
+      70,
+      50
+     ],
+     "r": [
+      20,
+      70,
+      50
+     ],
+     "l": [
+      20,
+      70,
+      50
+     ]
+    },
+    "spread": [
+     -10,
+     0,
+     8,
+     16
+    ],
+    "thumb": [
+     50,
+     20,
+     30
+    ]
+   },
+   "pinch": {
+    "curl": {
+     "i": [
+      45,
+      40,
+      30
+     ],
+     "m": [
+      30,
+      50,
+      30
+     ],
+     "r": [
+      40,
+      60,
+      40
+     ],
+     "l": [
+      50,
+      70,
+      45
+     ]
+    },
+    "thumb": [
+     45,
+     15,
+     20
+    ],
+    "contact": "thumb_tip-index_tip"
+   }
+  },
+  "grip": {
+   "formula": {
+    "rho": "R + w/2",
+    "theta_i": "2*asin(s_i/(2*rho))",
+    "MCP": "theta_P/2+10",
+    "PIP": "(theta_P+theta_M)/2",
+    "DIP": "(theta_M+theta_D)/2"
+   },
+   "diameter_L": [
+    0.25,
+    0.33
+   ],
+   "types": {
+    "hammer": {
+     "knuckle_diag_deg": [
+      15,
+      25
+     ],
+     "blade_to_forearm_deg": [
+      100,
+      110
+     ]
+    },
+    "two_hand": {
+     "gap_L": 0.1,
+     "order": [
+      "guard",
+      "pommel"
+     ]
+    },
+    "staff": {
+     "hand_sep_hu": [
+      1.5,
+      2.5
+     ],
+     "palms": "opposed"
+    },
+    "reverse": {
+     "blade_side": "little",
+     "thumb": "pommel_cap"
+    },
+    "pistol": {
+     "index": "straight_on_frame"
+    },
+    "bow": {
+     "index": "points_to_target",
+     "draw": "hook",
+     "src": "C69"
+    }
+   }
+  },
+  "types": {
+   "m": "knobby, tendon lines from knuckle centres",
+   "f": "knuckles minimised, long tapered nails",
+   "child": "short chubby",
+   "old": "knobby veined",
+   "src": "M2-70,M2-78-79"
+  },
+  "tag": "book rules, estimated/computed numbers"
+ },
+ "foot": {
+  "template": "foot",
+  "version": 1,
+  "unit": "F (foot length)",
+  "F_hu": {
+   "hero": 1.0,
+   "heroine": 0.82,
+   "child": 0.65,
+   "chibi": 0.5,
+   "brawny": 1.05
+  },
+  "box": {
+   "ankle_h": 0.25,
+   "heel_back": 0.25,
+   "toe_block": 0.3,
+   "toe_divisions": "even",
+   "w_ball": 0.38,
+   "w_heel": 0.25,
+   "w_ankle": 0.27
+  },
+  "axis": "second_toe",
+  "malleolus": {
+   "inner_above_outer": 0.06
+  },
+  "arch": {
+   "lift": 0.12,
+   "at": 0.45,
+   "side": "inner"
+  },
+  "splay_deg": {
+   "m": [
+    15,
+    25
+   ],
+   "f": [
+    0,
+    10
+   ]
+  },
+  "tendons": {
+   "draw_when": [
+    "rugged_m",
+    "load",
+    "toes_raised"
+   ]
+  },
+  "shoe": {
+   "envelope": {
+    "side": 0.04,
+    "toe": 0.08,
+    "sole": 0.06
+   },
+   "heel_pitch": "asin(h/(0.7*F))",
+   "order": "foot_then_shoe"
+  },
+  "src": "A71,A78-79,A112-113,A123-124,B28,M2-81-83",
+  "tag": "book rules, estimated numbers"
+ },
+ "masses": {
+  "template": "torso",
+  "version": 1,
+  "rib_egg": {
+   "h_frac_neck_waist": 0.62,
+   "half_w": "build.rib",
+   "depth_ratio": 0.75,
+   "blunt": "up",
+   "upper_box_frac": 0.55
+  },
+  "abdomen": {
+   "half_w": "build.waist",
+   "bend_share": {
+    "abdomen": 0.6,
+    "chest": 0.4
+   }
+  },
+  "pelvis_egg": {
+   "half_w": "build.hip_outer",
+   "h_hu": 0.9,
+   "blunt": "down",
+   "forward_tilt_deg": {
+    "f": 12,
+    "m": 6
+   }
+  },
+  "side_s": {
+   "chest_peak_fwd_hu": 0.15,
+   "waist_back_hu": 0.1,
+   "lumbar_in_hu": 0.15,
+   "buttock_out_hu": {
+    "f": 0.22,
+    "m": 0.14
+   }
+  },
+  "cross_section": {
+   "stations": [
+    "neck_pit",
+    "chest_peak",
+    "waist",
+    "iliac",
+    "crotch"
+   ],
+   "minor": "major*max(0.12,abs(sin(pitch-tilt)))",
+   "bow": "down_above_eye_up_below"
+  },
+  "twist": {
+   "centre_offset": "sin(twist)*rib_half_w",
+   "max_deg": 45
+  },
+  "shoulder_raise": {
+   "dy_hu": "-0.25*max(0,sin(arm_elev-90))",
+   "chest_follow": 0.3
+  },
+  "src": "A70,A72,A77,A88,B13-14,B34,B35,M2-29,M2-71",
+  "tag": "book rules, estimated numbers"
+ },
+ "limbs": {
+  "template": "limb_profiles",
+  "version": 1,
+  "form": "base_taper + sum_gauss(a,mu,sigma)",
+  "unit": "half_width_hu",
+  "joint_narrow": {
+   "factor": 0.15,
+   "from_t": 0.82,
+   "skip_if": "style==child"
+  },
+  "flex": {
+   "inner_gain": "0.15*sin(theta)",
+   "outer_flat": "-0.08*sin(theta)"
+  },
+  "profiles": {
+   "upper_arm": {
+    "outer": {
+     "w0": 0.26,
+     "w1": 0.18,
+     "bumps": [
+      [
+       0.08,
+       0.12,
+       0.1
+      ],
+      [
+       0.03,
+       0.55,
+       0.15
+      ]
+     ]
+    },
+    "inner": {
+     "w0": 0.2,
+     "w1": 0.17,
+     "bumps": [
+      [
+       0.07,
+       0.48,
+       0.16
+      ]
+     ]
+    },
+    "distal_bumps": 3
+   },
+   "forearm": {
+    "outer": {
+     "w0": 0.18,
+     "w1": 0.11,
+     "bumps": [
+      [
+       0.09,
+       0.22,
+       0.12
+      ]
+     ]
+    },
+    "inner": {
+     "w0": 0.17,
+     "w1": 0.11,
+     "bumps": [
+      [
+       0.07,
+       0.32,
+       0.14
+      ]
+     ]
+    },
+    "ulna_straight_from": 0.5
+   },
+   "thigh": {
+    "outer": {
+     "w0": 0.4,
+     "w1": 0.24,
+     "bumps": [
+      [
+       0.05,
+       0.12,
+       0.08
+      ],
+      [
+       0.04,
+       0.55,
+       0.18
+      ]
+     ]
+    },
+    "inner": {
+     "w0": 0.3,
+     "w1": 0.2,
+     "bumps": [
+      [
+       0.07,
+       0.18,
+       0.12
+      ],
+      [
+       0.04,
+       0.82,
+       0.07
+      ]
+     ]
+    },
+    "distal_bumps": 3
+   },
+   "calf": {
+    "outer": {
+     "w0": 0.22,
+     "w1": 0.12,
+     "bumps": [
+      [
+       0.08,
+       0.25,
+       0.12
+      ]
+     ]
+    },
+    "inner": {
+     "w0": 0.21,
+     "w1": 0.13,
+     "bumps": [
+      [
+       0.1,
+       0.32,
+       0.13
+      ],
+      [
+       0.02,
+       0.85,
+       0.05
+      ]
+     ]
+    }
+   },
+   "neck": {
+    "outer": {
+     "w0": 0.24,
+     "w1": 0.19,
+     "bumps": [
+      [
+       0.03,
+       0.4,
+       0.2
+      ]
+     ]
+    },
+    "inner": {
+     "w0": 0.22,
+     "w1": 0.19,
+     "bumps": []
+    }
+   }
+  },
+  "build_scale": {
+   "f": {
+    "bump_a": 0.6
+   },
+   "brawny": {
+    "bump_a": 1.4,
+    "calf.outer.extra": [
+     0.04,
+     0.3,
+     0.1
+    ]
+   }
+  },
+  "counts_front_leg": {
+   "inner": 4,
+   "outer": 3
+  },
+  "muscle_groups": {
+   "1": [
+    "scm",
+    "deltoid_edge",
+    "pec_lower",
+    "calf"
+   ],
+   "2": [
+    "abs",
+    "serratus",
+    "forearm"
+   ],
+   "3": "all"
+  },
+  "src": "A71,A78,A143,B27-28,B30-34,M2-77",
+  "tag": "book rules, estimated numbers"
+ },
+ "balance": {
+  "template": "balance",
+  "version": 1,
+  "mass": {
+   "head": 0.081,
+   "trunk_up": [
+    0.216,
+    "waist",
+    "neck",
+    0.5
+   ],
+   "trunk_lo": [
+    0.281,
+    "pelvis",
+    "waist",
+    0.5
+   ],
+   "upper_arm": [
+    0.028,
+    "sh",
+    "el",
+    0.44
+   ],
+   "forearm_hand": [
+    0.022,
+    "el",
+    "hd",
+    0.5
+   ],
+   "thigh": [
+    0.1,
+    "hip",
+    "kn",
+    0.43
+   ],
+   "shank_foot": [
+    0.061,
+    "kn",
+    "toe",
+    0.45
+   ]
+  },
+  "support": "x-range of [heel, ankle, toe] of planted feet; heel = ankle - 0.25F along foot axis",
+  "contrapposto": {
+   "pelvis_up_side": "weight",
+   "shoulder_tilt": "opposite",
+   "min_combined_deg": 4,
+   "neck_pit_over": "weight_ankle",
+   "tol_hu": 0.3
+  },
+  "line_of_action": {
+   "chain": [
+    "crown",
+    "neck",
+    "chest_mid",
+    "pelvis",
+    "weight_ankle"
+   ],
+   "min_dev_hu": 0.15,
+   "shape": "C|S"
+  },
+  "src": "A76,A100,A135,A137,A144-145,B34,C69",
+  "tag": "book rules, general numbers"
+ },
+ "poses": {
+  "template": "pose_library",
+  "version": 1,
+  "authored_for": {
+   "style": "hero",
+   "build": "hero_m",
+   "facing": 1,
+   "hu": 1.0
+  },
+  "exemptions": {
+   "kick_front_high": [
+    "CONTRAPPOSTO"
+   ],
+   "bow_full_draw": [
+    "CONTRAPPOSTO",
+    "GESTURE_STRAIGHT"
+   ]
+  },
+  "props": {
+   "staff_ready_kai": {
+    "type": "staff",
+    "hands": [
+     "hd_n",
+     "hd_f"
+    ],
+    "length_x_H": 1.05,
+    "tip_dir_deg": -28,
+    "hand_sep_hu": 2.14,
+    "grip": "staff",
+    "grip_d_L": 0.3
+   },
+   "sword_mid_guard": {
+    "type": "two_hand_sword",
+    "hands": [
+     "hd_f",
+     "hd_n"
+    ],
+    "grip": "two_hand"
+   },
+   "bow_full_draw": {
+    "type": "bow",
+    "bow_hand": "hd_n",
+    "draw_hand": "hd_f"
+   }
+  },
+  "poses": [
+   {
+    "pose": "idle_contrapposto",
+    "world": {
+     "abdomen": -100.0,
+     "chest": -94.0,
+     "neck": -72.0,
+     "head": -80.0,
+     "pelvis_tilt": -7.0,
+     "shoulder_tilt": 6.0,
+     "arm_near_upper": 96.0,
+     "arm_near_lower": 88.0,
+     "arm_far_upper": 84.0,
+     "arm_far_lower": 80.0,
+     "leg_near_upper": 80.0,
+     "leg_near_lower": 104.0,
+     "leg_far_upper": 94.2,
+     "leg_far_lower": 96.9,
+     "foot_near": 10.0,
+     "foot_far": 8.0
+    },
+    "local": {
+     "torso": -95.8,
+     "head": 18.2,
+     "arm_near_upper": -168.2,
+     "arm_near_lower": -8.0,
+     "leg_near_upper": 175.8,
+     "leg_near_lower": 24.0,
+     "shoe_near": -94.0,
+     "arm_far_upper": 179.8,
+     "arm_far_lower": -4.0,
+     "leg_far_upper": -170.0,
+     "leg_far_lower": 2.7,
+     "shoe_far": -88.9
+    },
+    "planted": [
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_f": [
+      0.0,
+      3.47
+     ]
+    },
+    "bends": {
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0.04
+   },
+   {
+    "pose": "walk_contact",
+    "world": {
+     "abdomen": -103.0,
+     "chest": -82.0,
+     "neck": -76.0,
+     "head": -90.0,
+     "pelvis_tilt": -4.0,
+     "shoulder_tilt": 4.0,
+     "arm_near_upper": 112.0,
+     "arm_near_lower": 98.0,
+     "arm_far_upper": 70.0,
+     "arm_far_lower": 50.0,
+     "leg_near_upper": 91.7,
+     "leg_near_lower": 117.2,
+     "leg_far_upper": 69.7,
+     "leg_far_lower": 80.0,
+     "foot_near": -30.0,
+     "foot_far": 0.0
+    },
+    "local": {
+     "torso": -88.3,
+     "head": 2.5,
+     "arm_near_upper": -159.7,
+     "arm_near_lower": -14.0,
+     "leg_near_upper": -180.0,
+     "leg_near_lower": 25.5,
+     "shoe_near": -147.2,
+     "arm_far_upper": 158.3,
+     "arm_far_lower": -20.0,
+     "leg_far_upper": 158.0,
+     "leg_far_lower": 10.3,
+     "shoe_far": -80.0
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -1.2,
+      3.3
+     ],
+     "an_f": [
+      1.25,
+      3.3
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "run_drive",
+    "world": {
+     "abdomen": -74.0,
+     "chest": -70.0,
+     "neck": -64.0,
+     "head": -80.0,
+     "pelvis_tilt": -6.0,
+     "shoulder_tilt": 8.0,
+     "arm_near_upper": 130.0,
+     "arm_near_lower": 20.0,
+     "arm_far_upper": 50.0,
+     "arm_far_lower": -60.0,
+     "leg_near_upper": 30.0,
+     "leg_near_lower": 110.0,
+     "leg_far_upper": 67.5,
+     "leg_far_lower": 113.5,
+     "foot_near": 60.0,
+     "foot_far": -10.0
+    },
+    "local": {
+     "torso": -71.2,
+     "head": -4.0,
+     "arm_near_upper": -158.8,
+     "arm_near_lower": -110.0,
+     "leg_near_upper": 101.2,
+     "leg_near_lower": 80.0,
+     "shoe_near": -50.0,
+     "arm_far_upper": 121.2,
+     "arm_far_lower": -110.0,
+     "leg_far_upper": 138.7,
+     "leg_far_lower": 46.0,
+     "shoe_far": -123.5
+    },
+    "planted": [
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_f": [
+      0.35,
+      3.15
+     ]
+    },
+    "bends": {
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "jump_takeoff",
+    "world": {
+     "abdomen": -78.0,
+     "chest": -80.0,
+     "neck": -80.0,
+     "head": -86.0,
+     "pelvis_tilt": -4.0,
+     "shoulder_tilt": 3.0,
+     "arm_near_upper": -60.0,
+     "arm_near_lower": -80.0,
+     "arm_far_upper": -110.0,
+     "arm_far_lower": -100.0,
+     "leg_near_upper": 20.0,
+     "leg_near_lower": 100.0,
+     "leg_far_upper": 72.4,
+     "leg_far_lower": 110.2,
+     "foot_near": 40.0,
+     "foot_far": 40.0
+    },
+    "local": {
+     "torso": -79.4,
+     "head": -4.8,
+     "arm_near_upper": 19.4,
+     "arm_near_lower": -20.0,
+     "leg_near_upper": 99.4,
+     "leg_near_lower": 80.0,
+     "shoe_near": -60.0,
+     "arm_far_upper": -30.6,
+     "arm_far_lower": 10.0,
+     "leg_far_upper": 151.8,
+     "leg_far_lower": 37.8,
+     "shoe_far": -70.2
+    },
+    "planted": [
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_f": [
+      0.3,
+      3.25
+     ]
+    },
+    "bends": {
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "jump_apex_tuck",
+    "world": {
+     "abdomen": -78.0,
+     "chest": -92.0,
+     "neck": -98.0,
+     "head": -94.0,
+     "pelvis_tilt": 0.0,
+     "shoulder_tilt": 0.0,
+     "arm_near_upper": -30.0,
+     "arm_near_lower": -70.0,
+     "arm_far_upper": 150.0,
+     "arm_far_lower": 120.0,
+     "leg_near_upper": -10.0,
+     "leg_near_lower": 110.0,
+     "leg_far_upper": 40.0,
+     "leg_far_lower": 120.0,
+     "foot_near": 30.0,
+     "foot_far": 60.0
+    },
+    "local": {
+     "torso": -87.8,
+     "head": -7.4,
+     "arm_near_upper": 57.8,
+     "arm_near_lower": -40.0,
+     "leg_near_upper": 77.8,
+     "leg_near_lower": 120.0,
+     "shoe_near": -80.0,
+     "arm_far_upper": -122.2,
+     "arm_far_lower": -30.0,
+     "leg_far_upper": 127.8,
+     "leg_far_lower": 80.0,
+     "shoe_far": -60.0
+    },
+    "planted": [],
+    "airborne": true,
+    "ik_hu": null,
+    "bends": null,
+    "com_out_hu": null
+   },
+   {
+    "pose": "punch_straight",
+    "world": {
+     "abdomen": -82.0,
+     "chest": -74.0,
+     "neck": -78.0,
+     "head": -88.0,
+     "pelvis_tilt": -4.0,
+     "shoulder_tilt": -10.0,
+     "arm_near_upper": -4.0,
+     "arm_near_lower": -2.0,
+     "arm_far_upper": 120.0,
+     "arm_far_lower": -120.0,
+     "leg_near_upper": 86.8,
+     "leg_near_lower": 129.5,
+     "leg_far_upper": 56.6,
+     "leg_far_lower": 102.8,
+     "foot_near": -5.0,
+     "foot_far": 10.0
+    },
+    "local": {
+     "torso": -76.4,
+     "head": -8.6,
+     "arm_near_upper": 72.4,
+     "arm_near_lower": 2.0,
+     "leg_near_upper": 163.2,
+     "leg_near_lower": 42.7,
+     "shoe_near": -134.5,
+     "arm_far_upper": -163.6,
+     "arm_far_lower": 120.0,
+     "leg_far_upper": 133.0,
+     "leg_far_lower": 46.2,
+     "shoe_far": -92.8
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -1.35,
+      3.1
+     ],
+     "an_f": [
+      0.95,
+      3.1
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "kick_front_high",
+    "world": {
+     "abdomen": -104.0,
+     "chest": -110.0,
+     "neck": -100.0,
+     "head": -92.0,
+     "pelvis_tilt": -10.0,
+     "shoulder_tilt": 6.0,
+     "arm_near_upper": 150.0,
+     "arm_near_lower": 200.0,
+     "arm_far_upper": 30.0,
+     "arm_far_lower": -60.0,
+     "leg_near_upper": -20.0,
+     "leg_near_lower": -10.0,
+     "leg_far_upper": 96.1,
+     "leg_far_lower": 98.9,
+     "foot_near": -60.0,
+     "foot_far": 0.0
+    },
+    "local": {
+     "torso": -108.2,
+     "head": 13.8,
+     "arm_near_upper": -101.8,
+     "arm_near_lower": 50.0,
+     "leg_near_upper": 88.2,
+     "leg_near_lower": 10.0,
+     "shoe_near": -50.0,
+     "arm_far_upper": 138.2,
+     "arm_far_lower": -90.0,
+     "leg_far_upper": -155.7,
+     "leg_far_lower": 2.8,
+     "shoe_far": -98.9
+    },
+    "planted": [
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_f": [
+      -0.12,
+      3.42
+     ]
+    },
+    "bends": {
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "fighter_ready",
+    "world": {
+     "abdomen": -86.0,
+     "chest": -84.0,
+     "neck": -82.0,
+     "head": -88.0,
+     "pelvis_tilt": -3.0,
+     "shoulder_tilt": 5.0,
+     "arm_near_upper": 60.0,
+     "arm_near_lower": -70.0,
+     "arm_far_upper": 80.0,
+     "arm_far_lower": -80.0,
+     "leg_near_upper": 73.0,
+     "leg_near_lower": 130.5,
+     "leg_far_upper": 52.3,
+     "leg_far_lower": 106.6,
+     "foot_near": 0.0,
+     "foot_far": 4.0
+    },
+    "local": {
+     "torso": -84.6,
+     "head": -1.6,
+     "arm_near_upper": 144.6,
+     "arm_near_lower": -130.0,
+     "leg_near_upper": 157.6,
+     "leg_near_lower": 57.5,
+     "shoe_near": -130.5,
+     "arm_far_upper": 164.6,
+     "arm_far_lower": -160.0,
+     "leg_far_upper": 136.9,
+     "leg_far_lower": 54.3,
+     "shoe_far": -102.6
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -0.95,
+      3.0
+     ],
+     "an_f": [
+      0.95,
+      3.0
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "staff_ready_kai",
+    "world": {
+     "abdomen": -88.0,
+     "chest": -82.0,
+     "neck": -80.0,
+     "head": -86.0,
+     "pelvis_tilt": -6.0,
+     "shoulder_tilt": 12.0,
+     "arm_near_upper": 40.0,
+     "arm_near_lower": -30.0,
+     "arm_far_upper": 110.0,
+     "arm_far_lower": 10.0,
+     "leg_near_upper": 81.9,
+     "leg_near_lower": 132.0,
+     "leg_far_upper": 54.0,
+     "leg_far_lower": 101.6,
+     "foot_near": 0.0,
+     "foot_far": 4.0
+    },
+    "local": {
+     "torso": -83.8,
+     "head": -0.4,
+     "arm_near_upper": 123.8,
+     "arm_near_lower": -70.0,
+     "leg_near_upper": 165.7,
+     "leg_near_lower": 50.1,
+     "shoe_near": -132.0,
+     "arm_far_upper": -166.2,
+     "arm_far_lower": -100.0,
+     "leg_far_upper": 137.8,
+     "leg_far_lower": 47.6,
+     "shoe_far": -97.6
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -1.25,
+      3.05
+     ],
+     "an_f": [
+      1.05,
+      3.05
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "sword_mid_guard",
+    "world": {
+     "abdomen": -86.0,
+     "chest": -84.0,
+     "neck": -82.0,
+     "head": -88.0,
+     "pelvis_tilt": -4.0,
+     "shoulder_tilt": 4.0,
+     "arm_near_upper": 33.1,
+     "arm_near_lower": 29.8,
+     "arm_far_upper": 113.3,
+     "arm_far_lower": -31.2,
+     "leg_near_upper": 75.6,
+     "leg_near_lower": 129.3,
+     "leg_far_upper": 53.5,
+     "leg_far_lower": 102.0,
+     "foot_near": 0.0,
+     "foot_far": 4.0
+    },
+    "local": {
+     "torso": -84.6,
+     "head": -1.6,
+     "arm_near_upper": 117.7,
+     "arm_near_lower": -3.3,
+     "leg_near_upper": 160.2,
+     "leg_near_lower": 53.7,
+     "shoe_near": -129.3,
+     "arm_far_upper": -162.1,
+     "arm_far_lower": -144.5,
+     "leg_far_upper": 138.1,
+     "leg_far_lower": 48.5,
+     "shoe_far": -98.0
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -1.0,
+      3.05
+     ],
+     "an_f": [
+      1.05,
+      3.05
+     ],
+     "wr_f": [
+      1.45,
+      -0.95
+     ],
+     "wr_n": [
+      1.2,
+      -0.62
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1,
+     "bend_wr_f": 1,
+     "bend_wr_n": 1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "bow_full_draw",
+    "world": {
+     "abdomen": -90.0,
+     "chest": -90.0,
+     "neck": -90.0,
+     "head": -84.0,
+     "pelvis_tilt": 0.0,
+     "shoulder_tilt": 0.0,
+     "arm_near_upper": -2.0,
+     "arm_near_lower": -2.0,
+     "arm_far_upper": -4.0,
+     "arm_far_lower": 178.0,
+     "leg_near_upper": 90.8,
+     "leg_near_lower": 105.3,
+     "leg_far_upper": 75.2,
+     "leg_far_lower": 88.2,
+     "foot_near": 0.0,
+     "foot_far": 180.0
+    },
+    "local": {
+     "torso": -90.0,
+     "head": 4.2,
+     "arm_near_upper": 88.0,
+     "arm_near_lower": 0.0,
+     "leg_near_upper": -179.2,
+     "leg_near_lower": 14.5,
+     "shoe_near": -105.3,
+     "arm_far_upper": 86.0,
+     "arm_far_lower": -178.0,
+     "leg_far_upper": 165.2,
+     "leg_far_lower": 13.0,
+     "shoe_far": 91.8
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -0.85,
+      3.4
+     ],
+     "an_f": [
+      0.85,
+      3.4
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "crouch_low",
+    "world": {
+     "abdomen": -60.0,
+     "chest": -62.0,
+     "neck": -70.0,
+     "head": -84.0,
+     "pelvis_tilt": -3.0,
+     "shoulder_tilt": 3.0,
+     "arm_near_upper": 60.0,
+     "arm_near_lower": 110.0,
+     "arm_far_upper": 80.0,
+     "arm_far_lower": 100.0,
+     "leg_near_upper": 26.6,
+     "leg_near_lower": 154.1,
+     "leg_far_upper": 13.5,
+     "leg_far_lower": 136.7,
+     "foot_near": 0.0,
+     "foot_far": -10.0
+    },
+    "local": {
+     "torso": -61.4,
+     "head": -18.4,
+     "arm_near_upper": 121.4,
+     "arm_near_lower": 50.0,
+     "leg_near_upper": 88.0,
+     "leg_near_lower": 127.5,
+     "shoe_near": -154.1,
+     "arm_far_upper": 141.4,
+     "arm_far_lower": 20.0,
+     "leg_far_upper": 74.9,
+     "leg_far_lower": 123.2,
+     "shoe_far": -146.7
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -0.3,
+      1.55
+     ],
+     "an_f": [
+      0.85,
+      1.55
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "land_absorb",
+    "world": {
+     "abdomen": -58.0,
+     "chest": -70.0,
+     "neck": -78.0,
+     "head": -84.0,
+     "pelvis_tilt": -4.0,
+     "shoulder_tilt": 6.0,
+     "arm_near_upper": 20.0,
+     "arm_near_lower": 60.0,
+     "arm_far_upper": 170.0,
+     "arm_far_lower": 150.0,
+     "leg_near_upper": 39.2,
+     "leg_near_lower": 149.7,
+     "leg_far_upper": 24.1,
+     "leg_far_lower": 129.4,
+     "foot_near": 0.0,
+     "foot_far": -6.0
+    },
+    "local": {
+     "torso": -66.4,
+     "head": -15.8,
+     "arm_near_upper": 86.4,
+     "arm_near_lower": 40.0,
+     "leg_near_upper": 105.6,
+     "leg_near_lower": 110.5,
+     "shoe_near": -149.7,
+     "arm_far_upper": -123.6,
+     "arm_far_lower": -20.0,
+     "leg_far_upper": 90.5,
+     "leg_far_lower": 105.3,
+     "shoe_far": -135.4
+    },
+    "planted": [
+     "n",
+     "f"
+    ],
+    "airborne": false,
+    "ik_hu": {
+     "an_n": [
+      -0.45,
+      2.0
+     ],
+     "an_f": [
+      0.9,
+      2.0
+     ]
+    },
+    "bends": {
+     "bend_an_n": -1,
+     "bend_an_f": -1
+    },
+    "com_out_hu": 0
+   },
+   {
+    "pose": "fall_knockback",
+    "world": {
+     "abdomen": -130.0,
+     "chest": -140.0,
+     "neck": -150.0,
+     "head": -160.0,
+     "pelvis_tilt": 10.0,
+     "shoulder_tilt": -8.0,
+     "arm_near_upper": -60.0,
+     "arm_near_lower": -30.0,
+     "arm_far_upper": -120.0,
+     "arm_far_lower": -160.0,
+     "leg_near_upper": 20.0,
+     "leg_near_lower": 60.0,
+     "leg_far_upper": -10.0,
+     "leg_far_lower": 40.0,
+     "foot_near": -30.0,
+     "foot_far": -40.0
+    },
+    "local": {
+     "torso": -137.0,
+     "head": -20.0,
+     "arm_near_upper": 77.0,
+     "arm_near_lower": 30.0,
+     "leg_near_upper": 157.0,
+     "leg_near_lower": 40.0,
+     "shoe_near": -90.0,
+     "arm_far_upper": 17.0,
+     "arm_far_lower": -40.0,
+     "leg_far_upper": 127.0,
+     "leg_far_lower": 50.0,
+     "shoe_far": -80.0
+    },
+    "planted": [],
+    "airborne": true,
+    "ik_hu": null,
+    "bends": null,
+    "com_out_hu": null
+   }
+  ],
+  "modifiers": {
+   "elder": {
+    "chest": "+12 toward facing",
+    "neck": "+20 toward facing",
+    "knee_bend_deg": [
+     8,
+     12
+    ],
+    "stride_scale": 0.75,
+    "tag": "estimated"
+   },
+   "heroine": {
+    "stance_width_scale": 0.8,
+    "knee_in_deg": 5,
+    "foot_splay_deg": [
+     0,
+     10
+    ],
+    "src": "A78",
+    "tag": "book+estimated"
+   },
+   "chibi": {
+    "stance_width_scale": 0.6,
+    "exaggerate_angles": 1.15,
+    "tag": "estimated"
+   }
+  }
+ },
+ "all_checks": {
+  "PROPORTION_LANDMARK": {
+   "warn_hu": 0.25,
+   "fail_hu": 0.5
+  },
+  "PROPORTION_CROTCH": {
+   "warn": 0.02,
+   "fail": 0.04
+  },
+  "ELBOW_WAIST": {
+   "warn_hu": 0.2,
+   "fail_hu": 0.4,
+   "when": "upper_arm within 20deg of vertical"
+  },
+  "BONE_PAIR": {
+   "warn": 0.05,
+   "fail": 0.1,
+   "divide_foreshorten": true
+  },
+  "HEAD_COUNT": {
+   "warn": 0.25,
+   "fail": 0.5
+  },
+  "BALANCE": {
+   "warn_hu": 0.15,
+   "fail_hu": 0.4,
+   "mass_model": "balance.mass"
+  },
+  "CONTACT": {
+   "warn_hu": 0.15,
+   "fail_hu": 0.4
+  },
+  "CONTRAPPOSTO": {
+   "min_deg": 4,
+   "weight_hip_higher": true,
+   "applies": "idle"
+  },
+  "NECK_OVER_ANKLE": {
+   "warn_hu": 0.3,
+   "fail_hu": 0.6,
+   "applies": "idle"
+  },
+  "GESTURE_STRAIGHT": {
+   "min_dev_hu": 0.15
+  },
+  "ACTION_COMMIT": {
+   "warn_deg": 35,
+   "fail_deg": 20,
+   "applies": "action"
+  },
+  "SYMMETRY_STIFF": {
+   "pairs": 3,
+   "tol_deg": 3
+  },
+  "LIMB_SYMMETRIC": {
+   "corr": 0.9,
+   "min_dmu": 0.05
+  },
+  "LEG_CURVE_COUNT": {
+   "inner": 4,
+   "outer": 3
+  },
+  "JOINT_NARROW": {
+   "warn": 0.92,
+   "fail": 1.0,
+   "skip": "child"
+  },
+  "FORESHORTEN_CONSISTENT": {
+   "apply_below_scale": 0.9,
+   "cap_tol": 0.15
+  },
+  "OVERLAP_ORDER": {},
+  "HAND_SIZE": {
+   "warn": 0.15,
+   "fail": 0.3
+  },
+  "HAND_WRIST": {
+   "warn": [
+    1.05,
+    1.35
+   ],
+   "fail": [
+    0.95,
+    1.6
+   ]
+  },
+  "FINGER_ORDER": {},
+  "FINGER_LEN": {
+   "index_ring_tol": 0.05,
+   "little_to_ring_dip_L": 0.04
+  },
+  "GRIP_FIT": {
+   "warn": [
+    0.22,
+    0.38
+   ],
+   "fail": [
+    0.15,
+    0.5
+   ]
+  },
+  "STAFF_HANDS": {
+   "warn_hu": [
+    1.5,
+    2.5
+   ],
+   "fail_hu": [
+    1.0,
+    3.2
+   ]
+  },
+  "FOOT_SIZE": {
+   "warn": 0.15,
+   "fail": 0.3
+  },
+  "ANKLE_BONES": {}
+ },
+ "balance_data": {
+  "value": 0.36,
+  "spread": 0.54,
+  "n": 251,
+  "source": "measured",
+  "cites": [
+   "DATA/characters/SUMMARY.md: standing centre-of-mass margin inside the support (H)"
+  ]
+ },
+ "hand_range": {
+  "palm_L": {
+   "value": 0.53,
+   "spread": 0.1,
+   "n": 20,
+   "source": "measured",
+   "cites": [
+    "DATA/characters/SUMMARY.md"
+   ]
+  },
+  "finger_over_palm": {
+   "value": 1.04,
+   "spread": 0.39,
+   "n": 20,
+   "source": "measured",
+   "cites": [
+    "DATA/characters/SUMMARY.md"
+   ]
+  },
+  "note": "stylised range; template values kept (nearly all open hands, one book)"
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "id": "hands.pose_set",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "PASS",
+     "body": "0afff75ca5117e15",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "dark_skin_palm",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/dark_skin_palm.png",
+       "sha": "e0f0ec72fd06fc36",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "left_hand_turned",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/left_hand_turned.png",
+       "sha": "b1cfd84bce3614e4",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "small_thumb_view",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/small_thumb_view.png",
+       "sha": "50c23ddf1949945e",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:14:00"
+    },
+    {
+     "auto": "PASS",
+     "body": "0afff75ca5117e15",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "dark_skin_palm",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/dark_skin_palm.png",
+       "sha": "e0f0ec72fd06fc36",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "left_hand_turned",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/left_hand_turned.png",
+       "sha": "b1cfd84bce3614e4",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "small_thumb_view",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/small_thumb_view.png",
+       "sha": "50c23ddf1949945e",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:16:40"
+    },
+    {
+     "auto": "PASS",
+     "body": "db3480fe274d9d4a",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "dark_skin_palm",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/dark_skin_palm.png",
+       "sha": "74282584a2c279c5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "left_hand_turned",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/left_hand_turned.png",
+       "sha": "04027278fd784f9e",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "small_thumb_view",
+       "gates": [],
+       "png": "hands.pose_set/eval/1.0.0/small_thumb_view.png",
+       "sha": "dbf86aec1a75f8c7",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:24:19"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "hand_drop_shadow",
+     "note": "seen on the first render of this recipe; judged by looking"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "db3480fe274d9d4a",
+     "name": "default",
+     "params": {
+      "L": 90,
+      "cell": 130,
+      "poses": [
+       "relaxed",
+       "fist"
+      ]
+     },
+     "png": "regress/1.0.0/default.png",
+     "sha": "8635811c98cd302b"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

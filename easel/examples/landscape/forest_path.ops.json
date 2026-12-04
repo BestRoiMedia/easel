@@ -1,0 +1,332 @@
+{
+ "canvas": [
+  1400,
+  900
+ ],
+ "ops": [
+  {
+   "op": "camera3d",
+   "name": "cam",
+   "eye": [
+    0,
+    1.7,
+    -3
+   ],
+   "yaw": 3,
+   "fov": 52,
+   "horizon_frac": 0.62
+  },
+  {
+   "op": "land_env",
+   "camera": "cam",
+   "time": "morning",
+   "season": "summer"
+  },
+  {
+   "op": "sky3d",
+   "camera": "cam"
+  },
+  {
+   "op": "cloud3d",
+   "camera": "cam",
+   "name": "high",
+   "kind": "cirrus",
+   "alt": 5200,
+   "at": [
+    0,
+    7000
+   ],
+   "size": [
+    3200,
+    900
+   ],
+   "count": 3,
+   "spread": [
+    7000,
+    6000
+   ],
+   "seed": 2
+  },
+  {
+   "op": "terrain3d",
+   "camera": "cam",
+   "name": "land",
+   "seed": 7,
+   "base": 0,
+   "eye_clear": 1.65,
+   "hills": [
+    {
+     "at": [
+      -26,
+      60
+     ],
+     "h": 9,
+     "r": [
+      24,
+      60
+     ],
+     "rot": 10
+    },
+    {
+     "at": [
+      32,
+      70
+     ],
+     "h": 7,
+     "r": [
+      20,
+      70
+     ],
+     "rot": -6
+    },
+    {
+     "at": [
+      10,
+      140
+     ],
+     "h": 14,
+     "r": [
+      90,
+      40
+     ]
+    },
+    {
+     "at": [
+      -5,
+      12
+     ],
+     "h": 0.4,
+     "r": [
+      4,
+      8
+     ]
+    }
+   ],
+   "ridges": [
+    {
+     "line": [
+      [
+       -700,
+       1000
+      ],
+      [
+       -200,
+       900
+      ],
+      [
+       300,
+       1040
+      ],
+      [
+       900,
+       900
+      ]
+     ],
+     "h": 110,
+     "r": 220,
+     "rough": 0.45
+    }
+   ],
+   "noise": [
+    {
+     "amp": 0.55,
+     "wl": 13
+    },
+    {
+     "amp": 0.16,
+     "wl": 3.6
+    }
+   ],
+   "tuft_spacing": 34
+  },
+  {
+   "op": "path3d",
+   "camera": "cam",
+   "name": "trail",
+   "points": [
+    [
+     0.4,
+     -1
+    ],
+    [
+     1.6,
+     6
+    ],
+    [
+     -0.8,
+     15
+    ],
+    [
+     2.4,
+     26
+    ],
+    [
+     -1.8,
+     44
+    ],
+    [
+     3.2,
+     64
+    ],
+    [
+     0.6,
+     96
+    ],
+    [
+     4,
+     140
+    ]
+   ],
+   "w": 2.2
+  },
+  {
+   "op": "scatter3d",
+   "camera": "cam",
+   "name": "wood",
+   "kind": "tree",
+   "species": {
+    "pine": 5,
+    "birch": 2,
+    "oak": 2
+   },
+   "region": [
+    [
+     -60,
+     16
+    ],
+    [
+     60,
+     16
+    ],
+    [
+     80,
+     220
+    ],
+    [
+     -80,
+     220
+    ]
+   ],
+   "count": 76,
+   "spacing": 7.5,
+   "h": [
+    11,
+    20
+   ],
+   "avoid": [
+    "trail"
+   ],
+   "cluster": 0.3,
+   "seed": 3
+  },
+  {
+   "op": "tree3d",
+   "camera": "cam",
+   "name": "oak1",
+   "species": "oak",
+   "at": [
+    -13,
+    21
+   ],
+   "h": 21,
+   "seed": 5
+  },
+  {
+   "op": "tree3d",
+   "camera": "cam",
+   "name": "birch1",
+   "species": "birch",
+   "at": [
+    7.5,
+    13
+   ],
+   "h": 15,
+   "seed": 2
+  },
+  {
+   "op": "rock3d",
+   "camera": "cam",
+   "name": "boulder1",
+   "at": [
+    -3.6,
+    6.5
+   ],
+   "size": [
+    2.6,
+    1.3,
+    2.0
+   ],
+   "seed": 4,
+   "fracture": 2,
+   "moss": 0.7
+  },
+  {
+   "op": "plant3d",
+   "camera": "cam",
+   "name": "ferns1",
+   "species": "fern",
+   "at": [
+    -3.0,
+    4.2
+   ],
+   "h": 0.8,
+   "count": 6,
+   "spread": 1.6,
+   "seed": 2
+  },
+  {
+   "op": "plant3d",
+   "camera": "cam",
+   "name": "ferns2",
+   "species": "fern",
+   "at": [
+    3.6,
+    3.2
+   ],
+   "h": 0.85,
+   "count": 8,
+   "spread": 1.8,
+   "seed": 5
+  },
+  {
+   "op": "plant3d",
+   "camera": "cam",
+   "name": "flowers1",
+   "species": "wildflower",
+   "at": [
+    2.2,
+    7.5
+   ],
+   "h": 0.5,
+   "count": 7,
+   "spread": 1.2,
+   "seed": 3
+  },
+  {
+   "op": "story3d",
+   "camera": "cam",
+   "name": "details",
+   "brief": "a lost traveller on a forest path, pilgrim journey",
+   "path": "trail"
+  },
+  {
+   "op": "frame3d",
+   "camera": "cam",
+   "name": "bough",
+   "kind": "bough",
+   "side": "top_right",
+   "reach": 0.45,
+   "droop": 0.16,
+   "seed": 4
+  },
+  {
+   "op": "frame3d",
+   "camera": "cam",
+   "name": "grass_fg",
+   "kind": "grass",
+   "height": 0.14,
+   "count": 150,
+   "seed": 2
+  }
+ ]
+}

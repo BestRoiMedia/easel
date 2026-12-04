@@ -1,0 +1,367 @@
+{
+ "id": "hands.staff_grip",
+ "version": "1.0.0",
+ "domain": "hands",
+ "title": "Two hands gripping a shaft (bo staff, spear, broom)",
+ "summary": "Two hand grips on a straight shaft, the shaft running between each hand's back and front layers so fingers wrap it. The R02 correction: no finger boxes, no loop thumb.",
+ "canvas": {
+  "w": "=w",
+  "h": "=h_c",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {
+  "h_c": "w*.85",
+  "mx": "w*.5",
+  "my": "h_c*.5",
+  "dir_v": "dir_deg"
+ },
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "w": {
+   "type": "number",
+   "default": 560,
+   "min": 360,
+   "max": 1000,
+   "source": "estimated",
+   "note": ""
+  },
+  "L": {
+   "type": "number",
+   "default": 110,
+   "min": 80,
+   "max": 180,
+   "source": "estimated",
+   "note": "hand length"
+  },
+  "dir_deg": {
+   "type": "number",
+   "default": 65,
+   "min": 20,
+   "max": 160,
+   "source": "estimated",
+   "note": "shaft direction, degrees from image x axis; 90 is vertical"
+  },
+  "sep": {
+   "type": "number",
+   "default": 130,
+   "min": 90,
+   "max": 220,
+   "source": "estimated",
+   "note": "distance between grip centres along the shaft"
+  },
+  "extend_up": {
+   "type": "number",
+   "default": 3,
+   "min": 1,
+   "max": 5,
+   "source": "estimated",
+   "note": "shaft past the top hand, in hand lengths"
+  },
+  "extend_down": {
+   "type": "number",
+   "default": 3,
+   "min": 1,
+   "max": 5,
+   "source": "estimated",
+   "note": "shaft past the bottom hand"
+  },
+  "skin": {
+   "type": "color",
+   "default": "#e9c8ae",
+   "source": "choice",
+   "note": ""
+  },
+  "prop": {
+   "type": "color",
+   "default": "#8a6642",
+   "source": "choice",
+   "note": ""
+  },
+  "key_x": {
+   "type": "number",
+   "default": -0.55,
+   "min": -1,
+   "max": 1,
+   "source": "choice",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette and layer order: back fingers, shaft, front hands",
+   "check": "layer order is hands_back, prop, hands",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "skin": {
+       "base": "=skin",
+       "shadow": "=mix(skin,'#a8505a',.3)"
+      },
+      "wood": {
+       "base": "=prop",
+       "shadow": "=mix(prop,'#000000',.32)"
+      }
+     }
+    },
+    {
+     "op": "layer",
+     "name": "hands_back",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "prop",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hands",
+     "kind": "vector"
+    },
+    {
+     "op": "light_guide",
+     "id": "key",
+     "as": "key",
+     "dir": [
+      "=key_x",
+      -0.75,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grip_hands",
+   "title": "Each hand solved around the shaft axis",
+   "check": "the near fingers wrap toward the viewer, thumb opposes them",
+   "ops": [
+    {
+     "op": "hand",
+     "id": "{{p}}a",
+     "layer": "hands",
+     "side": "r",
+     "at": [
+      "=mx-cos(dir_deg)*sep*.5",
+      "=my+sin(dir_deg)*sep*.5"
+     ],
+     "L": "=L",
+     "pose": "grip",
+     "grip": {
+      "at": [
+       "=mx-cos(dir_deg)*sep*.5",
+       "=my+sin(dir_deg)*sep*.5"
+      ],
+      "dir": "=dir_deg"
+     }
+    },
+    {
+     "op": "hand",
+     "id": "{{p}}b",
+     "layer": "hands",
+     "side": "l",
+     "at": [
+      "=mx+cos(dir_deg)*sep*.5",
+      "=my-sin(dir_deg)*sep*.5"
+     ],
+     "L": "=L",
+     "pose": "grip",
+     "grip": {
+      "at": [
+       "=mx+cos(dir_deg)*sep*.5",
+       "=my-sin(dir_deg)*sep*.5"
+      ],
+      "dir": "=dir_deg"
+     }
+    }
+   ]
+  },
+  {
+   "id": "shaft",
+   "title": "Shaft through the grip centres, between the layers",
+   "check": "the shaft disappears behind the fingers and reappears; no finger drawn through it",
+   "ops": [
+    {
+     "op": "held_prop",
+     "id": "{{p}}staff",
+     "hands": [
+      "{{p}}a",
+      "{{p}}b"
+     ],
+     "layer": "prop",
+     "fill": "wood",
+     "extend": [
+      "=extend_up*L/40",
+      "=extend_down*L/40"
+     ]
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "steep",
+   "params": {
+    "dir_deg": 75
+   }
+  },
+  {
+   "name": "shallow",
+   "params": {
+    "dir_deg": 25
+   }
+  },
+  {
+   "name": "reverse",
+   "params": {
+    "dir_deg": 130
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "key_x": -0.55
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "key_x": 0.55
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "layer",
+   "light_guide",
+   "hand",
+   "held_prop"
+  ],
+  "templates": [
+   "templates/hand.json"
+  ],
+  "recipes": [
+   "hands.pose_set"
+  ]
+ },
+ "assumptions": [
+  "Standalone hands in a plane; on a figure use hand with figure and grip {other}, see held_prop example.",
+  "held_prop draws a straight shaft."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Shaft passes between the back and front layers of each grip",
+    "source": "hands.py header, tests/test_hands.py held_prop_binds; R02",
+    "kind": "code"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "sep 90-220 and dir 20-160",
+    "basis": "held-out renders"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Hand length 110 default",
+    "why": "finger forms read above 100 px"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "finger_grid_box",
+   "what": "Hands were boxes with a ruled grid of finger lines and a loop drawn on top",
+   "cause": "Finger lines drawn as a pattern on a block instead of solved fingers on a shaft",
+   "correction": "Solve the grip with the hand op, pose grip, and run the shaft between the layers",
+   "evidence": [
+    "examples/kai/rounds/M_hands.png",
+    "examples/kai/rounds/V6_hands_zoom.png"
+   ],
+   "benchmark": "R02",
+   "bad": {
+    "L": 80,
+    "sep": 90
+   },
+   "good": {
+    "L": 120,
+    "sep": 140
+   },
+   "detector": null,
+   "note": "the recorded defect came from the old figure ops; this recipe's solved grips do not reproduce it, so the pair (small tight grip vs readable grip) is judged by looking. Engine GRIP codes guard the geometry"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "spear_shallow",
+    "params": {
+     "dir_deg": 30,
+     "sep": 160,
+     "skin": "#c8a085",
+     "prop": "#5c6a4a"
+    }
+   },
+   {
+    "name": "broom_reverse_dark",
+    "params": {
+     "dir_deg": 118,
+     "skin": "#7c5238",
+     "prop": "#b89a5a",
+     "L": 130,
+     "sep": 180
+    }
+   },
+   {
+    "name": "short_grip_near_vertical",
+    "params": {
+     "dir_deg": 85,
+     "sep": 100,
+     "skin": "#f2d7c5",
+     "prop": "#3a3a44"
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes",
+    "absent": [
+     "GRIP_THROUGH",
+     "GRIP_SEAT",
+     "FINGER_ORDER"
+    ]
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {}
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

@@ -1,0 +1,284 @@
+{
+ "easel_brief": 1,
+ "title": "Kai braces the staff",
+ "request": "Kai, an adult staff fighter, braced low with the staff across her body, ponytail whipping behind her. Full figure, anime cel look. It must stay readable at game size.",
+ "subjects": [
+  {
+   "id": "kai",
+   "entity": "kai",
+   "kind": "character",
+   "name": "Kai",
+   "description": "lean adult staff fighter in a wide, grounded guard",
+   "identifying_features": [
+    "very long indigo ponytail",
+    "amber eyes",
+    "short fringe cut in angular points",
+    "red staff with teal diamond-wrap grips and gold end caps"
+   ],
+   "age": {
+    "value": "adult",
+    "origin": "given",
+    "binding": "required",
+    "evidence": "adult woman martial artist (Mitch's established design)"
+   },
+   "age_years": 24,
+   "sex": "f",
+   "build": {
+    "value": "athletic",
+    "origin": "ai",
+    "binding": "choice",
+    "why": "a fighter who has to carry a long staff",
+    "explore": [
+     "slim"
+    ]
+   },
+   "proportions": {
+    "value": "long-limbed, a wide base, the staff longer than she is tall",
+    "origin": "ai",
+    "binding": "choice"
+   },
+   "costume": [
+    "teal sleeveless high-collar top, midriff bare",
+    "dark diagonal strap across the chest",
+    "red waist sash with one hanging tail",
+    "slate leggings",
+    "cream wrist wraps",
+    "dark ankle boots with cream cuffs"
+   ],
+   "personality": [
+    "fierce",
+    "disciplined",
+    "reckless"
+   ],
+   "action": "bracing low, staff held diagonally across the body in both hands, gripping at the wrapped sections",
+   "expression": "determined",
+   "gaze": "past the staff tip at an opponent off frame right",
+   "focal": [
+    "eyes",
+    "weapon"
+   ]
+  }
+ ],
+ "story": {
+  "moment": {
+   "value": "the half second before she moves: the opponent has stepped in and she has dropped her weight",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "goal_physical": "hold the line of the courtyard gate",
+  "stakes_on_fail": "the gate falls and the village behind it with it",
+  "emotional_start": "uneasy",
+  "emotional_end": "committed",
+  "central_character": "kai"
+ },
+ "mood": {
+  "value": "anger",
+  "origin": "inferred",
+  "binding": "choice",
+  "why": "fierce and determined: emotion_palettes anger, controlled rather than rage"
+ },
+ "environment": {
+  "place": {
+   "value": "a walled training courtyard at the edge of a mountain village, only suggested",
+   "origin": "ai",
+   "binding": "choice",
+   "explore": [
+    "a plain gradient backdrop"
+   ]
+  },
+  "setting_tags": [
+   "japanese"
+  ],
+  "time_of_day": {
+   "value": "afternoon",
+   "origin": "ai",
+   "binding": "choice",
+   "explore": [
+    "golden_hour"
+   ]
+  },
+  "atmosphere": {
+   "value": "dry, bright, dust lifting off the stones",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "weather": {
+   "value": "wind",
+   "origin": "ai",
+   "binding": "choice",
+   "why": "gives the ponytail a reason to stream"
+  }
+ },
+ "camera": {
+  "height": {
+   "value": "waist",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "angle": {
+   "value": "low",
+   "origin": "ai",
+   "binding": "choice",
+   "why": "subject dominant",
+   "explore": [
+    "eye_level"
+   ]
+  },
+  "viewpoint": "three_quarter",
+  "shot": "WS",
+  "framing": "whole figure and whole staff inside the frame; ponytail may run close to the right edge"
+ },
+ "output": {
+  "w": 800,
+  "h": 920,
+  "ppu": 2.0,
+  "target_px": 512,
+  "use": "game character art",
+  "formats": [
+   "png",
+   "svg"
+  ]
+ },
+ "lighting": {
+  "key": {
+   "value": "sun, high and to the left",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "direction": {
+   "value": "upper left",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "quality": {
+   "value": "hard",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "temperature": {
+   "value": "warm",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "intent": {
+   "value": "one crisp shadow shape per form, so she reads instantly",
+   "origin": "ai",
+   "binding": "choice"
+  }
+ },
+ "colour": {
+  "intent": {
+   "value": "cool slate world, indigo hair against it, red staff as the one loud voice",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "saturation": {
+   "value": "strong",
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "key_colours": [
+   "indigo",
+   "teal",
+   "crimson",
+   "amber"
+  ],
+  "avoid": [
+   "pure black ink"
+  ]
+ },
+ "treatment": {
+  "idiom": "anime",
+  "realism": {
+   "value": 0.25,
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "exaggeration": {
+   "value": 0.4,
+   "origin": "ai",
+   "binding": "choice"
+  },
+  "simplification": {
+   "value": 0.6,
+   "origin": "ai",
+   "binding": "choice"
+  }
+ },
+ "requirements": [
+  {
+   "text": "very long indigo ponytail",
+   "entity": "kai.hair",
+   "attr": "hair",
+   "source": "Mitch, original Kai character"
+  },
+  {
+   "text": "staff held in both hands with teal wraps visible",
+   "entity": "kai.staff",
+   "attr": "staff",
+   "source": "Mitch, original Kai character"
+  },
+  {
+   "text": "red waist sash with a hanging tail",
+   "entity": "kai.sash",
+   "attr": "sash",
+   "source": "Mitch, original Kai character"
+  }
+ ],
+ "prohibitions": [
+  {
+   "text": "do not change her hair colour",
+   "entity": "kai.hair",
+   "attrs": [
+    "hair.colour"
+   ],
+   "match": [
+    "hair colour"
+   ],
+   "source": "Mitch, character bible"
+  },
+  {
+   "text": "do not shorten the staff below her height",
+   "entity": "kai.staff",
+   "attrs": [
+    "staff.length"
+   ],
+   "source": "Mitch, character bible"
+  },
+  {
+   "text": "no sleeves on the top",
+   "entity": "kai.costume",
+   "match": [
+    "add sleeves",
+    "sleeves"
+   ],
+   "source": "Mitch, character bible"
+  }
+ ],
+ "goals": {
+  "readability": 4,
+  "motion": 3,
+  "likeness": 2,
+  "detail": 1
+ },
+ "goals_origin": "given",
+ "corrections": [
+  {
+   "entity": "kai.hand_l",
+   "text": "the thumb wraps over the staff, it must not sit on top of the fingers",
+   "instruction": {
+    "grip": "power",
+    "thumb": "wraps_opposite"
+   },
+   "source": "Mitch, round 3 review"
+  },
+  {
+   "entity": "kai.hair",
+   "text": "the ponytail starts at the crown tie point, not behind the ear",
+   "instruction": {
+    "tie_point": "crown"
+   },
+   "source": "Mitch, round 2 review"
+  }
+ ]
+}

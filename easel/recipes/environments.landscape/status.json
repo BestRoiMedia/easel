@@ -1,0 +1,333 @@
+{
+ "id": "environments.landscape",
+ "versions": {
+  "1.0.0": {
+   "assessments": [
+    {
+     "body": "35986e1e83911fdc",
+     "by": "claude phase 33",
+     "cases": {
+      "evening_wide": {
+       "appeal": {
+        "evidence": "tree masses",
+        "judgement": "Attractive, autumn colour works"
+       },
+       "closeups": [
+        "face and hair at 2x (rv sheet, full image beside crop)"
+       ],
+       "construction": {
+        "evidence": "full image",
+        "judgement": "Depth holds: hero tree overlaps the sky; path recedes; trees shrink"
+       },
+       "finish": {
+        "evidence": "lower left",
+        "judgement": "Foreground grass is large and plain"
+       },
+       "full_res_read": true,
+       "readability": {
+        "evidence": "warm trees against the sky gradient",
+        "judgement": "Clear"
+       }
+      },
+      "high_horizon_spring": {
+       "appeal": {
+        "evidence": "spring trees",
+        "judgement": "Most attractive of the set"
+       },
+       "closeups": [
+        "face and hair at 2x (rv sheet, full image beside crop)"
+       ],
+       "construction": {
+        "evidence": "full image and crop",
+        "judgement": "Good: layered hills and the receding path"
+       },
+       "finish": {
+        "evidence": "path close crop",
+        "judgement": "Path tufts are slightly repetitive"
+       },
+       "full_res_read": true,
+       "readability": {
+        "evidence": "foreground to distance",
+        "judgement": "Very clear"
+       }
+      },
+      "winter_sparse": {
+       "appeal": {
+        "evidence": "silhouettes",
+        "judgement": "Bold and simple"
+       },
+       "closeups": [
+        "face and hair at 2x (rv sheet, full image beside crop)"
+       ],
+       "construction": {
+        "evidence": "crop",
+        "judgement": "Good: snow planes and path; tree scale consistent"
+       },
+       "finish": {
+        "evidence": "path crop",
+        "judgement": "Path grass tufts look spiky at close range"
+       },
+       "full_res_read": true,
+       "readability": {
+        "evidence": "dark pines on snow",
+        "judgement": "Clear"
+       }
+      }
+     },
+     "note": "Clean storybook landscapes with real depth. Foregrounds are plain and trees repeat; not painterly.",
+     "verdict": "pass",
+     "when": "2026-11-08T19:28:31"
+    }
+   ],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "35986e1e83911fdc",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "winter_sparse",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "LAND_DETAIL_FALLOFF",
+           "VALUE_EXTREMES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/winter_sparse.png",
+       "sha": "bed6e8e6dca18a92",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "evening_wide",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "LINE_UNIFORM"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/evening_wide.png",
+       "sha": "dbf116340adb4d1d",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "high_horizon_spring",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "VALUE_EXTREMES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/high_horizon_spring.png",
+       "sha": "692575c51d727890",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:13:09"
+    },
+    {
+     "auto": "PASS",
+     "body": "35986e1e83911fdc",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "winter_sparse",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "LAND_DETAIL_FALLOFF",
+           "VALUE_EXTREMES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/winter_sparse.png",
+       "sha": "bed6e8e6dca18a92",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "evening_wide",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "LINE_UNIFORM"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/evening_wide.png",
+       "sha": "dbf116340adb4d1d",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "high_horizon_spring",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "VALUE_EXTREMES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/high_horizon_spring.png",
+       "sha": "692575c51d727890",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:15:50"
+    },
+    {
+     "auto": "PASS",
+     "body": "35986e1e83911fdc",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "winter_sparse",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "LAND_DETAIL_FALLOFF",
+           "VALUE_EXTREMES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/winter_sparse.png",
+       "sha": "bed6e8e6dca18a92",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "evening_wide",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "LINE_UNIFORM"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/evening_wide.png",
+       "sha": "dbf116340adb4d1d",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "high_horizon_spring",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "VALUE_EXTREMES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.landscape/eval/1.0.0/high_horizon_spring.png",
+       "sha": "692575c51d727890",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:22:59"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "flat_bands",
+     "note": "judged by eye"
+    }
+   ],
+   "history": [
+    {
+     "body": "35986e1e83911fdc",
+     "reason": "Held-out scenes read at full size and close up; gates pass",
+     "to": "reviewed",
+     "when": "2026-11-08T19:28:31"
+    }
+   ],
+   "regressions": [
+    {
+     "body": "35986e1e83911fdc",
+     "name": "default",
+     "params": {
+      "trees": 8
+     },
+     "png": "regress/1.0.0/default.png",
+     "sha": "1a6e6825091754c9"
+    }
+   ],
+   "status": "reviewed"
+  }
+ }
+}

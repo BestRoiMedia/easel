@@ -1,0 +1,1084 @@
+[
+{
+"op": "palette",
+"colors": {
+"ink": "#1b1730",
+"white": "#fffaf6",
+"floor": "#3d4366",
+"bg1": "#59628c",
+"bg2": "#b9c2e6",
+"skin": {
+"base": "#f6d9c8",
+"shadow": "#e2a99a",
+"deep": "#c98a80"
+},
+"top": {
+"base": "#21909a",
+"shadow": "#145c6e",
+"deep": "#0f4655",
+"lining": "#0f4655",
+"line": "#0c3a44",
+"fold": "#145068"
+},
+"tr": {
+"base": "#4e4470",
+"shadow": "#352d4e",
+"deep": "#292240",
+"lining": "#241f36",
+"line": "#221c38",
+"fold": "#352d4e"
+},
+"sash": {
+"base": "#c8283f",
+"shadow": "#8d1a2f",
+"deep": "#6c1224"
+},
+"wood": {
+"base": "#6d4426",
+"shadow": "#46291a"
+},
+"brass": "#d4a245",
+"hair": "#3f33a8",
+"keylight": "#fff0d8",
+"rimcol": "#b8f0ff"
+}
+},
+{
+"op": "weights",
+"outer": 2.4,
+"inner": 1.5,
+"detail": 0.85
+},
+{
+"op": "layer",
+"name": "pose",
+"kind": "vector",
+"draft": true
+},
+{
+"op": "layer",
+"name": "bg",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "floor",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "h_hair_back",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "hands_back_far",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "body",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "h_body",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "feet",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "trousers",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "top",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "sash",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "h_head",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "h_features",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "h_hair_front",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "hands_back",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "prop",
+"kind": "vector"
+},
+{
+"op": "layer",
+"name": "hands",
+"kind": "vector"
+},
+{
+"op": "gradient_fill",
+"id": "wall",
+"layer": "bg",
+"region": {
+"poly": [
+[
+0,
+0
+],
+[
+800,
+0
+],
+[
+800,
+920
+],
+[
+0,
+920
+]
+]
+},
+"gradient": {
+"type": "radial",
+"center": [
+360,
+410
+],
+"r": 720,
+"stops": [
+[
+0,
+"#8fa3b8"
+],
+[
+0.6,
+"#6b7498"
+],
+[
+1,
+"#4f5680"
+]
+],
+"interp": "oklab"
+}
+},
+{
+"op": "shape",
+"layer": "floor",
+"id": "shadow_pool",
+"shape": {
+"type": "ellipse",
+"c": [
+395,
+840
+],
+"r": [
+300,
+20
+]
+},
+"fill": "floor",
+"line": null,
+"opacity": 0.75
+},
+{
+"op": "figure",
+"name": "kai",
+"root": [
+395,
+500
+],
+"hu": 92,
+"style": "anime",
+"build": "heroine_avg",
+"layer": "pose",
+"rig": {
+"yaw": -16,
+"plant": true,
+"ground_y": 866,
+"pelvis": {
+"twist": -6,
+"hike": 4
+},
+"spine": {
+"side": 5,
+"twist": 14,
+"bend": 4
+},
+"neck": {
+"turn": -6,
+"side": 2
+},
+"head": {
+"turn": -10,
+"side": -3
+},
+"leg_l": {
+"flex": 16,
+"abduct": 30,
+"knee": 34,
+"rotate": 14
+},
+"leg_r": {
+"flex": 8,
+"abduct": 34,
+"knee": 22,
+"rotate": 18
+},
+"foot_l": {
+"out": 34,
+"flat": true
+},
+"foot_r": {
+"out": 30,
+"flat": true
+},
+"reach": {
+"hand_r": {
+"to": [
+-0.95,
+1.72,
+1.15
+],
+"hint": [
+-2.0,
+1.2,
+0.3
+]
+},
+"hand_l": {
+"to": [
+1.05,
+0.15,
+0.95
+],
+"hint": [
+2.1,
+0.9,
+0.2
+]
+}
+}
+}
+},
+{
+"op": "body",
+"figure": "kai",
+"layer": "body",
+"marks": true,
+"head": false
+},
+{
+"op": "garment",
+"figure": "kai",
+"id": "tr",
+"type": "trousers",
+"layer": "trousers",
+"fill": "tr",
+"fit": "tight",
+"material": "twill",
+"drape": {
+"style": "anime",
+"density": 0.5,
+"seed": 3
+}
+},
+{
+"op": "garment",
+"figure": "kai",
+"id": "shirt",
+"type": "tee",
+"layer": "top",
+"fill": "top",
+"fit": "tight",
+"material": "knit",
+"over": [
+"tr"
+],
+"tucked": true,
+"hem": {
+"to": "waist"
+},
+"sleeves": "none",
+"neckline": {
+"shape": "high",
+"depth": 0.03,
+"width": 0.01
+},
+"drape": {
+"style": "anime",
+"density": 0.4,
+"seed": 5
+}
+},
+{
+"op": "shape",
+"layer": "sash",
+"id": "sash_tail",
+"shape": {
+"type": "poly",
+"points": [
+[
+429.26,
+488.43
+],
+[
+425.41,
+501.47
+],
+[
+422.02,
+514.41
+],
+[
+419.48,
+527.15
+],
+[
+418.16,
+539.64
+],
+[
+418.31,
+551.79
+],
+[
+420.1,
+563.59
+],
+[
+423.54,
+575.02
+],
+[
+428.58,
+586.11
+],
+[
+435.0,
+596.89
+],
+[
+442.51,
+607.42
+],
+[
+450.74,
+617.8
+],
+[
+459.28,
+628.11
+],
+[
+467.69,
+638.46
+],
+[
+475.55,
+648.92
+],
+[
+484.0,
+659.25
+],
+[
+493.39,
+669.37
+],
+[
+500.91,
+679.91
+],
+[
+514.66,
+676.88
+],
+[
+515.55,
+664.5
+],
+[
+515.42,
+652.34
+],
+[
+511.77,
+640.95
+],
+[
+505.5,
+630.14
+],
+[
+498.44,
+619.5
+],
+[
+490.95,
+608.96
+],
+[
+483.43,
+598.42
+],
+[
+476.28,
+587.8
+],
+[
+469.86,
+577.02
+],
+[
+464.46,
+566.02
+],
+[
+460.3,
+554.75
+],
+[
+457.47,
+543.18
+],
+[
+455.97,
+531.32
+],
+[
+455.71,
+519.19
+],
+[
+456.46,
+506.83
+],
+[
+457.94,
+494.31
+],
+[
+459.8,
+481.71
+]
+]
+},
+"fill": "sash"
+},
+{
+"op": "stroke",
+"layer": "sash",
+"id": "sash_tail_fold",
+"gesture": {
+"g": "points",
+"points": [
+[
+437.61,
+498.79
+],
+[
+434.93,
+511.56
+],
+[
+433.07,
+524.17
+],
+[
+432.34,
+536.52
+],
+[
+433.0,
+548.56
+],
+[
+435.17,
+560.28
+],
+[
+438.89,
+571.65
+],
+[
+444.06,
+582.7
+],
+[
+450.48,
+593.48
+],
+[
+457.86,
+604.05
+],
+[
+465.82,
+614.49
+],
+[
+473.97,
+624.88
+],
+[
+481.87,
+635.34
+],
+[
+489.13,
+645.93
+],
+[
+495.78,
+656.66
+]
+],
+"smooth": true,
+"tremor": 0,
+"pressure": "even",
+"speed": "even"
+},
+"color": "sash.shadow",
+"weight": 1.2
+},
+{
+"op": "shape",
+"layer": "sash",
+"id": "sash_band",
+"shape": {
+"type": "poly",
+"points": [
+[
+331.41,
+472.38
+],
+[
+336.47,
+473.28
+],
+[
+341.51,
+474.07
+],
+[
+346.55,
+474.75
+],
+[
+351.58,
+475.33
+],
+[
+356.6,
+475.8
+],
+[
+361.61,
+476.16
+],
+[
+366.61,
+476.43
+],
+[
+371.61,
+476.58
+],
+[
+376.6,
+476.63
+],
+[
+381.58,
+476.57
+],
+[
+386.55,
+476.41
+],
+[
+391.52,
+476.14
+],
+[
+396.47,
+475.77
+],
+[
+401.42,
+475.29
+],
+[
+406.36,
+474.7
+],
+[
+411.29,
+474.01
+],
+[
+416.22,
+473.22
+],
+[
+421.14,
+472.31
+],
+[
+426.04,
+471.31
+],
+[
+430.95,
+470.19
+],
+[
+435.84,
+468.97
+],
+[
+440.72,
+467.65
+],
+[
+445.6,
+466.22
+],
+[
+450.47,
+464.68
+],
+[
+455.33,
+463.04
+],
+[
+457.41,
+490.56
+],
+[
+452.56,
+492.39
+],
+[
+447.7,
+494.1
+],
+[
+442.84,
+495.69
+],
+[
+437.96,
+497.16
+],
+[
+433.08,
+498.51
+],
+[
+428.19,
+499.73
+],
+[
+423.29,
+500.83
+],
+[
+418.38,
+501.82
+],
+[
+413.46,
+502.68
+],
+[
+408.53,
+503.41
+],
+[
+403.59,
+504.03
+],
+[
+398.64,
+504.53
+],
+[
+393.68,
+504.9
+],
+[
+388.72,
+505.15
+],
+[
+383.74,
+505.28
+],
+[
+378.76,
+505.29
+],
+[
+373.77,
+505.18
+],
+[
+368.76,
+504.95
+],
+[
+363.75,
+504.59
+],
+[
+358.73,
+504.11
+],
+[
+353.7,
+503.51
+],
+[
+348.66,
+502.79
+],
+[
+343.61,
+501.95
+],
+[
+338.56,
+500.99
+],
+[
+333.49,
+499.91
+]
+]
+},
+"fill": "sash"
+},
+{
+"op": "shape",
+"layer": "sash",
+"id": "sash_knot",
+"shape": {
+"type": "poly",
+"points": [
+[
+457.41,
+485.07
+],
+[
+456.84,
+487.81
+],
+[
+455.17,
+490.3
+],
+[
+452.56,
+492.32
+],
+[
+449.24,
+493.71
+],
+[
+445.49,
+494.32
+],
+[
+441.66,
+494.11
+],
+[
+438.09,
+493.1
+],
+[
+435.09,
+491.38
+],
+[
+432.93,
+489.1
+],
+[
+431.79,
+486.45
+],
+[
+431.79,
+483.69
+],
+[
+432.93,
+481.05
+],
+[
+435.09,
+478.77
+],
+[
+438.09,
+477.04
+],
+[
+441.66,
+476.03
+],
+[
+445.49,
+475.83
+],
+[
+449.24,
+476.44
+],
+[
+452.56,
+477.82
+],
+[
+455.17,
+479.85
+],
+[
+456.84,
+482.34
+]
+]
+},
+"fill": "sash"
+},
+{
+"op": "head",
+"name": "kai_head",
+"at": [
+392.16,
+263.13
+],
+"h": 92,
+"yaw": -23.811844219468668,
+"pitch": -2,
+"roll": -1.2730318042763002,
+"character": {
+"sex": "f",
+"age": 26,
+"eye_w": 0.214,
+"hw": 0.362,
+"eye_tilt": 10.5,
+"brow_thick": 1.12,
+"mouth_w": 0.088,
+"chin_w": 0.046,
+"asym": {
+"brow_y": -0.005
+}
+},
+"layer_prefix": "h_",
+"collar": false,
+"expression": {
+"emotion": "determined",
+"intensity": 0.6
+},
+"light": [
+-0.55,
+-0.75
+],
+"palette": {
+"skin": "#f6d9c8",
+"skin_shade": "#e2a99a",
+"skin_deep": "#c98a80",
+"hair": "#3f33a8",
+"hair_dk": "#2f2486",
+"hair_deep": "#201767",
+"hair_mid": "#5145c4",
+"hair_lit": "#938ce6",
+"brow": "#2a2076",
+"iris": "#d9890f",
+"iris_deep": "#8a4c08",
+"iris_lit": "#ffd878",
+"iris_rim": "#5a3006",
+"ink": "#1b1730"
+},
+"hair": {
+"style": "ponytail",
+"part": 12,
+"length": 1.3,
+"tail_side": 1,
+"wind": [
+0.5,
+0.05,
+0
+],
+"jagged": true
+}
+},
+{
+"op": "hand",
+"id": "kai_grip_hi",
+"figure": "kai",
+"side": "r",
+"layer": "hands",
+"back_layer": "hands_back",
+"pose": "grip",
+"grip": {
+"other": "l",
+"radius": 0.1
+},
+"fill": "skin",
+"shade": "skin.shadow",
+"line": "ink"
+},
+{
+"op": "hand",
+"id": "kai_grip_lo",
+"figure": "kai",
+"side": "l",
+"layer": "hands",
+"back_layer": "hands_back",
+"pose": "grip",
+"grip": {
+"other": "r",
+"radius": 0.1
+},
+"fill": "skin",
+"shade": "skin.shadow",
+"line": "ink"
+},
+{
+"op": "held_prop",
+"id": "staff",
+"layer": "prop",
+"hands": [
+"kai_grip_hi",
+"kai_grip_lo"
+],
+"extend": [
+3.2,
+3.2
+],
+"fill": "wood",
+"shade": "wood.shadow",
+"line": "ink"
+},
+{
+"op": "light_guide",
+"id": "key",
+"as": "key",
+"dir": [
+-0.55,
+-0.72,
+0.58
+],
+"intensity": 1.0,
+"color": "keylight"
+},
+{
+"op": "light_guide",
+"id": "rimlight",
+"as": "rim",
+"dir": [
+0.8,
+-0.2,
+-0.5
+],
+"intensity": 0.55,
+"color": "rimcol"
+},
+{
+"op": "light_pass",
+"id": "lp",
+"items": [
+"kai_arm_l",
+"kai_arm_r",
+"tr",
+"shirt",
+"sash_band",
+"sash_tail"
+],
+"treatment": "cel",
+"replace": [
+"shade"
+],
+"rim": false,
+"surfaces": {
+"shirt": {
+"material": "fabric"
+},
+"tr": {
+"material": "fabric"
+}
+}
+},
+{
+"op": "material_pass",
+"id": "mp",
+"items": [
+"tr",
+"shirt",
+"sash_band",
+"sash_tail"
+],
+"treatment": "cel",
+"surfaces": {
+"shirt": {
+"material": "fabric"
+},
+"tr": {
+"material": "fabric"
+},
+"sash_band": {
+"material": "fabric"
+},
+"sash_tail": {
+"material": "fabric"
+}
+},
+"env": false,
+"reflect": false,
+"transmit": false
+},
+{
+"op": "edge_pass",
+"id": "ep",
+"layers": [
+"body",
+"trousers",
+"top",
+"sash"
+],
+"style": "cel",
+"focal": [
+392.15974535792043,
+263.1322994191739
+],
+"focal_r": 150
+}
+]

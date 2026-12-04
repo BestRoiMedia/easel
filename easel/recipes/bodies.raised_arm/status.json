@@ -1,0 +1,430 @@
+{
+ "id": "bodies.raised_arm",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "29a8a779d9db21b4",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "hailing_right",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: NEAR_MISS, PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/hailing_right.png",
+       "sha": "a5cc1ad94844f074",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "half_raised_dark",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: NEAR_MISS, PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CURVE_CIRCULAR",
+           "GESTURE_STRAIGHT",
+           "SHADOW_MUD",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/half_raised_dark.png",
+       "sha": "1f6cb89b3e4196f6",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "hero_build_high",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: NEAR_MISS, PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/hero_build_high.png",
+       "sha": "1cd6e56b7de98e08",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:12:31"
+    },
+    {
+     "auto": "PASS",
+     "body": "29a8a779d9db21b4",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "hailing_right",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/hailing_right.png",
+       "sha": "a5cc1ad94844f074",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "half_raised_dark",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "GESTURE_STRAIGHT",
+           "SHADOW_MUD",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/half_raised_dark.png",
+       "sha": "1f6cb89b3e4196f6",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "hero_build_high",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/hero_build_high.png",
+       "sha": "1cd6e56b7de98e08",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:15:15"
+    },
+    {
+     "auto": "PASS",
+     "body": "f10f41e7cd0a5b6d",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "hailing_right",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_MONO",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/hailing_right.png",
+       "sha": "51e9c908dcbc5870",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "half_raised_dark",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "GESTURE_STRAIGHT",
+           "SHADOW_MUD",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/half_raised_dark.png",
+       "sha": "b5d0f4797d444f1c",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "hero_build_high",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "one connected arm, 0.0 from the body",
+         "gate": "limb_connected",
+         "measured": {
+          "gap": 0.0,
+          "pieces": 1
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.raised_arm/eval/1.0.0/hero_build_high.png",
+       "sha": "8d5a65145171e12d",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:22:16"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": {
+      "detail": "1 separate piece(s) float free of the main figure",
+      "gate": "benchmark.orphan_fragments",
+      "measured": {
+       "boxes": [
+        [
+         8.0,
+         282.0,
+         62.0,
+         32.0
+        ]
+       ],
+       "count": 1
+      },
+      "status": "WARN"
+     },
+     "confirmed": true,
+     "good": {
+      "detail": "no separate small pieces",
+      "gate": "benchmark.orphan_fragments",
+      "measured": {
+       "boxes": [],
+       "count": 0
+      },
+      "status": "PASS"
+     },
+     "id": "torn_arm",
+     "note": ""
+    },
+    {
+     "bad": {
+      "detail": "1 line(s) stray more than 4 units from their paint (worst 24.4)",
+      "gate": "ink_on_paint",
+      "measured": {
+       "lines": [
+        "peel_line"
+       ],
+       "stray_share": 1.0,
+       "worst": 24.39
+      },
+      "status": "FAIL"
+     },
+     "confirmed": true,
+     "good": {
+      "detail": "ink stays on its paint (worst 0.0)",
+      "gate": "ink_on_paint",
+      "measured": {
+       "lines": [],
+       "stray_share": 0.0,
+       "worst": 0.0
+      },
+      "status": "PASS"
+     },
+     "id": "ink_peel",
+     "note": ""
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "f10f41e7cd0a5b6d",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "74d6b2b54fde1074"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

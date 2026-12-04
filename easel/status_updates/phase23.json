@@ -1,0 +1,82 @@
+{
+ "updates": [
+  {
+   "section": 44,
+   "text": "Does it satisfy the request?",
+   "status": "done",
+   "evidence": "recorded answer on 3 deliveries: kai no (brief says full figure, boots and ponytail cropped), lantern and poker partly (no stored brief). Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Does the character read clearly?",
+   "status": "done",
+   "evidence": "answered with cited values and sizes pages on all three; kai yes at 64px from silhouette page. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Are the pose and expression convincing?",
+   "status": "done",
+   "evidence": "answered with face and overview crops; kai partly (face good, stiff stance); prop drawings not_applicable, refused on questions where it cannot be true. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Are anatomy and perspective coherent?",
+   "status": "done",
+   "evidence": "answered with the construction overlay page and hip crops; kai partly (trouser notch below pelvis construction, legs long). Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Are clothing fit and coverage correct?",
+   "status": "done",
+   "evidence": "answered with garment crops; kai partly with reasons. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Are hands and contacts believable?",
+   "status": "done",
+   "evidence": "answered from hand and grip close-ups; kai no: neither hand has a readable thumb. Blocks delivery. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Do hair and fabric describe volume?",
+   "status": "done",
+   "evidence": "answered with face, garment and passes pages; kai partly (ponytail flat banner). Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Are light, shadow, and materials consistent?",
+   "status": "done",
+   "evidence": "answered with the lighting pass; kai yes, lantern partly (flame does not warm shelf), poker partly (hook highlight both edges). Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Does the scene have a clear hierarchy?",
+   "status": "done",
+   "evidence": "answered with overview and value pages on all three. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Are unintended gaps, tangencies, or clipping errors visible?",
+   "status": "done",
+   "evidence": "answered with suspect/overlap crops, with polarity handled (yes is the bad answer here); kai yes: ink knots, stray strokes and canvas clipping; lantern/poker suspects (HANGING_INK, PINHOLE) rejected by looking. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Does it work at the intended viewing size?",
+   "status": "done",
+   "evidence": "answered at the target size from the sizes page (kai 512 from its brief; lantern, poker 96). Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Do the exports match the working document?",
+   "status": "done",
+   "evidence": "export_facts compares package readback (manifest verification), file sha256 and a fresh pixel diff against the working head; a working|export|diff page is attached and read. Planted mismatch, failed readback, stale package and missing package all refuse a yes. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  },
+  {
+   "section": 44,
+   "text": "Have later edits preserved earlier corrections?",
+   "status": "done",
+   "evidence": "each critique ledger correction and each active brief.corrections row must be individually answered; a ledger correction whose problem is back refuses yes and forces not_ready (planted). Kai brief corrections c1, c2 answered no on the pages. Pages show the version at correction beside now when a version is recorded. Recorded honestly on three packaged drawings (kai_anime_v7 not_ready, lantern and poker ready_with_limitations) after reading every stamped page; review.py, tests/test_review.py 71 cases incl planted failures."
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "id": "bodies.standing_figure",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "f7fa24b74471118e",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "walker_hero",
+       "gates": [
+        {
+         "detail": "largest body region 0.01 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.01
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "engine FAIL codes: NEAR_MISS, PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "GESTURE_STRAIGHT",
+           "RHYTHM_CONTINUITY",
+           "SHADOW_MUD",
+           "SILHOUETTE_LOCAL",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/walker_hero.png",
+       "sha": "b4e127057db91ace",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "contra_threeq",
+       "gates": [
+        {
+         "detail": "largest body region 0.00 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.0
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "engine FAIL codes: NEAR_MISS, PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/contra_threeq.png",
+       "sha": "9ff59190212786c7",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "dark_front",
+       "gates": [
+        {
+         "detail": "largest body region 0.00 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.0
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "GESTURE_STRAIGHT",
+           "LINE_FAMILY_MONO",
+           "SHADOW_MUD",
+           "SILHOUETTE_LOCAL",
+           "SYMMETRY_DEAD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/dark_front.png",
+       "sha": "0ceb60cbd9a8a707",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:12:40"
+    },
+    {
+     "auto": "PASS",
+     "body": "f7fa24b74471118e",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "walker_hero",
+       "gates": [
+        {
+         "detail": "largest body region 0.01 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.01
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "GESTURE_STRAIGHT",
+           "RHYTHM_CONTINUITY",
+           "SHADOW_MUD",
+           "SILHOUETTE_LOCAL",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/walker_hero.png",
+       "sha": "b4e127057db91ace",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "contra_threeq",
+       "gates": [
+        {
+         "detail": "largest body region 0.00 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.0
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/contra_threeq.png",
+       "sha": "9ff59190212786c7",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "dark_front",
+       "gates": [
+        {
+         "detail": "largest body region 0.00 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.0
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "GESTURE_STRAIGHT",
+           "LINE_FAMILY_MONO",
+           "SHADOW_MUD",
+           "SILHOUETTE_LOCAL",
+           "SYMMETRY_DEAD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/dark_front.png",
+       "sha": "0ceb60cbd9a8a707",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:15:24"
+    },
+    {
+     "auto": "PASS",
+     "body": "78fafa8935320da4",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "walker_hero",
+       "gates": [
+        {
+         "detail": "largest body region 0.01 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.01
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "GESTURE_STRAIGHT",
+           "RHYTHM_CONTINUITY",
+           "SHADOW_MUD",
+           "SILHOUETTE_LOCAL",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/walker_hero.png",
+       "sha": "3bc47ceca4732995",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "contra_threeq",
+       "gates": [
+        {
+         "detail": "largest body region 0.00 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.0
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_SEAM",
+           "GESTURE_STRAIGHT",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/contra_threeq.png",
+       "sha": "1af4ab1a7bc9406b",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "dark_front",
+       "gates": [
+        {
+         "detail": "largest body region 0.00 head areas (cuff.deep3)",
+         "gate": "benchmark.region_mass",
+         "measured": {
+          "colour": "cuff.deep3",
+          "largest_heads2": 0.0
+         },
+         "status": "PASS"
+        },
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "GESTURE_STRAIGHT",
+           "LINE_FAMILY_MONO",
+           "SHADOW_MUD",
+           "SILHOUETTE_LOCAL",
+           "SYMMETRY_DEAD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "bodies.standing_figure/eval/1.0.0/dark_front.png",
+       "sha": "891588f72a29f45f",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:22:27"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "rear_hips",
+     "note": "rasterfacing's hip_arc does not fire on this: the body op's rear reading comes from two small arcs (bow .12), not the one big arc it was calibrated on (bow >= .28). Judged by looking at the pair; the rule stays WARN-only in check"
+    },
+    {
+     "confirmed": null,
+     "id": "body_blob",
+     "note": "the body op's construction prevents this failure, so this recipe cannot render the defect; the region_mass gate guards it in evaluation",
+     "reproducible": false
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "78fafa8935320da4",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "bd998fdf58ede6ab"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

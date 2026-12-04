@@ -1,0 +1,64 @@
+{
+ "updates": [
+  {
+   "section": 21,
+   "text": "Species-specific skeletal and mass structures.",
+   "status": "done",
+   "evidence": "13 species tables on 5 plans in creature.py: joints in a standing template, trunk/neck/head stations, IK legs; skeleton_overlay.png shows cat, horse and eagle skeletons from one op shape (guide:true). Proportions all estimated from general comparative anatomy, noted in the file header."
+  },
+  {
+   "section": 21,
+   "text": "Quadrupeds, birds, reptiles, fish, insects, and invented creatures.",
+   "status": "done",
+   "evidence": "horse, wolf, dog, cat; eagle, pigeon; lizard, snake; trout; ant, beetle; griffin, drake (invented combinations). Tests: test_species_build; rendered and read in examples/creatures make_gallery groups."
+  },
+  {
+   "section": 21,
+   "text": "Wings, paws, hooves, claws, beaks, muzzles, and tails.",
+   "status": "done",
+   "evidence": "feathered wing as modified arm (humerus/forearm/hand, primaries on hand, secondaries on ulna, coverts), membrane wing (drake), hoof with flat sole (horse), digitigrade paw with toe lobes and claws, talon foot on eagle and griffin, hooked beak, muzzle species variants, hair/brush/taper tails. Close zooms read for each."
+  },
+  {
+   "section": 21,
+   "text": "Fur, feathers, scales, and markings.",
+   "status": "partial",
+   "evidence": "fur (clumped silhouette tufts + coat ticks), feather scallops and flight feathers, staggered scale lattice on any mesh (lizard, drake, snake, trout), markings on the mesh u/theta grid (saddle, belly, stripes, spots, bands, socks, blaze, mask). Fur still reads somewhat saw-toothed at very high zoom."
+  },
+  {
+   "section": 21,
+   "text": "Weight, balance, locomotion implied by a still pose, and contact.",
+   "status": "done",
+   "evidence": "gaits stand/walk/trot/gallop/bound/stalk/crouch/sit/rear with footfall facts per Muybridge (numbers estimated); COM vs planted-foot support margin recorded and checked (CREATURE_UNBALANCED, CREATURE_FOOT_FLOAT); planted feet tested at y=0 across species; contact shadows."
+  },
+  {
+   "section": 21,
+   "text": "Species-aware expression.",
+   "status": "partial",
+   "evidence": "EXPR tables per family (canine, feline, equine, avian, saurian, piscine, insect): ears, lids, jaw, tail, hackles, crest, fins, antennae differ by species; expressions.png read. The dog open-mouth is the weakest result."
+  },
+  {
+   "section": 21,
+   "text": "Stylization that preserves recognizable structure.",
+   "status": "done",
+   "evidence": "style{head,legs,bulk,simplify} applied to the skeleton tables with clamps; joint structure preserved; stylised.png wolf still reads as a wolf; IoU test and CREATURE_STYLE_BROKE."
+  },
+  {
+   "section": 21,
+   "text": "Coherent combinations for fantasy creatures.",
+   "status": "done",
+   "evidence": "griffin (lion body, eagle head/forelegs/wings), drake (lizard skeleton, membrane wings), apply_graft on any quadruped; seam ratios recorded and checked (CREATURE_GRAFT_SEAM); close zoom of the griffin seam read."
+  },
+  {
+   "section": 21,
+   "text": "Interaction with people, props, and environments.",
+   "status": "partial",
+   "evidence": "scene: a girl feeding an apple to a horse: reach IK from the horse's nose anchor, creature_contact relation checked; scene.png read, hand and apple meet the muzzle. Person/face simplified (hair and eye are plain shapes)."
+  },
+  {
+   "section": 21,
+   "text": "Dedicated anatomical and silhouette checks.",
+   "status": "done",
+   "evidence": "checks/creature.py: CREATURE_LEG_COUNT, WING_COUNT, JOINT_REVERSED, FOOT_FLOAT, UNBALANCED, SIL_BLOB, SIL_FRAGMENT, HEAD_RATIO, GRAFT_SEAM, CONTACT_GAP, STYLE_BROKE; planted defects (missing leg, reversed elbow, floating foot, imbalance, blob silhouette, giant graft, gap) all flagged in tests/test_creature.py (120 of 120)."
+  }
+ ]
+}

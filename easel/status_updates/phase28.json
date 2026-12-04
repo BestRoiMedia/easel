@@ -1,0 +1,130 @@
+{
+ "updates": [
+  {
+   "section": 22,
+   "text": "One-, two-, and three-point perspective.",
+   "status": "done",
+   "evidence": "one-point prop scenes, two-point exterior.png, three-point threept.png; test_perspective box_depth_edges_meet_at_camera_vp (rms<1e-6), vps on horizon, vertical VP when pitched (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Curvilinear and wide-angle constructions.",
+   "status": "done",
+   "evidence": "curvilinear (stereographic) and fisheye projections; wide.png and fish.png read: walls, beams and tiles curve, straight in rectilinear; curvilinear_bends_straight_lines (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Camera height, direction, and projection controls.",
+   "status": "done",
+   "evidence": "camera3d height/eye/yaw/pitch/roll/fov/look_at/projection/shift; test height_direction_and_lens_each_change_the_scene (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Boxes, cylinders, ellipses, arches, stairs, and inclined planes.",
+   "status": "done",
+   "evidence": "solid3d box, cylinder, disc, arch, stairs, ramp, lathe, prism; prims.png read (ramp mostly out of frame in that render, arch, stairs, box, cylinder visible on shared checker ground) (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Measured divisions and repeated spacing.",
+   "status": "done",
+   "evidence": "repeat3d equal real spacing measured back through the camera (repeat3d_real_spacing_is_equal_measured); diagonal_divide matches true perspective to 1e-5 (diagonal_method_matches_true_perspective); building bays (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Rotated objects with local perspective.",
+   "status": "done",
+   "evidence": "rot/tilt: chairs in interior.png; rotated_object_vps_differ_on_same_horizon (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Shared ground and support planes.",
+   "status": "partial",
+   "evidence": "support planes via on/at_on (mug on table base equals table top), PERSP_CONTACT, supported_by relations; figures only through persp_place records and a planted fixture, no real figure drawn on a shared plane (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Perspective-aware pattern placement.",
+   "status": "done",
+   "evidence": "patterns live in face metres; floor_pattern_lines_converge_to_vp, pattern_on_tilted_roof_stays_on_the_plane; shingles and bricks in exterior.png, planks and tiles in interiors (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Optional simple 3D construction aids.",
+   "status": "done",
+   "evidence": "mode blockin wireframe on a guide layer, reprojects (blockin_reprojects_with_the_camera); persp_guides horizon, VP fans, ground grid (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Detection of contradictory convergence, scale, and contact.",
+   "status": "done",
+   "evidence": "PERSP_CONVERGE, PERSP_VP_OFF_HORIZON, PERSP_VP_CONTRADICT, PERSP_SCALE, PERSP_CONTACT, PERSP_DRIFT, PERSP_STALE_CAMERA, PERSP_CAMERA_MIX: each with a planted case in tests/test_perspective.py (tests/test_perspective.py)"
+  },
+  {
+   "section": 22,
+   "text": "Reprojection when the camera changes.",
+   "status": "done",
+   "evidence": "easel.py update on the camera op re-runs dependents via ruler:cam (affected_ops >= 3), result matches a fresh build (update_equals_drawing_it_fresh_with_the_new_camera); reproj_a/b.png read (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Furniture, tools, weapons, vehicles, rooms, and buildings.",
+   "status": "partial",
+   "evidence": "prop3d furniture (table, chair, stool, chest, cabinet, bookshelf), tools, cart, car; room3d; building3d: read in interior/exterior/props/vehicles.png. Car is a crude wedge (no windshield, no wheel arches); sword and axe are simple extrusions from measured part fractions, weapons.py itself untouched (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Functional joins, hinges, handles, openings, and attachments.",
+   "status": "done",
+   "evidence": "door leaf on hinge axis, chest lid on hinges with open angle, cabinet drawers on open offsets, knobs, hasp, shutters; joins recorded and gap-checked (PROP_JOIN_GAP, planted hinge pulled off) (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Material thickness.",
+   "status": "done",
+   "evidence": "walls are real boxes; opening reveals (opening_is_a_real_hole, material_thickness_at_opening), chest boards, cup wall; window jamb close-up ext_zoom.png read (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Visible inside surfaces.",
+   "status": "done",
+   "evidence": "hollow lathe inner wall and floor, open chest and drawers; inside_of_a_cup_visible_from_above, inside_hidden_from_below; chest interior close-up z_interior_chest.png read (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Accurate ellipses and intentional symmetry.",
+   "status": "partial",
+   "evidence": "world circles project to true ellipses; rim_ellipses_match_true_perspective_at_3_tilts uses an algebraic conic residual, so this is weak evidence. No explicit symmetry control beyond symmetric construction (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Controlled wear and imperfection.",
+   "status": "done",
+   "evidence": "WEAR_RULES per material (chips, scratches, stains on vertical faces), seeded by part id so it holds under camera moves; wood, plaster, brick seen in interior and exterior renders (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Doors, windows, roofs, stairs, and interior layouts.",
+   "status": "done",
+   "evidence": "room3d doors, windows, arches, stairs, baseboards, beams; building3d gable roof slabs, gable walls, chimney, steps, equal bays (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Props fitted to hands and surrounding objects.",
+   "status": "partial",
+   "evidence": "table fit done (on/at_on). Hand fit uses the existing weapons.grip_hand two-layer hand: hands.png reads as a blocky paddle, the known grip-hand defect; one hand scene only, not the 2 asked for (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Small-size simplification.",
+   "status": "done",
+   "evidence": "lod auto from output pixel height drops hardware, books, inner shelves, patterns and wear; small_size_simplifies_at_three_sizes, small_sheet.png read (tests/test_perspective.py)"
+  },
+  {
+   "section": 23,
+   "text": "Reusable components that retain individual editability.",
+   "status": "done",
+   "evidence": "component3d + prop3d component + parts instance overrides; local_edit_changes_only_one_instance, editing_the_component_propagates_to_every_instance; parts are items and entities (tests/test_perspective.py)"
+  }
+ ]
+}

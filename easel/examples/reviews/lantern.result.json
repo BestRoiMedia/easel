@@ -1,0 +1,215 @@
+{
+ "reviewer": {
+  "kind": "ai",
+  "name": "claude-opus-5.5 (easel phase 23 agent, read every page)"
+ },
+ "pages": [
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p01_full.png",
+   "code": "M6TE",
+   "saw": "The whole picture: a lit brass lantern on a bracketed wooden shelf against cream paper, centred with plenty of room around it."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p02_00_overview.png",
+   "code": "WHLH",
+   "saw": "Overview with four small crop boxes on the finial and the base; a HANGING_INK suspect is marked at the handle top."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p03_01_hanging_ink_1.png",
+   "code": "TXYV",
+   "saw": "The suspect crop at the handle shows the lavender wire handle inside its ink, so the ink is not hanging clear; it is a false alarm and the finial knob is solid."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p04_02_face.png",
+   "code": "A4WH",
+   "saw": "A wide strip of the brass base, labelled face by the tool for no real reason: mottled brass colour with a brown band, line weight even, no defects."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p05_03_overlap_glass_collar.png",
+   "code": "GTR4",
+   "saw": "Close crossing of the glass foot and brass collar: the dark bars overlap the brass cleanly, no slivers or tangents of the wrong colour."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p06_04_clothing_collar.png",
+   "code": "KYM6",
+   "saw": "The collar area: brass box between glass pieces with a darker band below; edges sit under the ink correctly."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p07_05_sizes.png",
+   "code": "VUKP",
+   "saw": "Sizes: the lantern silhouette holds at 96 and 64; at 32 the handle fades to a grey arc but it is still clearly a lantern."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p08_06_values.png",
+   "code": "MJPE",
+   "saw": "Values: bright glass against dark metal, the silhouette is simple and recognisable, value groups separate lantern from shelf."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p09_07_passes.png",
+   "code": "R47A",
+   "saw": "Passes: contour heavy and steady, fills flat and coherent, the lighting panel shows the glow inside the glass and shadows on the right."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p10_08_alpha.png",
+   "code": "TTUD",
+   "saw": "Alpha edges of the handle on five backgrounds: no bright or dark rim on the black or magenta panels at this magnification."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p11_exports.png",
+   "code": "EQCG",
+   "saw": "Exports: the working and exported panels look identical and the difference panel is fully black; rebuild elsewhere passes."
+  }
+ ],
+ "answers": [
+  {
+   "question": "request",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p02_00_overview.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p01_full.png"
+   ],
+   "note": "It is plainly a lit lantern on a shelf with a warm flame, but no brief is stored in this document, so I can only judge it against the README's demo description."
+  },
+  {
+   "question": "reads",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p07_05_sizes.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p08_06_values.png"
+   ],
+   "note": "The silhouette and value pages read instantly as a lantern on a shelf; there is no character here, so the subject is the lantern."
+  },
+  {
+   "question": "pose_expression",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p02_00_overview.png"
+   ],
+   "note": "There is no figure or face in this picture, so a pose or an expression does not arise; the page shows only a lantern and shelf."
+  },
+  {
+   "question": "anatomy",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p02_00_overview.png"
+   ],
+   "note": "No anatomy; the shelf top is seen clearly from above while the lantern's base ellipse is almost flat, so the two camera heights do not quite agree."
+  },
+  {
+   "question": "clothing",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p06_04_clothing_collar.png"
+   ],
+   "note": "Nothing here is clothed; the tool's clothing crop is really the brass collar of the lantern, and it sits correctly."
+  },
+  {
+   "question": "hands",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p01_full.png"
+   ],
+   "note": "No hands or held objects; the lantern's contact with the shelf reads as resting, with a dark contact shadow under the base."
+  },
+  {
+   "question": "volume",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p04_02_face.png"
+   ],
+   "note": "No hair or fabric to describe; the brass crop shows mottled paint instead, which is the material rather than a volume question."
+  },
+  {
+   "question": "light",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p09_07_passes.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p08_06_values.png"
+   ],
+   "note": "Light on the metal and glass agrees with the flame inside, but the shelf top is not warmed by the flame and carries a plain dark contact shadow as if the lantern were unlit."
+  },
+  {
+   "question": "hierarchy",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p02_00_overview.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p08_06_values.png"
+   ],
+   "note": "The bright glass and flame are the highest contrast in the centre, and the shelf stays quiet below them; the eye goes to the flame first."
+  },
+  {
+   "question": "gaps",
+   "answer": "no",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p05_03_overlap_glass_collar.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p03_01_hanging_ink_1.png"
+   ],
+   "note": "The overlap and handle crops show clean crossings and no unintended gaps; the suspect at the handle is a false alarm because the handle has a fill inside its ink."
+  },
+  {
+   "question": "size",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p07_05_sizes.png"
+   ],
+   "note": "At the 96 px target the lantern and flame read cleanly, and it still reads as a lantern at 48; only the handle thins out at 32."
+  },
+  {
+   "question": "exports",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p11_exports.png"
+   ],
+   "note": "The difference panel is black and the working and exported pictures are identical to my eye; the readback list shows a match for each format."
+  },
+  {
+   "question": "corrections",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p01_full.png"
+   ],
+   "note": "No corrections are stored for this drawing, neither in the ledger nor in a brief; there is nothing that a later edit could have undone."
+  }
+ ],
+ "corrections": [],
+ "dimensions": {
+  "construction": {
+   "judgement": "mostly_sound",
+   "evidence": "Lantern parts stack and connect believably on the overview; the shelf perspective is steeper than the lantern's base.",
+   "confidence": "medium"
+  },
+  "readability": {
+   "judgement": "sound",
+   "evidence": "Value and size pages show it reads at 48 px with a clean silhouette.",
+   "confidence": "high"
+  },
+  "appeal": {
+   "judgement": "mostly_sound",
+   "evidence": "A charming hand-inked feel with a warm flame; the flame is a flat outlined diamond, which is a little stiff.",
+   "confidence": "medium"
+  },
+  "finish": {
+   "judgement": "mostly_sound",
+   "evidence": "Lines and fills are clean at every crop I read; the flame gives no warm light on the shelf.",
+   "confidence": "high"
+  }
+ },
+ "findings": [
+  {
+   "code": "FLAME_DOES_NOT_LIGHT_SHELF",
+   "class": "aesthetic",
+   "kind": "finish",
+   "region": "prop",
+   "detail": "The lit flame does not warm the shelf top; the shelf carries a plain dark shadow under the lantern, which reads as unlit.",
+   "confidence": 0.55,
+   "evidence": "Lighting pass and overview show a dark contact shadow and no warm glow on the planks.",
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/lantern.easel/controller/pages/final_e774e970fe/p09_07_passes.png",
+   "at": [
+    125,
+    200
+   ]
+  }
+ ],
+ "verdict": "ready_with_limitations",
+ "limits": "No brief is recorded in this document, so the request was judged from the README's demo description. The picture was reviewed only as a still, not its flame animation frames. One reader's response to appeal."
+}

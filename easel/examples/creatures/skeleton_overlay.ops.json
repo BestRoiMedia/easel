@@ -1,0 +1,46 @@
+{
+ "canvas": [
+  1500,
+  620
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "cat",
+   "species": "cat",
+   "at": [
+    280,
+    520
+   ],
+   "scale": 300,
+   "gait": "stand",
+   "guide": true
+  },
+  {
+   "op": "creature",
+   "name": "horse",
+   "species": "horse",
+   "at": [
+    760,
+    540
+   ],
+   "scale": 330,
+   "gait": "stand",
+   "guide": true
+  },
+  {
+   "op": "creature",
+   "name": "eagle",
+   "species": "eagle",
+   "at": [
+    1230,
+    500
+   ],
+   "scale": 270,
+   "pose": "flight",
+   "yaw": 20,
+   "pitch": 10,
+   "guide": true
+  }
+ ]
+}

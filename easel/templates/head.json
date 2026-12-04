@@ -1,0 +1,2243 @@
+{
+ "id": "head",
+ "kind": "head",
+ "status": "measured: TEMPLATES/heads.md + DATA/characters (335 heads)",
+ "note": "Loaded from _research/How-to-draw-books/TEMPLATES/heads.md (head.ratios, head.checks; marks in templates_measure/heads, 31 files). y = fraction of head height H from the crown; x widths = fraction of skull width W; eye_gap in eye widths; eye_tilt in degrees.",
+ "source_spec": "TEMPLATES/heads.md head.ratios + head.checks",
+ "views": {
+  "front": 0,
+  "3q": -35,
+  "profile": -88
+ },
+ "styles": {
+  "realistic": {
+   "WH": {
+    "value": 0.627,
+    "spread": 0.015,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 real x4",
+     "[B] p83",
+     "[B] p84 x2"
+    ],
+    "note": "skull width at the widest point (temples), no ears"
+   },
+   "cranium_cy": {
+    "value": 0.4,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p33"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "hairline_y": {
+    "value": 0.2,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "brow_y": {
+    "value": 0.398,
+    "spread": 0.065,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_y": {
+    "value": 0.503,
+    "spread": 0.039,
+    "n": 8,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_w": {
+    "value": 0.271,
+    "spread": 0.022,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 real x4",
+     "[B] p83",
+     "[B] p84 x2"
+    ],
+    "note": "fraction of skull W; [B] p83 alone gives 0.22"
+   },
+   "eye_aspect": {
+    "value": 0.45,
+    "spread": 0.13,
+    "n": 8,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_gap": {
+    "value": 0.975,
+    "spread": 0.276,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 real x4",
+     "[B] p83",
+     "[B] p84 x2"
+    ]
+   },
+   "eye_margin": {
+    "value": 0.45,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "nose_y": {
+    "value": 0.69,
+    "spread": 0.04,
+    "n": 12,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: realistic 0.710 (4), semi_real 0.693 (8)"
+    ]
+   },
+   "nose_z": {
+    "value": 0.1,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "mouth_w": {
+    "value": 0.31,
+    "spread": 0.02,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "cheek_y": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "cheek_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p82"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "jaw_y": {
+    "value": 0.802,
+    "spread": 0.021,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 real x4",
+     "[B] p83",
+     "[B] p84 x2"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.385,
+    "spread": 0.024,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 real x4",
+     "[B] p83",
+     "[B] p84 x2"
+    ]
+   },
+   "chin_w": {
+    "value": 0.22,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "side_plane_x": {
+    "value": 0.46,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "ear_front_z": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "D_H": {
+    "value": 0.95,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "brow_thick": {
+    "value": 0.012,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p52"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "neck_w": {
+    "value": 0.6,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p27"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "jaw": "egg",
+   "nose": "bridge",
+   "eye_type": "real_standard",
+   "ear_top_y": {
+    "value": 0.479,
+    "spread": 0.038,
+    "n": 8,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "ear_bot_y": {
+    "value": 0.69,
+    "spread": 0.069,
+    "n": 8,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_tilt": {
+    "value": 2.3,
+    "spread": 3.8,
+    "n": 8,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "mouth_in_nose_chin": {
+    "value": 0.36,
+    "spread": 0.03,
+    "n": 4,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   }
+  },
+  "anime_heroine": {
+   "WH": {
+    "value": 0.72,
+    "spread": 0.083,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: 0.694 (7) and 0.739 (18); about half of the gap is measurer difference"
+    ],
+    "range": [
+     0.7,
+     0.74
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.42,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p33"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "hairline_y": {
+    "value": 0.22,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "brow_y": {
+    "value": 0.427,
+    "spread": 0.055,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "eye_y": {
+    "value": 0.55,
+    "spread": 0.041,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "eye_w": {
+    "value": 0.27,
+    "spread": 0.044,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: 0.293 (7) and 0.244 (18); same heads read 0.29 and 0.25, not a real change"
+    ],
+    "range": [
+     0.25,
+     0.29
+    ]
+   },
+   "eye_aspect": {
+    "value": 0.68,
+    "spread": 0.1,
+    "n": 23,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_gap": {
+    "value": 0.95,
+    "spread": 0.29,
+    "n": 31,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: 0.85 (7) and 0.99 (24); same heads read 0.84 and 1.05"
+    ],
+    "range": [
+     0.85,
+     1.05
+    ]
+   },
+   "eye_margin": {
+    "value": 0.25,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "nose_y": {
+    "value": 0.751,
+    "spread": 0.026,
+    "n": 5,
+    "source": "measured",
+    "cites": [
+     "[M2] p40 front x5"
+    ],
+    "note": "derived: eye_y + 0.446(+/-0.057) x EC, EC/H = 0.45 from [A] p33"
+   },
+   "nose_z": {
+    "value": 0.06,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "mouth_w": {
+    "value": 0.185,
+    "spread": 0.035,
+    "n": 5,
+    "source": "measured",
+    "cites": [
+     "[M2] p40 front x5"
+    ],
+    "note": "0.63 +/- 0.12 eye widths"
+   },
+   "cheek_y": {
+    "value": 0.56,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "cheek_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "jaw_y": {
+    "value": 0.803,
+    "spread": 0.039,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.366,
+    "spread": 0.038,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "chin_w": {
+    "value": 0.06,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p66"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "side_plane_x": {
+    "value": 0.46,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "ear_front_z": {
+    "value": 0.52,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "D_H": {
+    "value": 1.0,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "brow_thick": {
+    "value": 0.006,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p52"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "neck_w": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p27"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "jaw": "anime_v",
+   "nose": "tick",
+   "eye_type": "standard",
+   "ear_top_y": {
+    "value": 0.508,
+    "spread": 0.038,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "ear_bot_y": {
+    "value": 0.713,
+    "spread": 0.042,
+    "n": 19,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_tilt": {
+    "value": 7.1,
+    "spread": 6.0,
+    "n": 24,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "mouth_in_nose_chin": {
+    "value": 0.33,
+    "spread": 0.08,
+    "n": 17,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: books A/B"
+    ],
+    "by_book": {
+     "A/B": {
+      "value": 0.34,
+      "spread": 0.08,
+      "n": 17
+     },
+     "M2": {
+      "value": 0.224,
+      "spread": 0.055,
+      "n": 5
+     }
+    }
+   }
+  },
+  "anime_hero": {
+   "WH": {
+    "value": 0.704,
+    "spread": 0.079,
+    "n": 13,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.41,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p118"
+    ]
+   },
+   "hairline_y": {
+    "value": 0.2,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p118"
+    ]
+   },
+   "brow_y": {
+    "value": 0.41,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "eye_y": {
+    "value": 0.52,
+    "spread": 0.072,
+    "n": 6,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_w": {
+    "value": 0.237,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 teen"
+    ]
+   },
+   "eye_aspect": {
+    "value": 0.65,
+    "spread": 0.12,
+    "n": 15,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_gap": {
+    "value": 1.0,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "eye_margin": {
+    "value": 0.35,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ]
+   },
+   "nose_y": {
+    "value": 0.727,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 teen"
+    ]
+   },
+   "nose_z": {
+    "value": 0.08,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p53"
+    ]
+   },
+   "mouth_w": {
+    "value": 0.26,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "NOTES_characters 2.4 boy 0.25w"
+    ]
+   },
+   "cheek_y": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "cheek_x": {
+    "value": 0.48,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "jaw_y": {
+    "value": 0.79,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p40",
+     "[B] p84"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.4,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p40",
+     "[M2] p53"
+    ]
+   },
+   "chin_w": {
+    "value": 0.16,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p44"
+    ]
+   },
+   "side_plane_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ]
+   },
+   "ear_front_z": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ]
+   },
+   "D_H": {
+    "value": 0.98,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ]
+   },
+   "brow_thick": {
+    "value": 0.02,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p52-53"
+    ]
+   },
+   "neck_w": {
+    "value": 0.67,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p27"
+    ]
+   },
+   "jaw": "square_soft",
+   "nose": "tick_bridge",
+   "eye_type": "hero_sharp",
+   "eye_tilt": {
+    "value": 5.3,
+    "spread": 6.0,
+    "n": 20,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "mouth_in_nose_chin": {
+    "value": 0.31,
+    "spread": 0.095,
+    "n": 20,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   }
+  },
+  "chibi": {
+   "WH": {
+    "value": 0.89,
+    "spread": 0.16,
+    "n": 4,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.45,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "hairline_y": {
+    "value": 0.3,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "brow_y": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "eye_y": {
+    "value": 0.57,
+    "spread": 0.09,
+    "n": 5,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md (crown estimated)"
+    ]
+   },
+   "eye_w": {
+    "value": 0.3,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "eye_aspect": {
+    "value": 2.06,
+    "spread": 0.72,
+    "n": 5,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_gap": {
+    "value": 1.15,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p49 child rule"
+    ]
+   },
+   "eye_margin": {
+    "value": 0.1,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "nose_y": {
+    "value": 0.73,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "nose_z": {
+    "value": 0.02,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "mouth_y": {
+    "value": 0.82,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "mouth_w": {
+    "value": 0.12,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "cheek_y": {
+    "value": 0.62,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "cheek_x": {
+    "value": 0.48,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "jaw_y": {
+    "value": 0.72,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.42,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "chin_w": {
+    "value": 0.3,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "side_plane_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ]
+   },
+   "ear_front_z": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "D_H": {
+    "value": 1.05,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "brow_thick": {
+    "value": 0.008,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "neck_w": {
+    "value": 0.45,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p26"
+    ]
+   },
+   "jaw": "round",
+   "nose": "dot_or_none",
+   "eye_type": "chibi",
+   "eye_w_EC": {
+    "value": 0.48,
+    "spread": 0.04,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[A] p26 SD x2",
+     "[A] p122"
+    ],
+    "note": "eye width / (eye line to chin)"
+   },
+   "mouth_EC": {
+    "value": 0.65,
+    "spread": 0.07,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[A] p26 SD x2",
+     "[A] p122"
+    ]
+   },
+   "_note": "crown hidden by hair on every chibi example: eye_y, WH stay estimated"
+  },
+  "child": {
+   "WH": {
+    "value": 0.8,
+    "spread": 0.15,
+    "n": 8,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.44,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "hairline_y": {
+    "value": 0.27,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50 upper head larger"
+    ]
+   },
+   "brow_y": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "eye_y": {
+    "value": 0.56,
+    "spread": 0.065,
+    "n": 10,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md (crown estimated)"
+    ]
+   },
+   "eye_w": {
+    "value": 0.241,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 child"
+    ]
+   },
+   "eye_aspect": {
+    "value": 1.38,
+    "spread": 0.86,
+    "n": 10,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_gap": {
+    "value": 1.26,
+    "spread": 0.3,
+    "n": 11,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_margin": {
+    "value": 0.2,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "nose_y": {
+    "value": 0.728,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 child"
+    ]
+   },
+   "nose_z": {
+    "value": 0.04,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p49 bridge reduced"
+    ]
+   },
+   "mouth_y": {
+    "value": 0.844,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 child"
+    ]
+   },
+   "mouth_w": {
+    "value": 0.16,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "cheek_y": {
+    "value": 0.6,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50 round cheeks"
+    ]
+   },
+   "cheek_x": {
+    "value": 0.48,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "jaw_y": {
+    "value": 0.74,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.4,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "chin_w": {
+    "value": 0.18,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "side_plane_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ]
+   },
+   "ear_front_z": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50 long eye-to-face span"
+    ]
+   },
+   "D_H": {
+    "value": 1.05,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "brow_thick": {
+    "value": 0.008,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50"
+    ]
+   },
+   "neck_w": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p50 thick neck"
+    ]
+   },
+   "jaw": "round",
+   "nose": "dot",
+   "eye_type": "round",
+   "paired_vs_adult": {
+    "source": "measured",
+    "n": 1,
+    "cites": [
+     "[M2] p50 adult vs child, same page"
+    ],
+    "eye_w_mul": 1.32,
+    "face_w_mul": 1.3,
+    "eye_aspect_mul": 1.29
+   }
+  },
+  "elder": {
+   "WH": {
+    "value": 0.72,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51",
+     "[B] p84"
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.4,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "hairline_y": {
+    "value": 0.15,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51 face takes more of the head"
+    ]
+   },
+   "brow_y": {
+    "value": 0.37,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "eye_y": {
+    "value": 0.406,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 old"
+    ],
+    "note": "n=1; [M2] p51 keeps the eye line and lengthens the lower face"
+   },
+   "eye_w": {
+    "value": 0.18,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51 smaller eyes"
+    ]
+   },
+   "eye_aspect": {
+    "value": 0.438,
+    "spread": 0.052,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[B] p84 old",
+     "[M2] p51 x2"
+    ]
+   },
+   "eye_gap": {
+    "value": 1.0,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "eye_margin": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51"
+    ]
+   },
+   "nose_y": {
+    "value": 0.71,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51 big bridge"
+    ]
+   },
+   "nose_z": {
+    "value": 0.11,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51"
+    ]
+   },
+   "mouth_y": {
+    "value": 0.81,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "mouth_w": {
+    "value": 0.36,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "cheek_y": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "cheek_x": {
+    "value": 0.46,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "jaw_y": {
+    "value": 0.84,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84 sagging"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.42,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "chin_w": {
+    "value": 0.24,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p84"
+    ]
+   },
+   "side_plane_x": {
+    "value": 0.46,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ]
+   },
+   "ear_front_z": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51"
+    ]
+   },
+   "D_H": {
+    "value": 0.95,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51"
+    ]
+   },
+   "brow_thick": {
+    "value": 0.016,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51 thick brows"
+    ]
+   },
+   "neck_w": {
+    "value": 0.65,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p51 short thick neck"
+    ]
+   },
+   "jaw": "square",
+   "nose": "bridge_long",
+   "eye_type": "elder",
+   "eye_tilt": {
+    "value": 1.2,
+    "spread": 1.1,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[B] p84 old",
+     "[M2] p51 x2"
+    ]
+   },
+   "mouth_in_nose_chin": {
+    "value": 0.431,
+    "spread": 0.014,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[B] p84 old",
+     "[M2] p51 x2"
+    ]
+   },
+   "mouth_w_eyes": {
+    "value": 1.95,
+    "spread": 0.39,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[B] p84 old",
+     "[M2] p51 x2"
+    ]
+   },
+   "paired_vs_young": {
+    "source": "measured",
+    "n": 2,
+    "cites": [
+     "[M2] p51 young vs old woman/old man, same page"
+    ],
+    "mouth_drop_EC": 0.08,
+    "eye_aspect_mul": 0.73
+   }
+  },
+  "exaggerated": {
+   "WH": {
+    "value": 0.72,
+    "spread": 0.083,
+    "n": 25,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: 0.694 (7) and 0.739 (18); about half of the gap is measurer difference"
+    ],
+    "range": [
+     0.7,
+     0.74
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.42,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p33"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "hairline_y": {
+    "value": 0.22,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "brow_y": {
+    "value": 0.427,
+    "spread": 0.055,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "eye_y": {
+    "value": 0.56,
+    "spread": null,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[A] p33 exaggerated x3 (alias of anime_heroine)"
+    ]
+   },
+   "eye_w": {
+    "value": 0.29,
+    "spread": null,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[A] p33 exaggerated x3 (alias of anime_heroine)"
+    ]
+   },
+   "eye_aspect": {
+    "value": 1.1,
+    "spread": null,
+    "n": 3,
+    "source": "measured",
+    "cites": [
+     "[A] p33 exaggerated x3 (alias of anime_heroine)"
+    ]
+   },
+   "eye_gap": {
+    "value": 0.845,
+    "spread": 0.161,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ],
+    "note": "[M2] p40 hair-covered fronts read 0.59 +/- 0.19 (n=5, centre from the chin)"
+   },
+   "eye_margin": {
+    "value": 0.25,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "nose_y": {
+    "value": 0.751,
+    "spread": 0.026,
+    "n": 5,
+    "source": "measured",
+    "cites": [
+     "[M2] p40 front x5"
+    ],
+    "note": "derived: eye_y + 0.446(+/-0.057) x EC, EC/H = 0.45 from [A] p33"
+   },
+   "nose_z": {
+    "value": 0.06,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "mouth_w": {
+    "value": 0.185,
+    "spread": 0.035,
+    "n": 5,
+    "source": "measured",
+    "cites": [
+     "[M2] p40 front x5"
+    ],
+    "note": "0.63 +/- 0.12 eye widths"
+   },
+   "cheek_y": {
+    "value": 0.56,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "cheek_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "jaw_y": {
+    "value": 0.803,
+    "spread": 0.039,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.366,
+    "spread": 0.038,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "chin_w": {
+    "value": 0.06,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p66"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "side_plane_x": {
+    "value": 0.46,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "ear_front_z": {
+    "value": 0.52,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "D_H": {
+    "value": 1.0,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "brow_thick": {
+    "value": 0.006,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p52"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "neck_w": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p27"
+    ],
+    "note": "not measurable on the example pages"
+   },
+   "jaw": "anime_v",
+   "nose": "tick",
+   "eye_type": "standard",
+   "ear_top_y": {
+    "value": 0.508,
+    "spread": 0.038,
+    "n": 7,
+    "source": "measured",
+    "cites": [
+     "[A] p33 simple x4 + exaggerated x3"
+    ]
+   },
+   "ear_bot_y": {
+    "value": 0.713,
+    "spread": 0.042,
+    "n": 19,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_tilt": {
+    "value": 7.1,
+    "spread": 6.0,
+    "n": 24,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "mouth_in_nose_chin": {
+    "value": 0.33,
+    "spread": 0.08,
+    "n": 17,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md: books A/B"
+    ],
+    "by_book": {
+     "A/B": {
+      "value": 0.34,
+      "spread": 0.08,
+      "n": 17
+     },
+     "M2": {
+      "value": 0.224,
+      "spread": 0.055,
+      "n": 5
+     }
+    }
+   }
+  },
+  "bishounen": {
+   "WH": {
+    "value": 0.682,
+    "spread": 0.07,
+    "n": 17,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "cranium_cy": {
+    "value": 0.41,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p118"
+    ]
+   },
+   "hairline_y": {
+    "value": 0.2,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p118"
+    ]
+   },
+   "brow_y": {
+    "value": 0.41,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "eye_y": {
+    "value": 0.543,
+    "spread": 0.035,
+    "n": 14,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md (crown estimated)"
+    ]
+   },
+   "eye_w": {
+    "value": 0.237,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 teen"
+    ]
+   },
+   "eye_aspect": {
+    "value": 0.65,
+    "spread": 0.12,
+    "n": 15,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_gap": {
+    "value": 1.0,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "eye_margin": {
+    "value": 0.35,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p26"
+    ]
+   },
+   "nose_y": {
+    "value": 0.727,
+    "spread": null,
+    "n": 1,
+    "source": "measured",
+    "cites": [
+     "[B] p84 teen"
+    ]
+   },
+   "nose_z": {
+    "value": 0.08,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p53"
+    ]
+   },
+   "mouth_w": {
+    "value": 0.26,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "NOTES_characters 2.4 boy 0.25w"
+    ]
+   },
+   "cheek_y": {
+    "value": 0.55,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "cheek_x": {
+    "value": 0.48,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p83"
+    ]
+   },
+   "jaw_y": {
+    "value": 0.79,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p40",
+     "[B] p84"
+    ]
+   },
+   "jaw_x": {
+    "value": 0.4,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p40",
+     "[M2] p53"
+    ]
+   },
+   "chin_w": {
+    "value": 0.16,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[A] p44"
+    ]
+   },
+   "side_plane_x": {
+    "value": 0.47,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[B] p81"
+    ]
+   },
+   "ear_front_z": {
+    "value": 0.5,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ]
+   },
+   "D_H": {
+    "value": 0.98,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p32"
+    ]
+   },
+   "brow_thick": {
+    "value": 0.02,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p52-53"
+    ]
+   },
+   "neck_w": {
+    "value": 0.67,
+    "spread": null,
+    "n": 0,
+    "source": "estimated",
+    "cites": [
+     "[M2] p27"
+    ]
+   },
+   "jaw": "square_soft",
+   "nose": "tick_bridge",
+   "eye_type": "hero_sharp",
+   "eye_tilt": {
+    "value": 2.5,
+    "spread": 5.0,
+    "n": 24,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "mouth_in_nose_chin": {
+    "value": 0.37,
+    "spread": 0.09,
+    "n": 31,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   }
+  }
+ },
+ "aliases": {
+  "anime": "anime_heroine",
+  "simple": "anime_heroine",
+  "heroine": "anime_heroine",
+  "realistic": "realistic",
+  "hero": "anime_hero"
+ },
+ "types": {
+  "heroine": {},
+  "hero": {
+   "style": "anime_hero"
+  },
+  "child": {
+   "style": "child"
+  },
+  "elder": {
+   "style": "elder"
+  }
+ },
+ "checks": {
+  "landmark_warn": {
+   "value": 0.03,
+   "source": "estimated",
+   "n": 0,
+   "spread": null,
+   "cites": [
+    "head.checks (calibrated on easel selftest fixtures)"
+   ]
+  },
+  "landmark_fail": {
+   "value": 0.06,
+   "source": "estimated",
+   "n": 0,
+   "spread": null,
+   "cites": [
+    "head.checks"
+   ]
+  },
+  "centre_fail": {
+   "value": 0.04,
+   "source": "estimated",
+   "n": 0,
+   "spread": null,
+   "cites": [
+    "head.checks CENTRE_LINE fail 0.04 (easel measures in H)"
+   ]
+  },
+  "eye_line_fail": {
+   "value": 0.03,
+   "source": "estimated",
+   "n": 0,
+   "spread": null,
+   "cites": [
+    "head.checks EYE_LINE"
+   ]
+  },
+  "spacing_fail": {
+   "value": 0.25,
+   "source": "estimated",
+   "n": 0,
+   "spread": null,
+   "cites": [
+    "head.checks EYE_SPACING"
+   ]
+  }
+ },
+ "ratio_systems": {
+  "measured": {
+   "note": "the book-measured tables (default)"
+  },
+  "golden": {
+   "phi": 1.6180339887,
+   "default": {
+    "head_hw": {
+     "sets": "skull H/W = phi (WH = 0.618)",
+     "supported": "weak",
+     "evidence": "realistic W/H 0.643 +- 0.022 (7) = H/W 1.555, 3.9% off phi; an earlier pass of the same heads read 1.597. Inside measurer spread, not a demonstrated fit",
+     "tol": 0.03
+    }
+   },
+   "optional": {
+    "eye_line": {
+     "sets": "crown->eye : eye->chin = phi (eye_y = 0.618)",
+     "supported": false,
+     "evidence": "measured 1.02 (realistic) / 1.24 (anime heroine): NOT phi"
+    },
+    "mouth_line": {
+     "sets": "nose->mouth : mouth->chin = 1/phi (mouth at 0.382 of nose->chin)",
+     "supported": false,
+     "evidence": "measured 0.224 (heroine) / 0.33 (realistic): NOT phi"
+    }
+   }
+  },
+  "silver": {
+   "ratio": 1.4142135624,
+   "default": {
+    "head_hw": {
+     "sets": "skull H/W = sqrt2 (WH = 0.707)",
+     "supported": "weak",
+     "evidence": "anime_f W/H 0.739-0.747 (18-22) = H/W about 1.35, 4.5% off sqrt2; an earlier pass read 1.443. Not a demonstrated fit",
+     "tol": 0.03
+    }
+   },
+   "optional": {
+    "eye_line": {
+     "sets": "crown->eye : eye->chin = sqrt2 (eye_y = 0.586)",
+     "supported": false,
+     "evidence": "anime heroine 1.24 +- 0.21, CI 1.08-1.40 excludes 1.414"
+    },
+    "mouth_line": {
+     "sets": "nose->mouth : mouth->chin = 1/sqrt2",
+     "supported": false,
+     "evidence": "not measured to support it"
+    }
+   }
+  }
+ },
+ "far_eye_ratio": {
+  "value": 0.69,
+  "spread": 0.18,
+  "n": 111,
+  "source": "measured",
+  "cites": [
+   "DATA/characters/SUMMARY.md: 3/4 far eye / near eye width"
+  ]
+ },
+ "tilt_table": {
+  "looking_down": {
+   "eye_line": {
+    "value": 0.645,
+    "spread": 0.07,
+    "n": 65,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_to_chin": 0.36
+  },
+  "level": {
+   "eye_line": {
+    "value": 0.538,
+    "spread": null,
+    "n": 208,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_to_chin": 0.46
+  },
+  "looking_up": {
+   "eye_line": {
+    "value": 0.417,
+    "spread": 0.09,
+    "n": 41,
+    "source": "measured",
+    "cites": [
+     "DATA/characters/SUMMARY.md"
+    ]
+   },
+   "eye_to_chin": 0.58
+  },
+  "note": "stored evidence; the 3D head model produces its own shift"
+ },
+ "eye_shape": {
+  "anime_f": {
+   "lash_reach": [
+    1.2,
+    0.1
+   ],
+   "upper_lid_peak": 0.23,
+   "lower_lid": -0.38,
+   "iris_w": 0.48,
+   "n": 24,
+   "cites": [
+    "DATA/characters/SUMMARY.md"
+   ]
+  }
+ },
+ "characters": {
+  "vesna": {
+   "sex": "f",
+   "age": 29,
+   "note": "adult heroine, wine-rose hair, jade eyes; proportions from the authored portrait (examples/vesna). eye_w and hw estimated from gen_authored.py at h=262",
+   "eye_w": 0.235,
+   "hw": 0.372,
+   "mouth_w": 0.096,
+   "asym": {
+    "eye_y": 0.003,
+    "brow_y": 0.006
+   },
+   "palette": {
+    "hair": "#7e2552",
+    "hair_dk": "#661d49",
+    "hair_deep": "#4c153c",
+    "hair_mid": "#a03a6e",
+    "hair_lit": "#cd6b92",
+    "brow": "#5c1f43",
+    "iris": "#2c9a78",
+    "iris_deep": "#0f4d40",
+    "iris_lit": "#9befc6",
+    "iris_rim": "#0a3f39"
+   }
+  },
+  "teo": {
+   "sex": "m",
+   "age": 34,
+   "note": "adult man, slate hair, narrow eyes, square jaw",
+   "gonion": 0.65,
+   "jaw": 1.12,
+   "asym": {
+    "brow_y": -0.006
+   },
+   "palette": {
+    "hair": "#3b3a48",
+    "hair_dk": "#2e2c3a",
+    "hair_deep": "#1f1d29",
+    "hair_mid": "#54536a",
+    "hair_lit": "#8c8ba6",
+    "brow": "#26242f",
+    "iris": "#42708e",
+    "iris_deep": "#233a50",
+    "iris_lit": "#9fd0e4",
+    "iris_rim": "#1f2f40",
+    "skin": "#f2d6be",
+    "skin_shade": "#d9ae93",
+    "skin_deep": "#b6876f",
+    "skin_line": "#8a5a48",
+    "blush": "#d99a8a",
+    "lip": "#b07a70",
+    "lip_dark": "#7a4a44",
+    "lip_lit": "#cfa090",
+    "dress": "#3a4a5f"
+   }
+  },
+  "mrs_hale": {
+   "sex": "f",
+   "age": 68,
+   "note": "older woman, silver hair, soft jaw",
+   "palette": {
+    "hair": "#b9b4c0",
+    "hair_dk": "#9b95a4",
+    "hair_deep": "#7a7384",
+    "hair_mid": "#cfcad6",
+    "hair_lit": "#ecebf1",
+    "brow": "#8d8895",
+    "iris": "#6b5a3e",
+    "iris_deep": "#3c3122",
+    "iris_lit": "#c9b888",
+    "iris_rim": "#2e271b",
+    "skin": "#f4dccb",
+    "skin_shade": "#dcb5a0",
+    "skin_deep": "#bb8f7a",
+    "skin_line": "#946a58",
+    "blush": "#e0a39a",
+    "lip": "#b36a70",
+    "lip_dark": "#7c4149",
+    "lip_lit": "#cf9096",
+    "dress": "#5e4a6d"
+   }
+  }
+ }
+}

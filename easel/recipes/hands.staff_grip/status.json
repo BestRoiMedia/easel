@@ -1,0 +1,294 @@
+{
+ "id": "hands.staff_grip",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "PASS",
+     "body": "f3f2a618d80815ef",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "spear_shallow",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "COLOR_NO_HUE_SHIFT",
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "LINE_FAMILY_MONO",
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/spear_shallow.png",
+       "sha": "046272cdf1280db5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "broom_reverse_dark",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "COLOR_NO_HUE_SHIFT",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "FOCAL_COMPETE",
+           "LINE_LIGHT_SIDE",
+           "NEAR_MISS"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/broom_reverse_dark.png",
+       "sha": "ca9e4095515833e0",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "short_grip_near_vertical",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/short_grip_near_vertical.png",
+       "sha": "12e7fc37afc75295",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:14:10"
+    },
+    {
+     "auto": "PASS",
+     "body": "f3f2a618d80815ef",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "spear_shallow",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "COLOR_NO_HUE_SHIFT",
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "LINE_FAMILY_MONO",
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/spear_shallow.png",
+       "sha": "046272cdf1280db5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "broom_reverse_dark",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "COLOR_NO_HUE_SHIFT",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "FOCAL_COMPETE",
+           "LINE_LIGHT_SIDE",
+           "NEAR_MISS"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/broom_reverse_dark.png",
+       "sha": "ca9e4095515833e0",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "short_grip_near_vertical",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/short_grip_near_vertical.png",
+       "sha": "12e7fc37afc75295",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:16:50"
+    },
+    {
+     "auto": "PASS",
+     "body": "f3f2a618d80815ef",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "spear_shallow",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "COLOR_NO_HUE_SHIFT",
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "LINE_FAMILY_MONO",
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/spear_shallow.png",
+       "sha": "046272cdf1280db5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "broom_reverse_dark",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "COLOR_NO_HUE_SHIFT",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_UNCOVERED",
+           "FOCAL_COMPETE",
+           "LINE_LIGHT_SIDE",
+           "NEAR_MISS"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/broom_reverse_dark.png",
+       "sha": "ca9e4095515833e0",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "short_grip_near_vertical",
+       "gates": [
+        {
+         "detail": "none of the named codes reported",
+         "gate": "engine_codes",
+         "measured": {
+          "codes": [
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "hands.staff_grip/eval/1.0.0/short_grip_near_vertical.png",
+       "sha": "12e7fc37afc75295",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:24:32"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "finger_grid_box",
+     "note": "the recorded defect came from the old figure ops; this recipe's solved grips do not reproduce it, so the pair (small tight grip vs readable grip) is judged by looking. Engine GRIP codes guard the geometry"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "f3f2a618d80815ef",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "f7e108d01c81dd4d"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

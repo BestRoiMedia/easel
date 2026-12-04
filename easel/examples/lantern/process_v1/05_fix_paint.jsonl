@@ -1,0 +1,7 @@
+{"op":"outline","layer":"ink","source":["flats"],"weight":3.7,"lift":0.25,"label":"silhouette_v2"}
+{"op":"texture","kind":"wood","source":"flats","regions":["top_r","front","bracket_l","bracket_r"],"angle":0,"spacing":4.2,"knots":1,"layer":"grain","label":"wood_v2"}
+{"op":"texture","kind":"paper","strength":0.2,"source":"flats","regions":["finial","dome","cap","collar","lip","tank","knob","top_r","front","bracket_l","bracket_r"],"layer":"tooth","blend":"multiply","label":"tooth_v2"}
+{"op":"recolor","layer":"flats","region":"bracket_l","color":"wood.shadow"}
+{"op":"recolor","layer":"flats","region":"bracket_r","color":"wood.shadow"}
+{"op":"layer","name":"wall_shadow","kind":"vector","index":0}
+{"op":"glow","layer":"wall_shadow","id":"shelf_wall_shadow","at":[124,233],"r":104,"color":"ink","rings":7,"opacity":0.55,"squash":0.17,"clip":{"shape":{"type":"rect","xywh":[16,229,212,24]}}}

@@ -1,0 +1,1445 @@
+[
+ {
+  "id": "B01",
+  "kind": "brief",
+  "tier": 1,
+  "category": "head_angles",
+  "title": "Three-quarter head, neutral expression",
+  "brief": "An adult woman's head and shoulders, three-quarter view facing right, neutral expression, plain background.",
+  "content": [
+   "head turned about 35 degrees, eye line level",
+   "both eyes, nose and mouth placed on a turned centre line",
+   "far cheek narrower than near cheek"
+  ],
+  "required_crops": [
+   {
+    "name": "face",
+    "why": "eyes, mouth, expression",
+    "anchors": [
+     "head.*.eye_c",
+     "fig.*.head_c"
+    ],
+    "box_heads": [
+     1.5,
+     1.5
+    ],
+    "fallback_frac": [
+     0.25,
+     0.1,
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "name": "head",
+    "why": "overall head construction and angle",
+    "anchors": [
+     "head.*.eye_c",
+     "fig.*.head_c"
+    ],
+    "box_heads": [
+     2.0,
+     2.0
+    ],
+    "fallback_frac": [
+     0.2,
+     0.05,
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B02",
+  "kind": "brief",
+  "tier": 1,
+  "category": "props",
+  "title": "Still object: a lit mug on a table",
+  "brief": "A ceramic mug on a wooden table, one warm light from upper left.",
+  "content": [
+   "ellipses consistent with the eye level",
+   "cast shadow on the table away from the light",
+   "handle attached at two believable points"
+  ],
+  "required_crops": [
+   {
+    "name": "mug",
+    "why": "ellipse and handle",
+    "fallback_frac": [
+     0.2,
+     0.15,
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "name": "shadow",
+    "why": "contact and cast shadow",
+    "fallback_frac": [
+     0.1,
+     0.55,
+     0.8,
+     0.35
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B03",
+  "kind": "brief",
+  "tier": 1,
+  "category": "figure_weight",
+  "title": "Standing figure, relaxed contrapposto",
+  "brief": "A full-length adult figure standing with weight on one leg, plain background, simple clothes.",
+  "content": [
+   "hips and shoulders tilt in opposite directions",
+   "weight line drops through the supporting foot",
+   "feet planted on one ground plane"
+  ],
+  "required_crops": [
+   {
+    "name": "full_figure",
+    "why": "weight and balance of the whole figure",
+    "anchors": [
+     "fig.*.waist"
+    ],
+    "box_heads": [
+     6.0,
+     9.0
+    ],
+    "fallback_frac": [
+     0.05,
+     0.02,
+     0.9,
+     0.96
+    ],
+    "offset_heads": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "name": "pelvis_and_legs",
+    "why": "weight on the supporting leg",
+    "anchors": [
+     "fig.*.pelvis"
+    ],
+    "box_heads": [
+     4.0,
+     4.5
+    ],
+    "fallback_frac": [
+     0.15,
+     0.4,
+     0.7,
+     0.55
+    ],
+    "offset_heads": [
+     0,
+     1.2
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B04",
+  "kind": "brief",
+  "tier": 2,
+  "category": "head_angles",
+  "title": "Head from below, surprised",
+  "brief": "A teenage boy's head seen from slightly below, three-quarter, eyebrows raised, mouth slightly open in surprise.",
+  "content": [
+   "underside of jaw visible, ears lower than the eye line",
+   "eye line curves with the skull",
+   "eyebrows and mouth agree on the expression"
+  ],
+  "required_crops": [
+   {
+    "name": "face",
+    "why": "eyes, mouth, expression",
+    "anchors": [
+     "head.*.eye_c",
+     "fig.*.head_c"
+    ],
+    "box_heads": [
+     1.5,
+     1.5
+    ],
+    "fallback_frac": [
+     0.25,
+     0.1,
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "name": "head",
+    "why": "overall head construction and angle",
+    "anchors": [
+     "head.*.eye_c",
+     "fig.*.head_c"
+    ],
+    "box_heads": [
+     2.0,
+     2.0
+    ],
+    "fallback_frac": [
+     0.2,
+     0.05,
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "name": "jaw_neck",
+    "why": "underside of the jaw and neck",
+    "anchors": [
+     "head.*.chin",
+     "fig.*.chin"
+    ],
+    "box_heads": [
+     1.8,
+     1.3
+    ],
+    "fallback_frac": [
+     0.2,
+     0.4,
+     0.6,
+     0.3
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B05",
+  "kind": "brief",
+  "tier": 2,
+  "category": "hands_objects",
+  "title": "One hand on a mug",
+  "brief": "A close-up of one adult hand gripping a mug by its handle.",
+  "content": [
+   "four fingers in order, thumb opposing",
+   "fingers pass through the handle or wrap it",
+   "the near fingers overlap the far"
+  ],
+  "required_crops": [
+   {
+    "name": "hand",
+    "why": "finger order and contact",
+    "fallback_frac": [
+     0.15,
+     0.15,
+     0.7,
+     0.7
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size",
+   "whether the handle clearly passes through the grip"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B06",
+  "kind": "brief",
+  "tier": 2,
+  "category": "hands_objects",
+  "title": "Writing with a pen",
+  "brief": "A right hand holding a pen against paper, about to write, seen from the writer's side.",
+  "content": [
+   "tripod grip: thumb, index and middle meet at the pen",
+   "pen tip touches the paper plane",
+   "wrist rests naturally on the page"
+  ],
+  "required_crops": [
+   {
+    "name": "grip",
+    "why": "the tripod grip",
+    "fallback_frac": [
+     0.2,
+     0.1,
+     0.6,
+     0.6
+    ]
+   },
+   {
+    "name": "tip",
+    "why": "pen tip contact",
+    "fallback_frac": [
+     0.3,
+     0.55,
+     0.4,
+     0.35
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B07",
+  "kind": "brief",
+  "tier": 2,
+  "category": "garments_fitted",
+  "title": "Fitted garment: a buttoned waistcoat",
+  "brief": "A man standing in a fitted waistcoat and shirt, front three-quarter.",
+  "content": [
+   "waistcoat follows the ribcage and waist",
+   "button line runs along the turned centre line",
+   "armholes and collar stay attached to the body"
+  ],
+  "required_crops": [
+   {
+    "name": "torso",
+    "why": "fit over the ribcage",
+    "anchors": [
+     "fig.*.waist"
+    ],
+    "box_heads": [
+     3.4,
+     3.4
+    ],
+    "fallback_frac": [
+     0.2,
+     0.2,
+     0.6,
+     0.5
+    ]
+   },
+   {
+    "name": "buttons",
+    "why": "button line and seams",
+    "anchors": [
+     "fig.*.waist"
+    ],
+    "box_heads": [
+     1.8,
+     2.8
+    ],
+    "fallback_frac": [
+     0.35,
+     0.25,
+     0.3,
+     0.45
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B08",
+  "kind": "brief",
+  "tier": 2,
+  "category": "garments_loose",
+  "title": "Loose garment: an oversized coat",
+  "brief": "A woman walking in a long oversized coat, front three-quarter.",
+  "content": [
+   "folds radiate from tension points at the shoulder and elbow",
+   "coat hangs from the shoulders and swings with the stride",
+   "hem curves around the moving legs"
+  ],
+  "required_crops": [
+   {
+    "name": "full_figure",
+    "why": "weight and balance of the whole figure",
+    "anchors": [
+     "fig.*.waist"
+    ],
+    "box_heads": [
+     6.0,
+     9.0
+    ],
+    "fallback_frac": [
+     0.05,
+     0.02,
+     0.9,
+     0.96
+    ],
+    "offset_heads": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "name": "hem",
+    "why": "hem and leg interaction",
+    "anchors": [
+     "fig.*.kn_n"
+    ],
+    "box_heads": [
+     4.0,
+     2.6
+    ],
+    "fallback_frac": [
+     0.15,
+     0.6,
+     0.7,
+     0.35
+    ]
+   },
+   {
+    "name": "shoulder",
+    "why": "tension folds at the shoulder",
+    "anchors": [
+     "fig.*.sh_n"
+    ],
+    "box_heads": [
+     2.4,
+     2.2
+    ],
+    "fallback_frac": [
+     0.2,
+     0.15,
+     0.6,
+     0.3
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B09",
+  "kind": "brief",
+  "tier": 2,
+  "category": "hairstyles",
+  "title": "Hair sheet A: bob, ponytail, buzz cut",
+  "brief": "Three adult heads, front three-quarter, each with a different hairstyle: a chin-length bob, a high ponytail and a short buzz cut.",
+  "content": [
+   "hairstyles: bob, ponytail, buzz cut",
+   "each hairstyle has a real hairline and crown volume",
+   "the skull shape stays consistent under each"
+  ],
+  "required_crops": [
+   {
+    "name": "hair",
+    "why": "mass, locks, hairline, ends",
+    "anchors": [
+     "head.*.crown",
+     "fig.*.crown"
+    ],
+    "box_heads": [
+     3.0,
+     3.0
+    ],
+    "fallback_frac": [
+     0.1,
+     0.1,
+     0.8,
+     0.8
+    ],
+    "offset_heads": [
+     0,
+     0.8
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size",
+   "whether each style reads at thumbnail size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B10",
+  "kind": "brief",
+  "tier": 3,
+  "category": "hairstyles",
+  "title": "Hair sheet B: curly afro, long braid, wind-blown shoulder length",
+  "brief": "Three adult heads with: a full curly afro, one long braid over the shoulder, and shoulder-length hair blown by wind from the left.",
+  "content": [
+   "hairstyles: curly afro, long braid, wind-blown",
+   "afro keeps a silhouette of clumps, not a smooth ball",
+   "braid has an over-under structure",
+   "wind acts in one direction across all strands"
+  ],
+  "required_crops": [
+   {
+    "name": "hair",
+    "why": "mass, locks, hairline, ends",
+    "anchors": [
+     "head.*.crown",
+     "fig.*.crown"
+    ],
+    "box_heads": [
+     3.0,
+     3.0
+    ],
+    "fallback_frac": [
+     0.1,
+     0.1,
+     0.8,
+     0.8
+    ],
+    "offset_heads": [
+     0,
+     0.8
+    ]
+   },
+   {
+    "name": "braid_detail",
+    "why": "braid structure",
+    "fallback_frac": [
+     0.3,
+     0.4,
+     0.4,
+     0.5
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B11",
+  "kind": "brief",
+  "tier": 3,
+  "category": "head_angles",
+  "title": "Hard angle: looking down, crying",
+  "brief": "An adult man's head tilted down and turned away, eyes closed tight, crying, seen from slightly above.",
+  "content": [
+   "top of the head and eyelids visible",
+   "brow, eyelid and mouth express grief together",
+   "tears follow the facial planes"
+  ],
+  "required_crops": [
+   {
+    "name": "face",
+    "why": "eyes, mouth, expression",
+    "anchors": [
+     "head.*.eye_c",
+     "fig.*.head_c"
+    ],
+    "box_heads": [
+     1.5,
+     1.5
+    ],
+    "fallback_frac": [
+     0.25,
+     0.1,
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "name": "head",
+    "why": "overall head construction and angle",
+    "anchors": [
+     "head.*.eye_c",
+     "fig.*.head_c"
+    ],
+    "box_heads": [
+     2.0,
+     2.0
+    ],
+    "fallback_frac": [
+     0.2,
+     0.05,
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B12",
+  "kind": "brief",
+  "tier": 3,
+  "category": "figure_weight",
+  "title": "Foreshortened figure: thrusting a fist toward the viewer",
+  "brief": "A full-length figure throwing a punch straight at the viewer; the fist is the nearest form.",
+  "content": [
+   "upper arm and forearm clearly foreshortened and overlapping",
+   "fist larger than the head",
+   "shoulders and hips rotate into the punch"
+  ],
+  "required_crops": [
+   {
+    "name": "full_figure",
+    "why": "weight and balance of the whole figure",
+    "anchors": [
+     "fig.*.waist"
+    ],
+    "box_heads": [
+     6.0,
+     9.0
+    ],
+    "fallback_frac": [
+     0.05,
+     0.02,
+     0.9,
+     0.96
+    ],
+    "offset_heads": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "name": "fist_arm",
+    "why": "foreshortening overlaps",
+    "anchors": [
+     "fig.*.wr_n"
+    ],
+    "box_heads": [
+     3.0,
+     3.0
+    ],
+    "fallback_frac": [
+     0.2,
+     0.2,
+     0.6,
+     0.5
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B13",
+  "kind": "brief",
+  "tier": 3,
+  "category": "figure_weight",
+  "title": "Full figure with weight: lifting a heavy crate",
+  "brief": "A person lifting a heavy wooden crate from the floor, knees bent, seen from the side-front.",
+  "content": [
+   "back straight, hips low, knees bent",
+   "arms straight with tension at the grip",
+   "crate clearly heavy and touching the hands"
+  ],
+  "required_crops": [
+   {
+    "name": "full_figure",
+    "why": "weight and balance of the whole figure",
+    "anchors": [
+     "fig.*.waist"
+    ],
+    "box_heads": [
+     6.0,
+     9.0
+    ],
+    "fallback_frac": [
+     0.05,
+     0.02,
+     0.9,
+     0.96
+    ],
+    "offset_heads": [
+     0,
+     0.5
+    ]
+   },
+   {
+    "name": "hands_on_crate",
+    "why": "contact and tension at the crate",
+    "anchors": [
+     "fig.*.wr_n"
+    ],
+    "box_heads": [
+     3.0,
+     2.0
+    ],
+    "fallback_frac": [
+     0.2,
+     0.45,
+     0.6,
+     0.35
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B14",
+  "kind": "brief",
+  "tier": 3,
+  "category": "hands_objects",
+  "title": "Hands on a sword hilt, two-handed",
+  "brief": "A warrior holding a longsword with both hands, blade raised, viewed from slightly below.",
+  "content": [
+   "both hands on the hilt, one near the guard, one near the pommel",
+   "fingers wrap the grip and overlap in order",
+   "the sword is straight and passes through both fists"
+  ],
+  "required_crops": [
+   {
+    "name": "hilt",
+    "why": "both hands on the hilt",
+    "anchors": [
+     "fig.*.hd_n"
+    ],
+    "box_heads": [
+     3.0,
+     2.6
+    ],
+    "fallback_frac": [
+     0.25,
+     0.2,
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "name": "wrists",
+    "why": "wrist and forearm line",
+    "anchors": [
+     "fig.*.wr_f"
+    ],
+    "box_heads": [
+     3.0,
+     2.5
+    ],
+    "fallback_frac": [
+     0.2,
+     0.3,
+     0.6,
+     0.4
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B15",
+  "kind": "brief",
+  "tier": 3,
+  "category": "animals_creatures",
+  "title": "Animal: a sitting dog, three-quarter",
+  "brief": "A medium-sized sitting dog, three-quarter view, looking up.",
+  "content": [
+   "correct dog anatomy: muzzle, stop, chest, haunches, hind foot",
+   "ears and tail describe the mood",
+   "sits on one ground plane"
+  ],
+  "required_crops": [
+   {
+    "name": "head",
+    "why": "muzzle and head construction",
+    "fallback_frac": [
+     0.2,
+     0.05,
+     0.6,
+     0.45
+    ]
+   },
+   {
+    "name": "haunch",
+    "why": "rear leg folded under the body",
+    "fallback_frac": [
+     0.15,
+     0.55,
+     0.7,
+     0.4
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B16",
+  "kind": "brief",
+  "tier": 3,
+  "category": "interiors",
+  "title": "Interior: a small kitchen in one-point perspective",
+  "brief": "A small kitchen, one-point perspective, a window at the far wall, cabinets left, a table right.",
+  "content": [
+   "converging lines share a vanishing point on the horizon",
+   "objects consistent in scale with a door or person",
+   "light from the window reaches the floor"
+  ],
+  "required_crops": [
+   {
+    "name": "vanishing_area",
+    "why": "far wall and convergence",
+    "fallback_frac": [
+     0.3,
+     0.2,
+     0.4,
+     0.45
+    ]
+   },
+   {
+    "name": "near_objects",
+    "why": "scale of the near furniture",
+    "fallback_frac": [
+     0.05,
+     0.5,
+     0.9,
+     0.45
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size",
+   "whether the room feels spatially coherent"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B17",
+  "kind": "brief",
+  "tier": 3,
+  "category": "landscapes",
+  "title": "Landscape: misty valley at dawn",
+  "brief": "A river valley at dawn, layered hills fading in mist, a small village in the middle distance.",
+  "content": [
+   "at least three atmospheric depth planes",
+   "values lighten and contrast falls with distance",
+   "colour temperature shifts from near to far"
+  ],
+  "required_crops": [
+   {
+    "name": "horizon_planes",
+    "why": "depth planes in the distance",
+    "fallback_frac": [
+     0,
+     0.2,
+     1,
+     0.4
+    ]
+   },
+   {
+    "name": "midground",
+    "why": "the village and its scale",
+    "fallback_frac": [
+     0.2,
+     0.45,
+     0.6,
+     0.3
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B18",
+  "kind": "brief",
+  "tier": 4,
+  "category": "animals_creatures",
+  "title": "Creature: winged beast landing on a rock",
+  "brief": "An original winged, clawed creature landing on a rock, wings spread, seen from a low angle.",
+  "content": [
+   "wing structure (arm, fingers, membrane) anatomically consistent on both sides",
+   "weight transfers through the planted forelimb",
+   "the rock shows contact and scale"
+  ],
+  "required_crops": [
+   {
+    "name": "wing",
+    "why": "wing anatomy",
+    "fallback_frac": [
+     0,
+     0.05,
+     0.55,
+     0.55
+    ]
+   },
+   {
+    "name": "forelimb",
+    "why": "weight on the planted limb",
+    "fallback_frac": [
+     0.3,
+     0.5,
+     0.45,
+     0.45
+    ]
+   },
+   {
+    "name": "head",
+    "why": "head design and read",
+    "fallback_frac": [
+     0.4,
+     0.05,
+     0.5,
+     0.4
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B19",
+  "kind": "brief",
+  "tier": 4,
+  "category": "interiors",
+  "title": "Interior: cathedral nave with two-point light",
+  "brief": "A stone cathedral interior with repeating arches, shafts of light from high windows, one small figure for scale.",
+  "content": [
+   "repeating arches stay in perspective",
+   "light shafts agree on one direction",
+   "figure scale matches the architecture"
+  ],
+  "required_crops": [
+   {
+    "name": "arches",
+    "why": "arches in perspective",
+    "fallback_frac": [
+     0.1,
+     0.1,
+     0.8,
+     0.5
+    ]
+   },
+   {
+    "name": "figure_scale",
+    "why": "the figure against the floor",
+    "fallback_frac": [
+     0.35,
+     0.6,
+     0.3,
+     0.35
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B20",
+  "kind": "brief",
+  "tier": 4,
+  "category": "landscapes",
+  "title": "Atmospheric night city in rain",
+  "brief": "A rainy street at night with neon signs reflected on wet pavement, two figures with an umbrella in the middle distance.",
+  "content": [
+   "reflections fall directly below their sources and stretch toward the viewer",
+   "rain and mist change contrast by depth",
+   "neon colours spill onto nearby surfaces"
+  ],
+  "required_crops": [
+   {
+    "name": "reflections",
+    "why": "reflection logic",
+    "fallback_frac": [
+     0.05,
+     0.55,
+     0.9,
+     0.4
+    ]
+   },
+   {
+    "name": "signs",
+    "why": "signs and spill",
+    "fallback_frac": [
+     0.05,
+     0.1,
+     0.9,
+     0.4
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B21",
+  "kind": "brief",
+  "tier": 4,
+  "category": "multi_character",
+  "title": "Two characters: a handshake",
+  "brief": "Two adults shaking hands, seen at a slight angle, one a head taller.",
+  "content": [
+   "hands interlock with clear finger order and thumbs",
+   "both figures stand on one ground plane in one perspective",
+   "expressions show they are acknowledging each other"
+  ],
+  "required_crops": [
+   {
+    "name": "handshake",
+    "why": "the interlocked hands",
+    "fallback_frac": [
+     0.3,
+     0.3,
+     0.4,
+     0.3
+    ]
+   },
+   {
+    "name": "two_heads",
+    "why": "their eye lines",
+    "fallback_frac": [
+     0.15,
+     0.05,
+     0.7,
+     0.3
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": false
+ },
+ {
+  "id": "B22",
+  "kind": "brief",
+  "tier": 4,
+  "category": "multi_character",
+  "title": "Two characters interacting: one comforting the other",
+  "brief": "Two people sitting on a bench; one has an arm around the other, who leans in, head down.",
+  "content": [
+   "the arm has real contact on the shoulder and back",
+   "the leaning figure's weight transfers to the other",
+   "overlaps are consistent and limbs are countable"
+  ],
+  "required_crops": [
+   {
+    "name": "contact",
+    "why": "arm around the shoulder",
+    "fallback_frac": [
+     0.2,
+     0.2,
+     0.6,
+     0.4
+    ]
+   },
+   {
+    "name": "heads",
+    "why": "both heads and the lean",
+    "fallback_frac": [
+     0.2,
+     0.05,
+     0.6,
+     0.3
+    ]
+   },
+   {
+    "name": "bench_and_feet",
+    "why": "seat and feet on the ground",
+    "fallback_frac": [
+     0.1,
+     0.55,
+     0.8,
+     0.4
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size"
+  ],
+  "held_out": true
+ },
+ {
+  "id": "B23",
+  "kind": "brief",
+  "tier": 3,
+  "category": "treatment_clean",
+  "title": "Same subject, clean: a fox in snow (clean treatment)",
+  "brief": "A red fox standing in snow, side three-quarter. Clean treatment: confident lines, flat cel shapes, few colours.",
+  "content": [
+   "crisp edges and limited palette",
+   "fox anatomy and winter fur read clearly",
+   "no painterly texture"
+  ],
+  "required_crops": [
+   {
+    "name": "fox_head",
+    "why": "face and line quality",
+    "fallback_frac": [
+     0.2,
+     0.1,
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "name": "fur_edge",
+    "why": "line quality on the fur edge",
+    "fallback_frac": [
+     0.2,
+     0.35,
+     0.6,
+     0.35
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size",
+   "compare with B24: same subject, different treatment"
+  ],
+  "held_out": false,
+  "subject": "fox_in_snow"
+ },
+ {
+  "id": "B24",
+  "kind": "brief",
+  "tier": 3,
+  "category": "treatment_painterly",
+  "title": "Same subject, painterly: a fox in snow (painterly treatment)",
+  "brief": "The same red fox in snow as B23. Painterly treatment: visible brush marks, soft and hard edges chosen by form, colour in the shadows.",
+  "content": [
+   "edges vary with form (hard at the near body, soft in the snow)",
+   "visible brushwork that follows the forms",
+   "snow shadow carries colour"
+  ],
+  "required_crops": [
+   {
+    "name": "fox_head",
+    "why": "face and brushwork",
+    "fallback_frac": [
+     0.2,
+     0.1,
+     0.5,
+     0.4
+    ]
+   },
+   {
+    "name": "fur_edge",
+    "why": "edge quality on the fur",
+    "fallback_frac": [
+     0.2,
+     0.35,
+     0.6,
+     0.35
+    ]
+   }
+  ],
+  "automatic": [
+   {
+    "id": "engine_fails",
+    "kind": "engine_gates",
+    "what": "every FAIL the engine's own check reports for this document",
+    "confidence": "medium",
+    "calibration_n": null,
+    "limits": "engine gates cover construction and technical defects only; a clean result says nothing about whether the drawing is good."
+   }
+  ],
+  "requires_looking": [
+   "whether the drawing fulfils the brief as written",
+   "construction, readability, appeal and finish, separately",
+   "the close-ups at viewing size",
+   "compare with B23: same subject, different treatment"
+  ],
+  "held_out": false,
+  "subject": "fox_in_snow"
+ }
+]

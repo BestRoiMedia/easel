@@ -1,0 +1,23 @@
+{
+ "pen_brush": 1,
+ "name": "Colour-jitter dabs",
+ "mode": "stamp",
+ "size": 6,
+ "interval": 0.7,
+ "scatter": 0.2,
+ "tips": [
+  {
+   "type": "ellipse"
+  }
+ ],
+ "nib": {
+  "thickness": 0.6,
+  "follow": true
+ },
+ "jitter": {
+  "hue": 0.03,
+  "sat": 0.08,
+  "val": 0.1
+ },
+ "hardness": 0.6
+}

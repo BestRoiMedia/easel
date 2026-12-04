@@ -1,0 +1,3624 @@
+{
+ "id": "poses",
+ "kind": "poses",
+ "source_spec": "DATA/characters/poses.json",
+ "note": "123 of 255 poses with confident joints (no flawed examples, coarse/partial marks, estimated chins, foreshortened or tilted-camera figures). Dynamic poses are few. Angles are WORLD degrees; near = image-left unless mirror.",
+ "data": {
+  "poses": [
+   {
+    "id": "A001_b01",
+    "label": "other: floating, arms out, toes pointed",
+    "kind": "other",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": -10,
+    "heads": 6.84,
+    "mirror": false,
+    "world": {
+     "torso": -77.0,
+     "head": -95.6,
+     "arm_near_upper": 127.3,
+     "arm_near_lower": 147.4,
+     "arm_far_upper": 71.9,
+     "arm_far_lower": 44.3,
+     "leg_near_upper": 91.8,
+     "leg_near_lower": 82.9,
+     "shoe_near": 98.1,
+     "leg_far_upper": 88.6,
+     "leg_far_lower": 87.7,
+     "shoe_far": 118.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p1"
+    ]
+   },
+   {
+    "id": "A015_b01",
+    "label": "stand: one hand to chest",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 8.65,
+    "mirror": false,
+    "world": {
+     "torso": -81.1,
+     "head": -90.0,
+     "arm_near_upper": 100.4,
+     "arm_near_lower": 102.3,
+     "arm_far_upper": 80.7,
+     "arm_far_lower": -163.9,
+     "leg_near_upper": 90.8,
+     "leg_near_lower": 88.2,
+     "shoe_near": 138.4,
+     "leg_far_upper": 86.0,
+     "leg_far_lower": 87.1,
+     "shoe_far": 66.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p15"
+    ]
+   },
+   {
+    "id": "A015_b02",
+    "label": "stand: one hand to chest",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 8.26,
+    "mirror": false,
+    "world": {
+     "torso": -81.9,
+     "head": -88.1,
+     "arm_near_upper": 100.4,
+     "arm_near_lower": 100.6,
+     "arm_far_upper": 71.8,
+     "arm_far_lower": -150.9,
+     "leg_near_upper": 87.6,
+     "leg_near_lower": 90.4,
+     "shoe_near": 138.2,
+     "leg_far_upper": 88.4,
+     "leg_far_lower": 85.3,
+     "shoe_far": 72.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p15"
+    ]
+   },
+   {
+    "id": "A017_b02",
+    "label": "stand: hand on hip, sword lowered",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": -15,
+    "heads": 6.5,
+    "mirror": false,
+    "world": {
+     "torso": -77.8,
+     "head": -93.2,
+     "arm_near_upper": 111.0,
+     "arm_near_lower": 100.6,
+     "arm_far_upper": 73.3,
+     "arm_far_lower": 143.1,
+     "leg_near_upper": 90.6,
+     "leg_near_lower": 92.3,
+     "shoe_near": 157.4,
+     "leg_far_upper": 80.0,
+     "leg_far_lower": 80.3,
+     "shoe_far": 59.7
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p17"
+    ]
+   },
+   {
+    "id": "A018_b02",
+    "label": "sit: on rail, legs apart, hands on thighs, arched back",
+    "kind": "sit",
+    "style": "anime",
+    "gender": "m",
+    "view": "3q",
+    "turn": -35,
+    "heads": 6.12,
+    "mirror": false,
+    "world": {
+     "torso": -95.5,
+     "head": -95.9,
+     "arm_near_upper": 111.7,
+     "arm_near_lower": 76.9,
+     "arm_far_upper": 54.3,
+     "arm_far_lower": 134.6,
+     "leg_near_upper": 169.6,
+     "leg_near_lower": 62.9,
+     "shoe_near": 143.1,
+     "leg_far_upper": 159.8,
+     "leg_far_lower": 92.2,
+     "shoe_far": 15.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p18"
+    ]
+   },
+   {
+    "id": "A024_b01",
+    "label": "stand: sword held low, other hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.23,
+    "mirror": false,
+    "world": {
+     "torso": -86.6,
+     "head": -87.6,
+     "arm_near_upper": 99.6,
+     "arm_near_lower": 102.7,
+     "arm_far_upper": 54.8,
+     "arm_far_lower": 129.4,
+     "leg_near_upper": 99.0,
+     "leg_near_lower": 103.7,
+     "shoe_near": 143.3,
+     "leg_far_upper": 81.7,
+     "leg_far_lower": 80.4,
+     "shoe_far": 76.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p24"
+    ]
+   },
+   {
+    "id": "A024_b02",
+    "label": "stand: staff over shoulders, one arm up, other hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.52,
+    "mirror": false,
+    "world": {
+     "torso": -87.7,
+     "head": -87.8,
+     "arm_near_upper": -136.2,
+     "arm_near_lower": -144.8,
+     "arm_far_upper": 72.3,
+     "arm_far_lower": 90.0,
+     "leg_near_upper": 85.0,
+     "leg_near_lower": 91.7,
+     "shoe_near": 152.1,
+     "leg_far_upper": 70.3,
+     "leg_far_lower": 77.0,
+     "shoe_far": 81.6
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p24"
+    ]
+   },
+   {
+    "id": "A024_b04",
+    "label": "stand: arms up and bent, legs wide",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.25,
+    "mirror": false,
+    "world": {
+     "torso": -85.4,
+     "head": -84.9,
+     "arm_near_upper": -174.1,
+     "arm_near_lower": -60.6,
+     "arm_far_upper": -8.1,
+     "arm_far_lower": -117.0,
+     "leg_near_upper": 110.4,
+     "leg_near_lower": 103.9,
+     "shoe_near": 134.5,
+     "leg_far_upper": 70.3,
+     "leg_far_lower": 73.8,
+     "shoe_far": 57.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p24"
+    ]
+   },
+   {
+    "id": "A024_b05",
+    "label": "stand: hand on cane, hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.69,
+    "mirror": false,
+    "world": {
+     "torso": -83.1,
+     "head": -91.3,
+     "arm_near_upper": 129.9,
+     "arm_near_lower": 122.8,
+     "arm_far_upper": 57.7,
+     "arm_far_lower": 155.2,
+     "leg_near_upper": 91.0,
+     "leg_near_lower": 87.3,
+     "shoe_near": 146.1,
+     "leg_far_upper": 72.9,
+     "leg_far_lower": 74.0,
+     "shoe_far": 62.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p24"
+    ]
+   },
+   {
+    "id": "A025_b01",
+    "label": "run: torso pitched forward, stride",
+    "kind": "run",
+    "style": "anime",
+    "gender": "u",
+    "view": "profile",
+    "turn": null,
+    "heads": 5.91,
+    "mirror": false,
+    "world": {
+     "torso": -123.6,
+     "head": -136.5,
+     "arm_near_upper": 113.4,
+     "arm_near_lower": 124.9,
+     "arm_far_upper": 0.0,
+     "arm_far_lower": 50.4,
+     "leg_near_upper": 123.3,
+     "leg_near_lower": 97.6,
+     "shoe_near": 177.3,
+     "leg_far_upper": 71.1,
+     "leg_far_lower": 0.0,
+     "shoe_far": 76.0
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p25"
+    ]
+   },
+   {
+    "id": "A025_b02",
+    "label": "run: long stride, arms swinging",
+    "kind": "run",
+    "style": "anime",
+    "gender": "u",
+    "view": "3q",
+    "turn": null,
+    "heads": 6.67,
+    "mirror": false,
+    "world": {
+     "torso": -93.5,
+     "head": -90.0,
+     "arm_near_upper": 78.1,
+     "arm_near_lower": 148.8,
+     "arm_far_upper": 56.1,
+     "arm_far_lower": 85.4,
+     "leg_near_upper": 165.4,
+     "leg_near_lower": 72.7,
+     "shoe_near": 177.0,
+     "leg_far_upper": 39.3,
+     "leg_far_lower": 67.7,
+     "shoe_far": 63.4
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p25"
+    ]
+   },
+   {
+    "id": "A025_b03",
+    "label": "stand: pole over shoulders, legs apart",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.25,
+    "mirror": false,
+    "world": {
+     "torso": -89.0,
+     "head": -91.7,
+     "arm_near_upper": -154.1,
+     "arm_near_lower": 93.8,
+     "arm_far_upper": 37.2,
+     "arm_far_lower": -56.7,
+     "leg_near_upper": 86.9,
+     "leg_near_lower": 97.6,
+     "shoe_near": 153.4,
+     "leg_far_upper": 63.7,
+     "leg_far_lower": 72.8,
+     "shoe_far": 57.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p25"
+    ]
+   },
+   {
+    "id": "A026_b01",
+    "label": "stand: staff held across shoulders",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 8.29,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -91.4,
+     "arm_near_upper": 143.9,
+     "arm_near_lower": -82.4,
+     "arm_far_upper": 34.0,
+     "arm_far_lower": -60.0,
+     "leg_near_upper": 88.7,
+     "leg_near_lower": 96.4,
+     "shoe_near": 141.3,
+     "leg_far_upper": 81.9,
+     "leg_far_lower": 75.6,
+     "shoe_far": 57.7
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p26"
+    ]
+   },
+   {
+    "id": "A026_b04",
+    "label": "stand: hand on cane, hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 7.85,
+    "mirror": false,
+    "world": {
+     "torso": -89.6,
+     "head": -92.3,
+     "arm_near_upper": 116.2,
+     "arm_near_lower": 129.8,
+     "hand_near": 146.3,
+     "arm_far_upper": 54.0,
+     "arm_far_lower": 139.4,
+     "leg_near_upper": 88.5,
+     "leg_near_lower": 86.7,
+     "shoe_near": 129.3,
+     "leg_far_upper": 83.1,
+     "leg_far_lower": 72.4,
+     "shoe_far": 61.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p26"
+    ]
+   },
+   {
+    "id": "A027_b01",
+    "label": "stand: staff held across shoulders",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.61,
+    "mirror": false,
+    "world": {
+     "torso": -92.2,
+     "head": -90.0,
+     "arm_near_upper": 141.1,
+     "arm_near_lower": -84.9,
+     "arm_far_upper": 36.1,
+     "arm_far_lower": -53.8,
+     "leg_near_upper": 91.5,
+     "leg_near_lower": 94.4,
+     "shoe_near": 144.5,
+     "leg_far_upper": 79.0,
+     "leg_far_lower": 73.3,
+     "shoe_far": 51.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p27"
+    ]
+   },
+   {
+    "id": "A027_b02",
+    "label": "stand: hand on cane, hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": null,
+    "heads": 7.77,
+    "mirror": false,
+    "world": {
+     "torso": -89.1,
+     "head": -87.9,
+     "arm_near_upper": 120.5,
+     "arm_near_lower": 126.0,
+     "hand_near": 163.3,
+     "arm_far_upper": 54.0,
+     "arm_far_lower": 145.1,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 86.6,
+     "shoe_near": 142.1,
+     "leg_far_upper": 82.8,
+     "leg_far_lower": 74.9,
+     "shoe_far": 60.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p27"
+    ]
+   },
+   {
+    "id": "A028_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "comical",
+    "gender": "u",
+    "view": "front",
+    "turn": -10,
+    "heads": 5.34,
+    "mirror": false,
+    "world": {
+     "torso": -82.1,
+     "head": -94.4,
+     "arm_near_upper": 142.7,
+     "arm_near_lower": 69.7,
+     "hand_near": 138.5,
+     "arm_far_upper": 79.9,
+     "arm_far_lower": 88.0,
+     "hand_far": 82.5,
+     "leg_near_upper": 82.8,
+     "leg_near_lower": 83.4,
+     "shoe_near": 148.2,
+     "leg_far_upper": 88.5,
+     "leg_far_lower": 70.3,
+     "shoe_far": 48.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p28"
+    ]
+   },
+   {
+    "id": "A028_b03",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 10,
+    "heads": 6.25,
+    "mirror": false,
+    "world": {
+     "torso": -80.4,
+     "head": -97.6,
+     "arm_near_upper": 144.8,
+     "arm_near_lower": 68.7,
+     "hand_near": 114.0,
+     "arm_far_upper": 80.5,
+     "arm_far_lower": 89.3,
+     "hand_far": 93.1,
+     "leg_near_upper": 87.2,
+     "leg_near_lower": 83.5,
+     "shoe_near": 139.3,
+     "leg_far_upper": 87.6,
+     "leg_far_lower": 76.4,
+     "shoe_far": 57.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p28"
+    ]
+   },
+   {
+    "id": "A029_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.47,
+    "mirror": false,
+    "world": {
+     "torso": -76.6,
+     "head": -90.0,
+     "arm_near_upper": 140.8,
+     "arm_near_lower": 67.8,
+     "hand_near": 127.8,
+     "arm_far_upper": 82.9,
+     "arm_far_lower": 90.0,
+     "hand_far": 100.9,
+     "leg_near_upper": 81.6,
+     "leg_near_lower": 82.5,
+     "shoe_near": 137.5,
+     "leg_far_upper": 80.6,
+     "leg_far_lower": 71.9,
+     "shoe_far": 57.7
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p29"
+    ]
+   },
+   {
+    "id": "A029_b03",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "realistic",
+    "gender": "u",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.19,
+    "mirror": false,
+    "world": {
+     "torso": -79.4,
+     "head": -93.0,
+     "arm_near_upper": 132.8,
+     "arm_near_lower": 70.7,
+     "hand_near": 121.9,
+     "arm_far_upper": 84.2,
+     "arm_far_lower": 94.4,
+     "hand_far": 96.2,
+     "leg_near_upper": 83.7,
+     "leg_near_lower": 85.0,
+     "shoe_near": 136.5,
+     "leg_far_upper": 84.5,
+     "leg_far_lower": 80.6,
+     "shoe_far": 58.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p29"
+    ]
+   },
+   {
+    "id": "A030_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "realistic",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 8.58,
+    "mirror": false,
+    "world": {
+     "torso": -87.5,
+     "head": -92.6,
+     "arm_near_upper": 101.9,
+     "arm_near_lower": 94.0,
+     "hand_near": 85.4,
+     "arm_far_upper": 59.6,
+     "arm_far_lower": 137.4,
+     "leg_near_upper": 85.5,
+     "leg_near_lower": 90.0,
+     "shoe_near": 128.7,
+     "leg_far_upper": 82.2,
+     "leg_far_lower": 81.4,
+     "shoe_far": 72.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p30"
+    ]
+   },
+   {
+    "id": "A030_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "comical",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 5.74,
+    "mirror": false,
+    "world": {
+     "torso": -89.0,
+     "head": -90.4,
+     "arm_near_upper": 98.9,
+     "arm_near_lower": 100.8,
+     "hand_near": 83.7,
+     "arm_far_upper": 51.9,
+     "arm_far_lower": 137.3,
+     "leg_near_upper": 85.4,
+     "leg_near_lower": 86.3,
+     "shoe_near": 136.1,
+     "leg_far_upper": 81.1,
+     "leg_far_lower": 79.4,
+     "shoe_far": 70.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p30"
+    ]
+   },
+   {
+    "id": "A030_b03",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.35,
+    "mirror": false,
+    "world": {
+     "torso": -86.8,
+     "head": -89.6,
+     "arm_near_upper": 101.1,
+     "arm_near_lower": 95.2,
+     "hand_near": 83.8,
+     "arm_far_upper": 57.6,
+     "arm_far_lower": 140.1,
+     "leg_near_upper": 87.3,
+     "leg_near_lower": 89.6,
+     "shoe_near": 125.9,
+     "leg_far_upper": 86.5,
+     "leg_far_lower": 84.5,
+     "shoe_far": 75.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p30"
+    ]
+   },
+   {
+    "id": "A041_b01",
+    "label": "jump: leaping, one hand to head, legs folded back",
+    "kind": "jump",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 6.86,
+    "mirror": true,
+    "world": {
+     "torso": -88.6,
+     "head": -103.2,
+     "arm_near_upper": 117.5,
+     "arm_near_lower": 122.5,
+     "arm_far_upper": 19.9,
+     "arm_far_lower": -114.8,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 115.8,
+     "shoe_near": 95.4,
+     "leg_far_upper": 72.7,
+     "leg_far_lower": 166.4,
+     "shoe_far": 120.1
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p41"
+    ]
+   },
+   {
+    "id": "A075_b02",
+    "label": "stand",
+    "kind": "stand",
+    "style": "realistic",
+    "gender": "m",
+    "view": "3q",
+    "turn": -20,
+    "heads": 8.52,
+    "mirror": false,
+    "world": {
+     "torso": -88.0,
+     "head": -77.8,
+     "arm_near_upper": 97.8,
+     "arm_near_lower": 103.2,
+     "hand_near": 99.5,
+     "arm_far_upper": 68.2,
+     "arm_far_lower": 97.1,
+     "hand_far": 114.0,
+     "leg_near_upper": 85.0,
+     "leg_near_lower": 81.3,
+     "shoe_near": 143.1,
+     "leg_far_upper": 74.9,
+     "leg_far_lower": 81.5,
+     "shoe_far": 58.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p75"
+    ]
+   },
+   {
+    "id": "A077_b01",
+    "label": "stand: hand on hip, other arm hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": 20,
+    "heads": 9.18,
+    "mirror": true,
+    "world": {
+     "torso": -97.1,
+     "head": -81.5,
+     "arm_near_upper": 100.1,
+     "arm_near_lower": 83.8,
+     "hand_near": 82.3,
+     "arm_far_upper": 57.8,
+     "arm_far_lower": 156.1,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 99.7,
+     "shoe_near": 128.7,
+     "leg_far_upper": 88.9,
+     "leg_far_lower": 90.8,
+     "shoe_far": 35.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p77"
+    ]
+   },
+   {
+    "id": "A080_b01",
+    "label": "stand: one hand on hip, other hanging",
+    "kind": "stand",
+    "style": "realistic",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.96,
+    "mirror": false,
+    "world": {
+     "torso": -86.8,
+     "head": -93.4,
+     "arm_near_upper": 119.0,
+     "arm_near_lower": 61.9,
+     "arm_far_upper": 79.9,
+     "arm_far_lower": 91.1,
+     "hand_far": 107.5,
+     "leg_near_upper": 88.1,
+     "leg_near_lower": 87.3,
+     "shoe_near": 136.7,
+     "leg_far_upper": 84.2,
+     "leg_far_lower": 80.4,
+     "shoe_far": 48.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p80"
+    ]
+   },
+   {
+    "id": "A082_b03",
+    "label": "walk toward viewer",
+    "kind": "walk toward viewer",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.65,
+    "mirror": false,
+    "world": {
+     "torso": -90.4,
+     "head": -91.9,
+     "arm_near_upper": 97.5,
+     "arm_near_lower": 125.6,
+     "hand_near": 140.7,
+     "arm_far_upper": 67.6,
+     "arm_far_lower": 89.1,
+     "hand_far": 90.0,
+     "leg_near_upper": 84.8,
+     "leg_near_lower": 86.1,
+     "shoe_near": 95.7,
+     "leg_far_upper": 96.6,
+     "leg_far_lower": 84.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p82"
+    ]
+   },
+   {
+    "id": "A083_b03",
+    "label": "stand: hand on hip, knees open",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.17,
+    "mirror": false,
+    "world": {
+     "torso": -92.0,
+     "head": -90.0,
+     "arm_near_upper": 108.7,
+     "arm_near_lower": 94.5,
+     "hand_near": 74.3,
+     "arm_far_upper": 56.8,
+     "arm_far_lower": 137.4,
+     "leg_near_upper": 87.3,
+     "leg_near_lower": 86.1,
+     "shoe_near": 128.0,
+     "leg_far_upper": 85.6,
+     "leg_far_lower": 82.9,
+     "shoe_far": 57.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p83"
+    ]
+   },
+   {
+    "id": "A083_b04",
+    "label": "stand: fist clenched",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "3q",
+    "turn": -35,
+    "heads": 7.03,
+    "mirror": false,
+    "world": {
+     "torso": -90.9,
+     "head": -91.2,
+     "arm_near_upper": 125.1,
+     "arm_near_lower": 126.0,
+     "hand_near": 160.9,
+     "arm_far_upper": 75.0,
+     "arm_far_lower": 109.5,
+     "leg_near_upper": 79.9,
+     "leg_near_lower": 89.5,
+     "shoe_near": 138.5,
+     "leg_far_upper": 87.0,
+     "leg_far_lower": 86.2,
+     "shoe_far": 118.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p83"
+    ]
+   },
+   {
+    "id": "A084_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": -10,
+    "heads": 8.38,
+    "mirror": false,
+    "world": {
+     "torso": -91.2,
+     "head": -90.8,
+     "arm_near_upper": 129.8,
+     "arm_near_lower": 42.8,
+     "hand_near": 11.3,
+     "arm_far_upper": 83.2,
+     "arm_far_lower": 80.4,
+     "hand_far": 46.7,
+     "leg_near_upper": 92.5,
+     "leg_near_lower": 90.4,
+     "shoe_near": 152.7,
+     "leg_far_upper": 88.4,
+     "leg_far_lower": 87.1,
+     "shoe_far": 24.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p84"
+    ]
+   },
+   {
+    "id": "A086_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 7.78,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -86.3,
+     "arm_near_upper": 102.3,
+     "arm_near_lower": 93.6,
+     "hand_near": 82.0,
+     "arm_far_upper": 25.6,
+     "arm_far_lower": 147.1,
+     "leg_near_upper": 86.6,
+     "leg_near_lower": 90.0,
+     "shoe_near": 155.6,
+     "leg_far_upper": 88.3,
+     "leg_far_lower": 93.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p86"
+    ]
+   },
+   {
+    "id": "A086_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": -10,
+    "heads": 8.3,
+    "mirror": false,
+    "world": {
+     "torso": -88.9,
+     "head": -91.3,
+     "arm_near_upper": 133.4,
+     "arm_near_lower": 59.6,
+     "hand_near": 49.4,
+     "arm_far_upper": 83.2,
+     "arm_far_lower": 87.5,
+     "hand_far": 106.4,
+     "leg_near_upper": 91.5,
+     "leg_near_lower": 91.3,
+     "shoe_near": 138.4,
+     "leg_far_upper": 84.1,
+     "leg_far_lower": 80.8,
+     "shoe_far": 40.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p86"
+    ]
+   },
+   {
+    "id": "A092_b02",
+    "label": "stand: hands on hips",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.82,
+    "mirror": false,
+    "world": {
+     "torso": -87.9,
+     "head": -90.0,
+     "arm_near_upper": 120.6,
+     "arm_near_lower": 64.3,
+     "hand_near": 69.7,
+     "arm_far_upper": 66.0,
+     "arm_far_lower": 129.8,
+     "hand_far": 90.0,
+     "leg_near_upper": 92.0,
+     "leg_near_lower": 88.1,
+     "shoe_near": 101.3,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 80.0,
+     "shoe_far": 76.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p92"
+    ]
+   },
+   {
+    "id": "A094_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 6.62,
+    "mirror": false,
+    "world": {
+     "torso": -86.7,
+     "head": -99.2,
+     "arm_near_upper": 98.7,
+     "arm_near_lower": 92.4,
+     "hand_near": 90.0,
+     "arm_far_upper": 45.0,
+     "arm_far_lower": 141.3,
+     "leg_near_upper": 87.0,
+     "leg_near_lower": 88.2,
+     "shoe_near": 156.0,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 90.0
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p94"
+    ]
+   },
+   {
+    "id": "A094_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.84,
+    "mirror": false,
+    "world": {
+     "torso": -86.1,
+     "head": -91.0,
+     "arm_near_upper": 123.0,
+     "arm_near_lower": 45.0,
+     "hand_near": 78.7,
+     "arm_far_upper": 84.6,
+     "arm_far_lower": 85.6,
+     "hand_far": 105.9,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 90.0,
+     "shoe_near": 142.1,
+     "leg_far_upper": 85.9,
+     "leg_far_lower": 81.3,
+     "shoe_far": 51.7
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p94"
+    ]
+   },
+   {
+    "id": "A096_b01",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 6.13,
+    "mirror": false,
+    "world": {
+     "torso": -85.8,
+     "head": -100.6,
+     "arm_near_upper": 104.0,
+     "arm_near_lower": 96.1,
+     "hand_near": 76.0,
+     "arm_far_upper": 82.6,
+     "arm_far_lower": 99.5,
+     "leg_near_upper": 91.7,
+     "leg_near_lower": 86.1,
+     "shoe_near": 167.0,
+     "leg_far_upper": 91.8,
+     "leg_far_lower": 90.0
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p96"
+    ]
+   },
+   {
+    "id": "A096_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.07,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -92.6,
+     "arm_near_upper": 118.6,
+     "arm_near_lower": 55.0,
+     "hand_near": 80.5,
+     "arm_far_upper": 76.6,
+     "arm_far_lower": 94.1,
+     "hand_far": 105.9,
+     "leg_near_upper": 91.7,
+     "leg_near_lower": 90.0,
+     "shoe_near": 143.4,
+     "leg_far_upper": 86.6,
+     "leg_far_lower": 84.6,
+     "shoe_far": 53.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p96"
+    ]
+   },
+   {
+    "id": "A098_b02",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.19,
+    "mirror": false,
+    "world": {
+     "torso": -90.6,
+     "head": -91.9,
+     "arm_near_upper": 101.3,
+     "arm_near_lower": 90.0,
+     "hand_near": 76.0,
+     "arm_far_upper": 84.3,
+     "arm_far_lower": 93.2,
+     "hand_far": 90.0,
+     "leg_near_upper": 93.8,
+     "leg_near_lower": 94.8,
+     "shoe_near": 128.2,
+     "leg_far_upper": 86.2,
+     "leg_far_lower": 86.8,
+     "shoe_far": 58.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p98"
+    ]
+   },
+   {
+    "id": "A100_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 7.57,
+    "mirror": false,
+    "world": {
+     "torso": -86.2,
+     "head": -96.1,
+     "arm_near_upper": 98.9,
+     "arm_near_lower": 85.2,
+     "hand_near": 82.9,
+     "arm_far_upper": 54.0,
+     "arm_far_lower": 144.5,
+     "leg_near_upper": 85.0,
+     "leg_near_lower": 82.1,
+     "shoe_near": 112.4,
+     "leg_far_upper": 93.5,
+     "leg_far_lower": 81.9,
+     "shoe_far": 58.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p100"
+    ]
+   },
+   {
+    "id": "A100_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.35,
+    "mirror": false,
+    "world": {
+     "torso": -89.3,
+     "head": -93.9,
+     "arm_near_upper": 121.0,
+     "arm_near_lower": 58.0,
+     "hand_near": 76.0,
+     "arm_far_upper": 82.6,
+     "arm_far_lower": 88.7,
+     "hand_far": 111.8,
+     "leg_near_upper": 88.4,
+     "leg_near_lower": 87.5,
+     "shoe_near": 118.3,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 85.9,
+     "shoe_far": 86.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p100"
+    ]
+   },
+   {
+    "id": "A102_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 6.81,
+    "mirror": false,
+    "world": {
+     "torso": -87.1,
+     "head": -97.4,
+     "arm_near_upper": 98.1,
+     "arm_near_lower": 92.9,
+     "hand_near": 84.3,
+     "arm_far_upper": 60.3,
+     "arm_far_lower": 135.0,
+     "leg_near_upper": 86.6,
+     "leg_near_lower": 90.0,
+     "shoe_near": 160.0,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 88.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p102"
+    ]
+   },
+   {
+    "id": "A102_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.99,
+    "mirror": false,
+    "world": {
+     "torso": -89.4,
+     "head": -93.0,
+     "arm_near_upper": 126.9,
+     "arm_near_lower": 41.6,
+     "hand_near": 53.1,
+     "arm_far_upper": 83.9,
+     "arm_far_lower": 90.0,
+     "hand_far": 101.3,
+     "leg_near_upper": 92.7,
+     "leg_near_lower": 90.0,
+     "shoe_near": 135.0,
+     "leg_far_upper": 85.9,
+     "leg_far_lower": 85.9,
+     "shoe_far": 50.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p102"
+    ]
+   },
+   {
+    "id": "A104_b02",
+    "label": "stand: contrapposto",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 8.56,
+    "mirror": false,
+    "world": {
+     "torso": -89.4,
+     "head": -93.1,
+     "arm_near_upper": 102.5,
+     "arm_near_lower": 98.8,
+     "arm_far_upper": 83.9,
+     "arm_far_lower": 82.2,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 93.6,
+     "shoe_near": 149.0,
+     "leg_far_upper": 91.4,
+     "leg_far_lower": 83.0,
+     "shoe_far": 77.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p104"
+    ]
+   },
+   {
+    "id": "A106_b01",
+    "label": "stand: hand on hip, head bowed",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 6.41,
+    "mirror": false,
+    "world": {
+     "torso": -89.4,
+     "head": -99.8,
+     "arm_near_upper": 98.1,
+     "arm_near_lower": 90.0,
+     "hand_near": 90.0,
+     "arm_far_upper": 32.3,
+     "arm_far_lower": 146.3,
+     "leg_near_upper": 86.8,
+     "leg_near_lower": 88.2,
+     "shoe_near": 147.5,
+     "leg_far_upper": 88.3,
+     "leg_far_lower": 85.2
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p106"
+    ]
+   },
+   {
+    "id": "A106_b02",
+    "label": "stand: hand on hip, fist",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.58,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -90.0,
+     "arm_near_upper": 127.9,
+     "arm_near_lower": 50.2,
+     "hand_near": 0.0,
+     "arm_far_upper": 80.5,
+     "arm_far_lower": 92.4,
+     "hand_far": 100.1,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 90.0,
+     "shoe_near": 107.1,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 77.9,
+     "shoe_far": 42.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p106"
+    ]
+   },
+   {
+    "id": "A108_b01",
+    "label": "stand: hand behind on hip",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "f",
+    "view": "3q_back",
+    "turn": -130,
+    "heads": 6.85,
+    "mirror": false,
+    "world": {
+     "torso": -89.4,
+     "head": -97.9,
+     "arm_near_upper": 98.9,
+     "arm_near_lower": 97.8,
+     "hand_near": 102.5,
+     "arm_far_upper": 33.7,
+     "arm_far_lower": 116.6,
+     "leg_near_upper": 88.2,
+     "leg_near_lower": 96.0,
+     "shoe_near": 149.7,
+     "leg_far_upper": 93.6,
+     "leg_far_lower": 98.4
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p108"
+    ]
+   },
+   {
+    "id": "A108_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.69,
+    "mirror": false,
+    "world": {
+     "torso": -89.3,
+     "head": -92.4,
+     "arm_near_upper": 119.1,
+     "arm_near_lower": 70.0,
+     "hand_near": 18.4,
+     "arm_far_upper": 84.3,
+     "arm_far_lower": 93.2,
+     "hand_far": 104.0,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 90.0,
+     "shoe_near": 149.7,
+     "leg_far_upper": 88.6,
+     "leg_far_lower": 82.9,
+     "shoe_far": 48.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p108"
+    ]
+   },
+   {
+    "id": "A110_b01",
+    "label": "stand: hand on hip, head turned",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 7.0,
+    "mirror": false,
+    "world": {
+     "torso": -88.9,
+     "head": -105.1,
+     "arm_near_upper": 97.1,
+     "arm_near_lower": 90.0,
+     "hand_near": 76.0,
+     "arm_far_upper": 35.8,
+     "arm_far_lower": 149.5,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 86.6,
+     "shoe_near": 149.7,
+     "leg_far_upper": 91.7,
+     "leg_far_lower": 86.2
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p110"
+    ]
+   },
+   {
+    "id": "A110_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.83,
+    "mirror": false,
+    "world": {
+     "torso": -90.7,
+     "head": -91.3,
+     "arm_near_upper": 125.8,
+     "arm_near_lower": 50.2,
+     "hand_near": 73.3,
+     "arm_far_upper": 81.5,
+     "arm_far_lower": 102.1,
+     "hand_far": 97.1,
+     "leg_near_upper": 88.6,
+     "leg_near_lower": 90.0,
+     "shoe_near": 122.5,
+     "leg_far_upper": 85.9,
+     "leg_far_lower": 81.9,
+     "shoe_far": 45.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p110"
+    ]
+   },
+   {
+    "id": "A112_b01",
+    "label": "stand: hand on hip, one foot back",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "f",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 6.59,
+    "mirror": false,
+    "world": {
+     "torso": -87.3,
+     "head": -99.8,
+     "arm_near_upper": 98.1,
+     "arm_near_lower": 90.0,
+     "hand_near": 90.0,
+     "arm_far_upper": 58.6,
+     "arm_far_lower": 158.2,
+     "leg_near_upper": 86.6,
+     "leg_near_lower": 93.2,
+     "shoe_near": 151.7,
+     "leg_far_upper": 93.4,
+     "leg_far_lower": 84.3
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p112"
+    ]
+   },
+   {
+    "id": "A112_b02",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "f",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.02,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -92.6,
+     "arm_near_upper": 129.1,
+     "arm_near_lower": 65.2,
+     "hand_near": 71.6,
+     "arm_far_upper": 84.1,
+     "arm_far_lower": 95.7,
+     "hand_far": 90.0,
+     "leg_near_upper": 91.6,
+     "leg_near_lower": 93.6,
+     "shoe_near": 132.5,
+     "leg_far_upper": 86.8,
+     "leg_far_lower": 79.4,
+     "shoe_far": 65.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p112"
+    ]
+   },
+   {
+    "id": "A116_b01",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": 0,
+    "heads": 4.47,
+    "mirror": false,
+    "world": {
+     "torso": -89.3,
+     "head": -90.0,
+     "arm_near_upper": 93.2,
+     "arm_near_lower": 89.0,
+     "hand_near": 85.4,
+     "arm_far_upper": 84.3,
+     "arm_far_lower": 82.7,
+     "hand_far": 90.0,
+     "leg_near_upper": 91.8,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 87.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p116"
+    ]
+   },
+   {
+    "id": "A116_b02",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "u",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.62,
+    "mirror": false,
+    "world": {
+     "torso": -90.8,
+     "head": -90.0,
+     "arm_near_upper": 95.2,
+     "arm_near_lower": 96.3,
+     "hand_near": 90.0,
+     "arm_far_upper": 79.0,
+     "arm_far_lower": 93.8,
+     "hand_far": 82.4,
+     "leg_near_upper": 88.5,
+     "leg_near_lower": 89.2,
+     "leg_far_upper": 82.7,
+     "leg_far_lower": 79.7
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p116"
+    ]
+   },
+   {
+    "id": "A116_b03",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.26,
+    "mirror": false,
+    "world": {
+     "torso": -91.7,
+     "head": -90.0,
+     "arm_near_upper": 95.4,
+     "arm_near_lower": 87.1,
+     "hand_near": 81.7,
+     "arm_far_upper": 81.5,
+     "arm_far_lower": 98.5,
+     "hand_far": 84.3,
+     "leg_near_upper": 86.4,
+     "leg_near_lower": 85.8,
+     "leg_far_upper": 86.2,
+     "leg_far_lower": 78.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p116"
+    ]
+   },
+   {
+    "id": "A138_b01",
+    "label": "stand: hand on hip, holding umbrella",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 10.45,
+    "mirror": false,
+    "world": {
+     "torso": -92.4,
+     "head": -92.0,
+     "arm_near_upper": 100.4,
+     "arm_near_lower": 81.6,
+     "arm_far_upper": 51.3,
+     "arm_far_lower": 143.6,
+     "leg_near_upper": 81.9,
+     "leg_near_lower": 96.8,
+     "shoe_near": 139.4,
+     "leg_far_upper": 83.9,
+     "leg_far_lower": 77.0,
+     "shoe_far": 50.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p138"
+    ]
+   },
+   {
+    "id": "A139_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 7.95,
+    "mirror": false,
+    "world": {
+     "torso": -91.7,
+     "head": -94.2,
+     "arm_near_upper": 96.0,
+     "arm_near_lower": 96.6,
+     "arm_far_upper": 59.6,
+     "arm_far_lower": 138.4,
+     "leg_near_upper": 87.5,
+     "leg_near_lower": 93.1,
+     "shoe_near": 142.6,
+     "leg_far_upper": 81.0,
+     "leg_far_lower": 82.8,
+     "shoe_far": 51.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p139"
+    ]
+   },
+   {
+    "id": "A139_b02",
+    "label": "stand: hand on hip (unstable)",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 6.99,
+    "mirror": false,
+    "world": {
+     "torso": -92.4,
+     "head": -94.7,
+     "arm_near_upper": 105.3,
+     "arm_near_lower": 101.1,
+     "arm_far_upper": 52.9,
+     "arm_far_lower": 136.7,
+     "leg_near_upper": 87.2,
+     "leg_near_lower": 80.3,
+     "shoe_near": 122.3,
+     "leg_far_upper": 77.6,
+     "leg_far_lower": 76.3,
+     "shoe_far": 60.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p139"
+    ]
+   },
+   {
+    "id": "A143_b01",
+    "label": "stand: weight on one leg, feet in perspective",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 10.6,
+    "mirror": false,
+    "world": {
+     "torso": -86.4,
+     "head": -99.2,
+     "arm_near_upper": 115.7,
+     "arm_near_lower": 80.7,
+     "arm_far_upper": 75.4,
+     "arm_far_lower": 94.6,
+     "leg_near_upper": 92.3,
+     "leg_near_lower": 96.5,
+     "shoe_near": 138.6,
+     "leg_far_upper": 89.1,
+     "leg_far_lower": 85.2,
+     "shoe_far": 83.9
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p143"
+    ]
+   },
+   {
+    "id": "A143_b02",
+    "label": "stand: unnatural (critique: feet twisted outward)",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 9.23,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -87.1,
+     "arm_near_upper": 117.9,
+     "arm_near_lower": 64.0,
+     "arm_far_upper": 76.7,
+     "arm_far_lower": 89.1,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 94.3,
+     "shoe_near": 140.8,
+     "leg_far_upper": 86.1,
+     "leg_far_lower": 87.2,
+     "shoe_far": 46.1
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p143"
+    ]
+   },
+   {
+    "id": "A144_b01",
+    "label": "stand: arms spread low, floating/tiptoe",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 6.88,
+    "mirror": false,
+    "world": {
+     "torso": -94.4,
+     "head": -94.0,
+     "arm_near_upper": 129.0,
+     "arm_near_lower": 116.6,
+     "arm_far_upper": 50.7,
+     "arm_far_lower": 48.8,
+     "leg_near_upper": 83.7,
+     "leg_near_lower": 79.0,
+     "shoe_near": 141.3,
+     "leg_far_upper": 87.1,
+     "leg_far_lower": 81.9,
+     "shoe_far": 92.7
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p144"
+    ]
+   },
+   {
+    "id": "A144_b02",
+    "label": "stand: arms spread",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 7.57,
+    "mirror": false,
+    "world": {
+     "torso": -86.5,
+     "head": -93.0,
+     "arm_near_upper": 115.2,
+     "arm_near_lower": 116.6,
+     "arm_far_upper": 59.0,
+     "arm_far_lower": 56.3,
+     "leg_near_upper": 78.0,
+     "leg_near_lower": 76.9,
+     "shoe_near": 140.5,
+     "leg_far_upper": 80.8,
+     "leg_far_lower": 84.1,
+     "shoe_far": 82.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p144"
+    ]
+   },
+   {
+    "id": "A145_b01",
+    "label": "stand: arms out low, near foot raised",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 7.21,
+    "mirror": false,
+    "world": {
+     "torso": -90.8,
+     "head": -90.0,
+     "arm_near_upper": 117.1,
+     "arm_near_lower": 125.9,
+     "arm_far_upper": 64.1,
+     "arm_far_lower": 48.3,
+     "leg_near_upper": 79.0,
+     "leg_near_lower": 80.3,
+     "shoe_near": 127.4,
+     "leg_far_upper": 84.4,
+     "leg_far_lower": 82.9,
+     "shoe_far": 81.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p145"
+    ]
+   },
+   {
+    "id": "A145_b02",
+    "label": "stand: arms out",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 7.27,
+    "mirror": false,
+    "world": {
+     "torso": -88.2,
+     "head": -95.5,
+     "arm_near_upper": 107.7,
+     "arm_near_lower": 125.5,
+     "arm_far_upper": 62.4,
+     "arm_far_lower": 52.2,
+     "leg_near_upper": 74.6,
+     "leg_near_lower": 83.7,
+     "shoe_near": 115.0,
+     "leg_far_upper": 83.7,
+     "leg_far_lower": 84.4,
+     "shoe_far": 80.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p145"
+    ]
+   },
+   {
+    "id": "A146_b01",
+    "label": "stand: arms hanging, symmetric",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 8.94,
+    "mirror": false,
+    "world": {
+     "torso": -90.5,
+     "head": -90.6,
+     "arm_near_upper": 107.8,
+     "arm_near_lower": 84.5,
+     "arm_far_upper": 73.2,
+     "arm_far_lower": 97.4,
+     "leg_near_upper": 92.5,
+     "leg_near_lower": 97.9,
+     "shoe_near": 151.9,
+     "leg_far_upper": 87.5,
+     "leg_far_lower": 86.1,
+     "shoe_far": 26.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p146"
+    ]
+   },
+   {
+    "id": "A146_b02",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 8.36,
+    "mirror": false,
+    "world": {
+     "torso": -89.2,
+     "head": -94.0,
+     "arm_near_upper": 106.7,
+     "arm_near_lower": 81.1,
+     "arm_far_upper": 70.6,
+     "arm_far_lower": 97.4,
+     "leg_near_upper": 95.0,
+     "leg_near_lower": 91.1,
+     "shoe_near": 156.0,
+     "leg_far_upper": 84.4,
+     "leg_far_lower": 79.5,
+     "shoe_far": 55.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p146"
+    ]
+   },
+   {
+    "id": "A147_b01",
+    "label": "stand: symmetric",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 6.22,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -90.0,
+     "arm_near_upper": 112.6,
+     "arm_near_lower": 87.8,
+     "arm_far_upper": 64.2,
+     "arm_far_lower": 92.8,
+     "leg_near_upper": 90.4,
+     "leg_near_lower": 96.5,
+     "shoe_near": 135.8,
+     "leg_far_upper": 93.5,
+     "leg_far_lower": 84.5,
+     "shoe_far": 45.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p147"
+    ]
+   },
+   {
+    "id": "A147_b02",
+    "label": "stand: symmetric",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 6.06,
+    "mirror": false,
+    "world": {
+     "torso": -89.0,
+     "head": -91.9,
+     "arm_near_upper": 108.9,
+     "arm_near_lower": 88.3,
+     "arm_far_upper": 65.6,
+     "arm_far_lower": 91.6,
+     "leg_near_upper": 95.6,
+     "leg_near_lower": 98.7,
+     "shoe_near": 139.4,
+     "leg_far_upper": 93.0,
+     "leg_far_lower": 79.2,
+     "shoe_far": 59.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p147"
+    ]
+   },
+   {
+    "id": "A148_b01",
+    "label": "jump: fist pumped up, near knee raised high, take-off on far toes",
+    "kind": "jump",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 6.06,
+    "mirror": false,
+    "world": {
+     "torso": -85.8,
+     "head": -92.1,
+     "arm_near_upper": -123.2,
+     "arm_near_lower": -116.6,
+     "arm_far_upper": 50.7,
+     "arm_far_lower": -159.4,
+     "leg_near_upper": 141.9,
+     "leg_near_lower": -5.3,
+     "shoe_near": 14.7,
+     "leg_far_upper": 97.0,
+     "leg_far_lower": 67.9,
+     "shoe_far": 130.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p148"
+    ]
+   },
+   {
+    "id": "A148_b02",
+    "label": "jump: fist up, near knee raised",
+    "kind": "jump",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 5.67,
+    "mirror": false,
+    "world": {
+     "torso": -90.9,
+     "head": -84.7,
+     "arm_near_upper": 166.5,
+     "arm_near_lower": -102.1,
+     "arm_far_upper": 52.3,
+     "arm_far_lower": 129.1,
+     "leg_near_upper": 137.6,
+     "leg_near_lower": -5.6,
+     "shoe_near": 78.7,
+     "leg_far_upper": 108.8,
+     "leg_far_lower": 66.0,
+     "shoe_far": 111.0
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p148"
+    ]
+   },
+   {
+    "id": "A149_b01",
+    "label": "jump take-off: near thigh horizontal, shin folded back",
+    "kind": "jump take-off",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 7.58,
+    "mirror": false,
+    "world": {
+     "torso": -89.3,
+     "head": -90.0,
+     "arm_near_upper": -175.2,
+     "arm_near_lower": -96.3,
+     "arm_far_upper": 66.8,
+     "arm_far_lower": 166.0,
+     "leg_near_upper": 129.1,
+     "leg_near_lower": -15.8,
+     "shoe_near": 40.7,
+     "leg_far_upper": 100.9,
+     "leg_far_lower": 75.2,
+     "shoe_far": 117.0
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p149"
+    ]
+   },
+   {
+    "id": "A149_b02",
+    "label": "jump: legs different lengths",
+    "kind": "jump",
+    "style": "anime",
+    "gender": "f",
+    "view": "3q",
+    "turn": null,
+    "heads": 6.94,
+    "mirror": false,
+    "world": {
+     "torso": -92.7,
+     "head": -84.3,
+     "arm_near_upper": 172.2,
+     "arm_near_lower": -107.3,
+     "arm_far_upper": 60.6,
+     "arm_far_lower": 135.7,
+     "leg_near_upper": 133.8,
+     "leg_near_lower": -8.3,
+     "shoe_near": 85.3,
+     "leg_far_upper": 104.5,
+     "leg_far_lower": 76.0,
+     "shoe_far": 122.9
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p149"
+    ]
+   },
+   {
+    "id": "A150_b01",
+    "label": "stand: hand on hip, weight on one leg",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 7.9,
+    "mirror": false,
+    "world": {
+     "torso": -86.8,
+     "head": -92.3,
+     "arm_near_upper": 146.3,
+     "arm_near_lower": 37.6,
+     "arm_far_upper": 77.7,
+     "arm_far_lower": 116.6,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 90.0,
+     "shoe_near": 168.7,
+     "leg_far_upper": 87.7,
+     "leg_far_lower": 79.5,
+     "shoe_far": 32.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p150"
+    ]
+   },
+   {
+    "id": "A150_b02",
+    "label": "stand: holding revolver down",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 7.05,
+    "mirror": false,
+    "world": {
+     "torso": -91.3,
+     "head": -90.0,
+     "arm_near_upper": 94.8,
+     "arm_near_lower": 96.3,
+     "arm_far_upper": 78.4,
+     "arm_far_lower": 87.1,
+     "leg_near_upper": 87.5,
+     "leg_near_lower": 79.9,
+     "shoe_near": 158.2,
+     "leg_far_upper": 85.0,
+     "leg_far_lower": 65.1,
+     "shoe_far": 33.7
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p150"
+    ]
+   },
+   {
+    "id": "A151_b01",
+    "label": "stand: hand on hip",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 7.96,
+    "mirror": false,
+    "world": {
+     "torso": -90.1,
+     "head": -93.2,
+     "arm_near_upper": 156.9,
+     "arm_near_lower": 54.1,
+     "arm_far_upper": 65.7,
+     "arm_far_lower": 97.0,
+     "leg_near_upper": 88.3,
+     "leg_near_lower": 86.3,
+     "shoe_near": 150.0,
+     "leg_far_upper": 89.3,
+     "leg_far_lower": 79.6,
+     "shoe_far": 49.4
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p151"
+    ]
+   },
+   {
+    "id": "A151_b02",
+    "label": "stand",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 6.43,
+    "mirror": false,
+    "world": {
+     "torso": -92.4,
+     "head": -91.4,
+     "arm_near_upper": 91.3,
+     "arm_near_lower": 101.9,
+     "arm_far_upper": 72.0,
+     "arm_far_lower": 81.5,
+     "leg_near_upper": 78.4,
+     "leg_near_lower": 83.5,
+     "shoe_near": 120.2,
+     "leg_far_upper": 81.0,
+     "leg_far_lower": 71.5,
+     "shoe_far": 42.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p151"
+    ]
+   },
+   {
+    "id": "A152_b01",
+    "label": "stand: hand at collar, feet together",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 7.47,
+    "mirror": false,
+    "world": {
+     "torso": -90.1,
+     "head": -88.7,
+     "arm_near_upper": 111.0,
+     "arm_near_lower": -69.4,
+     "arm_far_upper": 81.1,
+     "arm_far_lower": 63.4,
+     "leg_near_upper": 88.4,
+     "leg_near_lower": 86.8,
+     "shoe_near": 99.5,
+     "leg_far_upper": 88.4,
+     "leg_far_lower": 91.5,
+     "shoe_far": 78.7
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p152"
+    ]
+   },
+   {
+    "id": "A152_b02",
+    "label": "stand: hand at collar",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 7.66,
+    "mirror": false,
+    "world": {
+     "torso": -91.1,
+     "head": -90.0,
+     "arm_near_upper": 108.4,
+     "arm_near_lower": -56.3,
+     "arm_far_upper": 85.2,
+     "arm_far_lower": 78.7,
+     "leg_near_upper": 88.5,
+     "leg_near_lower": 88.4,
+     "shoe_near": 122.0,
+     "leg_far_upper": 91.5,
+     "leg_far_lower": 91.5,
+     "shoe_far": 80.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p152"
+    ]
+   },
+   {
+    "id": "A153_b01",
+    "label": "stand: hand at collar, far leg slightly back",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 7.73,
+    "mirror": false,
+    "world": {
+     "torso": -90.7,
+     "head": -90.0,
+     "arm_near_upper": 103.0,
+     "arm_near_lower": -63.4,
+     "arm_far_upper": 76.8,
+     "arm_far_lower": 85.2,
+     "leg_near_upper": 84.9,
+     "leg_near_lower": 86.9,
+     "shoe_near": 129.5,
+     "leg_far_upper": 94.0,
+     "leg_far_lower": 90.8,
+     "shoe_far": 74.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p153"
+    ]
+   },
+   {
+    "id": "A153_b02",
+    "label": "stand: hand at collar",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 7.67,
+    "mirror": false,
+    "world": {
+     "torso": -91.2,
+     "head": -89.1,
+     "arm_near_upper": 115.0,
+     "arm_near_lower": -58.4,
+     "arm_far_upper": 81.9,
+     "arm_far_lower": 86.7,
+     "leg_near_upper": 84.8,
+     "leg_near_lower": 88.6,
+     "shoe_near": 131.2,
+     "leg_far_upper": 95.0,
+     "leg_far_lower": 90.8,
+     "shoe_far": 85.2
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json A p153"
+    ]
+   },
+   {
+    "id": "A154_b02",
+    "label": "stand: arms hanging",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 7.8,
+    "mirror": false,
+    "world": {
+     "torso": -91.3,
+     "head": -88.7,
+     "arm_near_upper": 99.6,
+     "arm_near_lower": 96.7,
+     "arm_far_upper": 81.5,
+     "arm_far_lower": 88.6,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 91.2,
+     "shoe_near": 124.0,
+     "leg_far_upper": 88.0,
+     "leg_far_lower": 86.1,
+     "shoe_far": 56.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p154"
+    ]
+   },
+   {
+    "id": "A154_b03",
+    "label": "stand: holding scythe across body",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 5.56,
+    "mirror": false,
+    "world": {
+     "torso": -91.1,
+     "head": -100.3,
+     "arm_near_upper": 111.8,
+     "arm_near_lower": 111.8,
+     "arm_far_upper": 63.4,
+     "arm_far_lower": 153.4,
+     "leg_near_upper": 85.0,
+     "leg_near_lower": 90.0,
+     "shoe_near": 129.8,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 87.4,
+     "shoe_far": 82.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p154"
+    ]
+   },
+   {
+    "id": "A155_b01",
+    "label": "stand: arms hanging, daggers",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "f",
+    "view": "front",
+    "turn": null,
+    "heads": 7.4,
+    "mirror": false,
+    "world": {
+     "torso": -89.8,
+     "head": -90.0,
+     "arm_near_upper": 103.2,
+     "arm_near_lower": 107.2,
+     "arm_far_upper": 78.0,
+     "arm_far_lower": 94.8,
+     "leg_near_upper": 88.9,
+     "leg_near_lower": 84.8,
+     "shoe_near": 107.7,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 90.0,
+     "shoe_far": 80.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p155"
+    ]
+   },
+   {
+    "id": "A155_b02",
+    "label": "stand: hand on hip, other on sword",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 6.87,
+    "mirror": false,
+    "world": {
+     "torso": -92.0,
+     "head": -90.0,
+     "arm_near_upper": 123.7,
+     "arm_near_lower": 168.7,
+     "arm_far_upper": 65.0,
+     "arm_far_lower": 167.5,
+     "leg_near_upper": 88.0,
+     "leg_near_lower": 90.0,
+     "shoe_near": 129.8,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 87.3,
+     "shoe_far": 60.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json A p155"
+    ]
+   },
+   {
+    "id": "B007_b01",
+    "label": "stand: playing guitar",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": -30,
+    "heads": 8.04,
+    "mirror": false,
+    "world": {
+     "torso": -94.4,
+     "head": -84.6,
+     "arm_near_upper": 102.7,
+     "arm_near_lower": 66.4,
+     "arm_far_upper": 58.4,
+     "arm_far_lower": -116.6,
+     "leg_near_upper": 87.4,
+     "leg_near_lower": 92.7,
+     "shoe_near": 169.4,
+     "leg_far_upper": 82.2,
+     "leg_far_lower": 82.6,
+     "shoe_far": 40.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p7"
+    ]
+   },
+   {
+    "id": "B015_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "realistic",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.83,
+    "mirror": false,
+    "world": {
+     "torso": -91.5,
+     "head": -86.7,
+     "arm_near_upper": 99.0,
+     "arm_near_lower": 106.5,
+     "hand_near": 108.4,
+     "arm_far_upper": 69.2,
+     "arm_far_lower": 81.3,
+     "hand_far": 90.0,
+     "leg_near_upper": 94.7,
+     "leg_near_lower": 89.1,
+     "leg_far_upper": 91.3,
+     "leg_far_lower": 90.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p15"
+    ]
+   },
+   {
+    "id": "B016_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.97,
+    "mirror": false,
+    "world": {
+     "torso": -90.5,
+     "head": -90.0,
+     "arm_near_upper": 91.5,
+     "arm_near_lower": 88.4,
+     "hand_near": 82.4,
+     "arm_far_upper": 87.5,
+     "arm_far_lower": 92.0,
+     "hand_far": 94.8,
+     "leg_near_upper": 91.3,
+     "leg_near_lower": 91.4,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 87.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p16"
+    ]
+   },
+   {
+    "id": "B016_b02",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "back",
+    "turn": 180,
+    "heads": 8.05,
+    "mirror": false,
+    "world": {
+     "torso": -90.6,
+     "head": -90.0,
+     "arm_near_upper": 91.5,
+     "arm_near_lower": 91.5,
+     "hand_near": 88.6,
+     "arm_far_upper": 87.6,
+     "arm_far_lower": 88.5,
+     "hand_far": 90.0,
+     "leg_near_upper": 93.0,
+     "leg_near_lower": 90.8,
+     "leg_far_upper": 88.9,
+     "leg_far_lower": 89.2
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p16"
+    ]
+   },
+   {
+    "id": "B019_b02",
+    "label": "stand: walking stance",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": 15,
+    "heads": 7.48,
+    "mirror": false,
+    "world": {
+     "torso": -92.7,
+     "head": -88.5,
+     "arm_near_upper": 111.3,
+     "arm_near_lower": 101.7,
+     "hand_near": 108.9,
+     "arm_far_upper": 66.2,
+     "arm_far_lower": 84.4,
+     "hand_far": 93.3,
+     "leg_near_upper": 99.0,
+     "leg_near_lower": 71.6,
+     "leg_far_upper": 88.1,
+     "leg_far_lower": 88.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p19"
+    ]
+   },
+   {
+    "id": "B019_b03",
+    "label": "stand: relaxed, feet pointed (floating)",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": 10,
+    "heads": 8.39,
+    "mirror": false,
+    "world": {
+     "torso": -92.2,
+     "head": -87.1,
+     "arm_near_upper": 106.6,
+     "arm_near_lower": 96.7,
+     "hand_near": 98.1,
+     "arm_far_upper": 68.6,
+     "arm_far_lower": 82.8,
+     "hand_far": 90.0,
+     "leg_near_upper": 98.9,
+     "leg_near_lower": 77.7,
+     "leg_far_upper": 95.4,
+     "leg_far_lower": 85.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p19"
+    ]
+   },
+   {
+    "id": "B020_b01",
+    "label": "stand: one foot raised on a box, fist raised",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": 20,
+    "heads": 7.36,
+    "mirror": false,
+    "world": {
+     "torso": -87.0,
+     "head": -91.8,
+     "arm_near_upper": 109.4,
+     "arm_near_lower": -108.9,
+     "arm_far_upper": 83.1,
+     "arm_far_lower": 76.9,
+     "hand_far": 86.2,
+     "leg_near_upper": 140.6,
+     "leg_near_lower": 65.1,
+     "leg_far_upper": 84.3,
+     "leg_far_lower": 79.1,
+     "shoe_far": 40.6
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json B p20"
+    ]
+   },
+   {
+    "id": "B021_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "chibi",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 3.08,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -90.0,
+     "arm_near_upper": 96.7,
+     "arm_near_lower": 93.2,
+     "hand_near": 78.7,
+     "arm_far_upper": 81.7,
+     "arm_far_lower": 84.5,
+     "hand_far": 97.7,
+     "leg_near_upper": 92.1,
+     "leg_near_lower": 91.6,
+     "leg_far_upper": 87.5,
+     "leg_far_lower": 87.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p21"
+    ]
+   },
+   {
+    "id": "B021_b02",
+    "label": "stand",
+    "kind": "stand",
+    "style": "anime",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 4.19,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -90.0,
+     "arm_near_upper": 96.1,
+     "arm_near_lower": 88.9,
+     "hand_near": 80.3,
+     "arm_far_upper": 85.1,
+     "arm_far_lower": 92.7,
+     "hand_far": 101.3,
+     "leg_near_upper": 93.7,
+     "leg_near_lower": 91.4,
+     "leg_far_upper": 86.3,
+     "leg_far_lower": 89.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p21"
+    ]
+   },
+   {
+    "id": "B021_b03",
+    "label": "stand",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 5.1,
+    "mirror": false,
+    "world": {
+     "torso": -90.4,
+     "head": -89.3,
+     "arm_near_upper": 96.0,
+     "arm_near_lower": 90.0,
+     "hand_near": 65.6,
+     "arm_far_upper": 84.0,
+     "arm_far_lower": 90.9,
+     "hand_far": 95.2,
+     "leg_near_upper": 93.2,
+     "leg_near_lower": 92.5,
+     "leg_far_upper": 87.5,
+     "leg_far_lower": 84.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p21"
+    ]
+   },
+   {
+    "id": "B022_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 6.23,
+    "mirror": false,
+    "world": {
+     "torso": -90.4,
+     "head": -90.0,
+     "arm_near_upper": 99.5,
+     "arm_near_lower": 87.8,
+     "hand_near": 77.1,
+     "arm_far_upper": 82.9,
+     "arm_far_lower": 92.2,
+     "hand_far": 105.9,
+     "leg_near_upper": 91.6,
+     "leg_near_lower": 88.0,
+     "leg_far_upper": 88.4,
+     "leg_far_lower": 90.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p22"
+    ]
+   },
+   {
+    "id": "B022_b02",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.6,
+    "mirror": false,
+    "world": {
+     "torso": -89.4,
+     "head": -90.0,
+     "arm_near_upper": 96.0,
+     "arm_near_lower": 87.0,
+     "hand_near": 77.1,
+     "arm_far_upper": 85.0,
+     "arm_far_lower": 93.0,
+     "hand_far": 102.9,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 88.9,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 88.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p22"
+    ]
+   },
+   {
+    "id": "B022_b03",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 8.04,
+    "mirror": false,
+    "world": {
+     "torso": -90.4,
+     "head": -90.0,
+     "arm_near_upper": 94.6,
+     "arm_near_lower": 86.8,
+     "hand_near": 75.1,
+     "arm_far_upper": 83.0,
+     "arm_far_lower": 93.7,
+     "hand_far": 99.5,
+     "leg_near_upper": 90.6,
+     "leg_near_lower": 89.3,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 88.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p22"
+    ]
+   },
+   {
+    "id": "B027_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.43,
+    "mirror": false,
+    "world": {
+     "torso": -90.1,
+     "head": -90.5,
+     "arm_near_upper": 94.4,
+     "arm_near_lower": 88.8,
+     "hand_near": 81.7,
+     "arm_far_upper": 86.6,
+     "arm_far_lower": 93.7,
+     "hand_far": 91.7,
+     "leg_near_upper": 91.7,
+     "leg_near_lower": 91.0,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 87.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p27"
+    ]
+   },
+   {
+    "id": "B027_b03",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 135,
+    "heads": 7.44,
+    "mirror": false,
+    "world": {
+     "torso": -92.5,
+     "head": -88.0,
+     "arm_near_upper": 93.9,
+     "arm_near_lower": 89.2,
+     "hand_near": 83.7,
+     "arm_far_upper": 87.0,
+     "arm_far_lower": 90.0,
+     "hand_far": 90.0,
+     "leg_near_upper": 93.6,
+     "leg_near_lower": 88.6,
+     "leg_far_upper": 92.4,
+     "leg_far_lower": 90.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p27"
+    ]
+   },
+   {
+    "id": "B027_b04",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q_back",
+    "turn": 150,
+    "heads": 8.1,
+    "mirror": false,
+    "world": {
+     "torso": -95.3,
+     "head": -84.0,
+     "arm_near_upper": 91.4,
+     "arm_near_lower": 85.9,
+     "hand_near": 82.9,
+     "arm_far_upper": 84.4,
+     "arm_far_lower": 87.8,
+     "hand_far": 97.1,
+     "leg_near_upper": 92.5,
+     "leg_near_lower": 91.4,
+     "leg_far_upper": 91.2,
+     "leg_far_lower": 88.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p27"
+    ]
+   },
+   {
+    "id": "B028_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": -10,
+    "heads": 7.94,
+    "mirror": false,
+    "world": {
+     "torso": -88.7,
+     "head": -94.9,
+     "arm_near_upper": 93.4,
+     "arm_near_lower": 88.3,
+     "hand_near": 76.0,
+     "arm_far_upper": 88.3,
+     "arm_far_lower": 90.7,
+     "hand_far": 90.0,
+     "leg_near_upper": 91.2,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 91.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p28"
+    ]
+   },
+   {
+    "id": "B028_b02",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": 20,
+    "heads": 7.58,
+    "mirror": false,
+    "world": {
+     "torso": -89.1,
+     "head": -93.8,
+     "arm_near_upper": 92.4,
+     "arm_near_lower": 85.8,
+     "hand_near": 66.8,
+     "arm_far_upper": 86.6,
+     "arm_far_lower": 90.0,
+     "hand_far": 98.1,
+     "leg_near_upper": 91.2,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 93.7,
+     "leg_far_lower": 88.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p28"
+    ]
+   },
+   {
+    "id": "B028_b03",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": 60,
+    "heads": 7.16,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -95.6,
+     "arm_near_upper": 91.8,
+     "arm_near_lower": 88.3,
+     "hand_near": 81.9,
+     "arm_far_upper": 88.3,
+     "arm_far_lower": 88.1,
+     "hand_far": 90.0,
+     "leg_near_upper": 91.2,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 92.4,
+     "leg_far_lower": 86.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p28"
+    ]
+   },
+   {
+    "id": "B028_b04",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "back",
+    "turn": 180,
+    "heads": 8.9,
+    "mirror": false,
+    "world": {
+     "torso": -89.8,
+     "head": -90.0,
+     "arm_near_upper": 93.6,
+     "arm_near_lower": 87.6,
+     "hand_near": 80.9,
+     "arm_far_upper": 86.4,
+     "arm_far_lower": 92.4,
+     "hand_far": 101.8,
+     "leg_near_upper": 91.8,
+     "leg_near_lower": 92.6,
+     "leg_far_upper": 90.9,
+     "leg_far_lower": 86.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p28"
+    ]
+   },
+   {
+    "id": "B034_b01",
+    "label": "stand: one hand behind head, contrapposto",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": -10,
+    "heads": 7.81,
+    "mirror": false,
+    "world": {
+     "torso": -91.6,
+     "head": -91.0,
+     "arm_near_upper": 96.7,
+     "arm_near_lower": 88.7,
+     "hand_near": 84.3,
+     "arm_far_upper": -79.1,
+     "arm_far_lower": 168.7,
+     "leg_near_upper": 94.6,
+     "leg_near_lower": 102.3,
+     "leg_far_upper": 97.3,
+     "leg_far_lower": 88.0,
+     "shoe_far": 18.4
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p34"
+    ]
+   },
+   {
+    "id": "B037_b01",
+    "label": "stand: torso twisted back over shoulder, fists loose",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": -40,
+    "heads": 8.03,
+    "mirror": false,
+    "world": {
+     "torso": -90.8,
+     "head": -95.9,
+     "arm_near_upper": 95.4,
+     "arm_near_lower": 111.8,
+     "arm_far_upper": 85.0,
+     "arm_far_lower": 61.7,
+     "leg_near_upper": 95.4,
+     "leg_near_lower": 95.9,
+     "shoe_near": 169.7,
+     "leg_far_upper": 93.2,
+     "leg_far_lower": 80.9,
+     "shoe_far": 21.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p37"
+    ]
+   },
+   {
+    "id": "B038_b01",
+    "label": "run: drive phase, rear leg pushing off, front leg reaching",
+    "kind": "run",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "profile",
+    "turn": 80,
+    "heads": 7.06,
+    "mirror": true,
+    "world": {
+     "torso": -113.1,
+     "head": -96.0,
+     "arm_near_upper": 99.1,
+     "arm_near_lower": -153.4,
+     "arm_far_upper": 39.2,
+     "arm_far_lower": 41.6,
+     "leg_near_upper": 101.7,
+     "leg_near_lower": 110.6,
+     "shoe_near": -175.2,
+     "leg_far_upper": 76.8,
+     "leg_far_lower": -16.9,
+     "shoe_far": -8.1
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json B p38"
+    ]
+   },
+   {
+    "id": "B039_b01",
+    "label": "stand: arm pointing forward",
+    "kind": "stand",
+    "style": "semi_real",
+    "gender": "m",
+    "view": "3q",
+    "turn": -30,
+    "heads": 7.49,
+    "mirror": false,
+    "world": {
+     "torso": -88.7,
+     "head": -92.4,
+     "arm_near_upper": 170.5,
+     "arm_near_lower": 178.9,
+     "hand_near": 180.0,
+     "arm_far_upper": 84.9,
+     "arm_far_lower": 85.2,
+     "hand_far": 76.0,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 87.4,
+     "leg_far_upper": 86.8,
+     "leg_far_lower": 86.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p39"
+    ]
+   },
+   {
+    "id": "B042_b01",
+    "label": "sit: on crate edge, one leg crossed high over the other, near hand braced on crate, far hand raised",
+    "kind": "sit",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "3q",
+    "turn": 15,
+    "heads": 6.37,
+    "mirror": false,
+    "world": {
+     "torso": -92.3,
+     "head": -93.6,
+     "arm_near_upper": 98.7,
+     "arm_near_lower": 98.7,
+     "hand_near": 108.4,
+     "arm_far_upper": 56.3,
+     "arm_far_lower": -96.3,
+     "hand_far": -63.4,
+     "leg_near_upper": 4.1,
+     "leg_near_lower": 75.5,
+     "shoe_near": 14.0,
+     "leg_far_upper": -13.5,
+     "leg_far_lower": 69.7,
+     "shoe_far": -15.9
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json B p42"
+    ]
+   },
+   {
+    "id": "B043_b01",
+    "label": "stand: anatomical, arms slightly out, palms forward",
+    "kind": "stand",
+    "style": "realistic",
+    "gender": "m",
+    "view": "front",
+    "turn": 0,
+    "heads": 7.58,
+    "mirror": false,
+    "world": {
+     "torso": -90.5,
+     "head": -90.0,
+     "arm_near_upper": 95.9,
+     "arm_near_lower": 120.3,
+     "hand_near": 107.8,
+     "arm_far_upper": 81.2,
+     "arm_far_lower": 61.2,
+     "hand_far": 69.0,
+     "leg_near_upper": 92.7,
+     "leg_near_lower": 88.4,
+     "leg_far_upper": 88.7,
+     "leg_far_lower": 86.9
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p43"
+    ]
+   },
+   {
+    "id": "B105_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "chibi",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 3.21,
+    "mirror": false,
+    "world": {
+     "torso": -89.1,
+     "head": -100.1,
+     "arm_near_upper": 99.5,
+     "arm_near_lower": -55.2,
+     "arm_far_upper": 87.1,
+     "arm_far_lower": 80.8,
+     "leg_near_upper": 96.5,
+     "leg_near_lower": 97.1,
+     "shoe_near": 157.6,
+     "leg_far_upper": 92.8,
+     "leg_far_lower": 84.6,
+     "shoe_far": 12.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p105"
+    ]
+   },
+   {
+    "id": "B109_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "chibi",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 3.18,
+    "mirror": false,
+    "world": {
+     "torso": -89.2,
+     "head": -94.7,
+     "arm_near_upper": 119.5,
+     "arm_near_lower": 48.6,
+     "arm_far_upper": 58.7,
+     "arm_far_lower": 117.9,
+     "leg_near_upper": 93.4,
+     "leg_near_lower": 96.9,
+     "shoe_near": 142.3,
+     "leg_far_upper": 93.4,
+     "leg_far_lower": 85.1,
+     "shoe_far": 23.6
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p109"
+    ]
+   },
+   {
+    "id": "B110_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "chibi",
+    "gender": "m",
+    "view": "3q",
+    "turn": null,
+    "heads": 3.62,
+    "mirror": false,
+    "world": {
+     "torso": -88.1,
+     "head": -90.0,
+     "arm_near_upper": 103.7,
+     "arm_near_lower": 71.6,
+     "arm_far_upper": 82.4,
+     "arm_far_lower": 108.4,
+     "leg_near_upper": 93.4,
+     "leg_near_lower": 97.2,
+     "shoe_near": 137.7,
+     "leg_far_upper": 100.6,
+     "leg_far_lower": 90.0,
+     "shoe_far": 31.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p110"
+    ]
+   },
+   {
+    "id": "B111_b01",
+    "label": "other: foot raised on step, hand to cap brim (salute)",
+    "kind": "other",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": null,
+    "heads": 8.47,
+    "mirror": false,
+    "world": {
+     "torso": -92.7,
+     "head": -106.8,
+     "arm_near_upper": -147.3,
+     "arm_near_lower": -53.3,
+     "arm_far_upper": 80.4,
+     "arm_far_lower": 77.0,
+     "leg_near_upper": 160.0,
+     "leg_near_lower": 86.7,
+     "shoe_near": 165.1,
+     "leg_far_upper": 85.6,
+     "leg_far_lower": 82.3,
+     "shoe_far": 36.3
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json B p111"
+    ]
+   },
+   {
+    "id": "B122_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 7.78,
+    "mirror": false,
+    "world": {
+     "torso": -90.5,
+     "head": -87.1,
+     "arm_near_upper": 93.8,
+     "arm_near_lower": 87.0,
+     "hand_near": 74.2,
+     "arm_far_upper": -29.5,
+     "arm_far_lower": -139.8,
+     "leg_near_upper": 90.8,
+     "leg_near_lower": 92.9,
+     "leg_far_upper": 92.3,
+     "leg_far_lower": 90.9,
+     "shoe_far": 22.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p122"
+    ]
+   },
+   {
+    "id": "B122_b07",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 8.69,
+    "mirror": false,
+    "world": {
+     "torso": -87.3,
+     "head": -91.6,
+     "arm_near_upper": 98.8,
+     "arm_near_lower": 84.3,
+     "hand_near": 71.5,
+     "arm_far_upper": 73.6,
+     "arm_far_lower": 140.3,
+     "leg_near_upper": 91.8,
+     "leg_near_lower": 87.0,
+     "leg_far_upper": 91.8,
+     "leg_far_lower": 90.0,
+     "shoe_far": 16.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p122"
+    ]
+   },
+   {
+    "id": "B123_b03",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 7.28,
+    "mirror": false,
+    "world": {
+     "torso": -90.7,
+     "head": -95.7,
+     "arm_near_upper": 108.0,
+     "arm_near_lower": 84.3,
+     "hand_near": 69.5,
+     "arm_far_upper": -17.5,
+     "arm_far_lower": -149.5,
+     "leg_near_upper": 92.0,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 92.2,
+     "leg_far_lower": 92.3,
+     "shoe_far": 11.3
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p123"
+    ]
+   },
+   {
+    "id": "B123_b07",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 8.15,
+    "mirror": false,
+    "world": {
+     "torso": -90.0,
+     "head": -96.0,
+     "arm_near_upper": 97.8,
+     "arm_near_lower": 84.0,
+     "hand_near": 87.2,
+     "arm_far_upper": -19.2,
+     "arm_far_lower": -125.8,
+     "leg_near_upper": 91.4,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 93.6,
+     "leg_far_lower": 89.0,
+     "shoe_far": 26.5
+    },
+    "com_inside_support": false,
+    "cites": [
+     "DATA/characters/poses.json B p123"
+    ]
+   },
+   {
+    "id": "B124_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 7.35,
+    "mirror": false,
+    "world": {
+     "torso": -91.4,
+     "head": -94.4,
+     "arm_near_upper": 95.9,
+     "arm_near_lower": 85.0,
+     "hand_near": 90.0,
+     "arm_far_upper": -26.6,
+     "arm_far_lower": -135.0,
+     "leg_near_upper": 91.9,
+     "leg_near_lower": 90.0,
+     "leg_far_upper": 91.9,
+     "leg_far_lower": 87.9,
+     "shoe_far": 9.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p124"
+    ]
+   },
+   {
+    "id": "B124_b03",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 7.47,
+    "mirror": false,
+    "world": {
+     "torso": -88.7,
+     "head": -93.0,
+     "arm_near_upper": 99.3,
+     "arm_near_lower": 79.5,
+     "hand_near": 82.7,
+     "arm_far_upper": -24.7,
+     "arm_far_lower": -137.2,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 88.9,
+     "leg_far_upper": 92.1,
+     "leg_far_lower": 87.5,
+     "shoe_far": 8.8
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p124"
+    ]
+   },
+   {
+    "id": "B124_b05",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 8.49,
+    "mirror": false,
+    "world": {
+     "torso": -88.8,
+     "head": -93.2,
+     "arm_near_upper": 94.6,
+     "arm_near_lower": 86.9,
+     "hand_near": 84.2,
+     "arm_far_upper": -16.2,
+     "arm_far_lower": -128.9,
+     "leg_near_upper": 90.0,
+     "leg_near_lower": 88.8,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 85.7,
+     "shoe_far": 22.1
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p124"
+    ]
+   },
+   {
+    "id": "B125_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 10,
+    "heads": 9.06,
+    "mirror": false,
+    "world": {
+     "torso": -91.6,
+     "head": -90.4,
+     "arm_near_upper": 97.1,
+     "arm_near_lower": 84.6,
+     "hand_near": 85.2,
+     "arm_far_upper": -24.2,
+     "arm_far_lower": -138.0,
+     "leg_near_upper": 91.1,
+     "leg_near_lower": 88.7,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 90.0,
+     "shoe_far": 15.5
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p125"
+    ]
+   },
+   {
+    "id": "B140_b01",
+    "label": "stand",
+    "kind": "stand",
+    "style": "bishounen",
+    "gender": "m",
+    "view": "front",
+    "turn": 15,
+    "heads": 5.93,
+    "mirror": false,
+    "world": {
+     "torso": -94.3,
+     "head": -90.7,
+     "arm_near_upper": -176.0,
+     "arm_near_lower": -167.0,
+     "hand_near": 171.3,
+     "arm_far_upper": 68.7,
+     "arm_far_lower": 123.7,
+     "leg_near_upper": 88.8,
+     "leg_near_lower": 87.1,
+     "shoe_near": 140.2,
+     "leg_far_upper": 90.0,
+     "leg_far_lower": 90.0
+    },
+    "com_inside_support": true,
+    "cites": [
+     "DATA/characters/poses.json B p140"
+    ]
+   }
+  ]
+ }
+}

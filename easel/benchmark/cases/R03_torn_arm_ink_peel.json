@@ -1,0 +1,26 @@
+{
+ "id": "R03",
+ "kind": "regression",
+ "title": "Torn raised arm and ink peeling off the paint",
+ "brief": "A chibi medic (Juno) walking and raising her arm: the sleeved arm rotates up well past the angle it was drawn at, in a frame-by-frame animation built from a key drawing library.",
+ "failure": "Raising the arm tore it. In demo4 the sleeve stretches and breaks away from the shoulder and a loose strip of sleeve paint floats near the satchel; the arm comes apart with raw, unlined edges at the elbow. In demo5, on a smaller swing, the ink drifts off the paint: dark outline pieces hang below the cuff and the sleeve's colour pokes outside its line. Onion passed these because the points still travel on good arcs.",
+ "source": {"caught_by": "Mitch, on anim_stagger demos", "version": "/private/tmp/claude-501/anim_stagger/demo4, demo5 (temporary)", "where": "anim/keylib/artcheck.py (written after these)"},
+ "evidence": [
+  {"path": "benchmark/evidence/R03_torn_arm_ink_peel/demo4_torn_arm_zoom.png", "shows": "3x zoom from the demo4 strip: sleeve torn apart with a loose pink strip by the satchel while the arm is raised (crop made for this benchmark)"},
+  {"path": "benchmark/evidence/R03_torn_arm_ink_peel/demo4_compare_strip.png", "shows": "full strip: the arm tears as it rises across the frames"},
+  {"path": "benchmark/evidence/R03_torn_arm_ink_peel/demo5_compare_strip.png", "shows": "strip of the arm swing; ink starts to separate through the middle frames"},
+  {"path": "benchmark/evidence/R03_torn_arm_ink_peel/demo5_ink_peel_arm_zoom.png", "shows": "close-up from the same run: ink pieces hanging under the cuff, pink past the outline"},
+  {"path": "benchmark/evidence/R03_torn_arm_ink_peel/demo4_artcheck.json", "shows": "artcheck verdict on the demo4 frames, run for this benchmark: LIMB_TORN, ORPHAN_FRAGMENT, INK_PAINT_SEPARATION, CONTOUR_STRETCH, POSE_BEYOND_ART"},
+  {"path": "benchmark/evidence/R03_torn_arm_ink_peel/demo5_artcheck.json", "shows": "artcheck verdict on the demo5 frames, run for this benchmark: INK_PAINT_SEPARATION only"}
+ ],
+ "expected": "The raised arm keeps a closed, inked silhouette: shoulder, sleeve, elbow and cuff stay connected, the line sits on its paint at every frame, and no scrap of paint or ink floats free. Where the arm goes beyond what the key drawing covers, a new key is drawn rather than rotating the old one.",
+ "automatic": [
+  {"id": "artcheck", "kind": "external_codes", "codes": ["LIMB_TORN", "ORPHAN_FRAGMENT", "INK_PAINT_SEPARATION", "CONTOUR_STRETCH", "POSE_BEYOND_ART"], "what": "keylib artcheck on the animation frames, passed with --external V.json", "confidence": "medium", "calibration_n": 2, "limits": "the only check here that sees animation frames. Calibrated on keylib's own planted defects plus these two demos. Severity is WARN by artcheck's design."},
+  {"id": "floating_pieces", "kind": "orphan_fragments", "min_area_heads2": 0.002, "max_share_of_largest": 0.06, "what": "separate pieces of the figure floating free of it, on a single .easel still (a key or a held frame)", "confidence": "low", "calibration_n": 3, "limits": "a still can only catch a piece that is already separated; a prop, earring or stray curl is also 'separate'. Torn but still-touching paint is not caught."}
+ ],
+ "requires_looking": ["the arm at each extreme of its swing, in motion and as stills", "whether ink follows the paint edge along the whole sleeve", "whether the arm reads as one arm with the correct joint order"],
+ "required_crops": [
+  {"name": "raised_arm", "why": "where the tear and peeling happen", "anchors": ["fig.*.el_f", "fig.*.sh_f"], "box_heads": [2.6, 2.6], "fallback_frac": [0.5, 0.15, 0.45, 0.4]},
+  {"name": "shoulder_joint", "why": "the arm's attachment to the body", "anchors": ["fig.*.sh_f"], "box_heads": [1.6, 1.6], "fallback_frac": [0.4, 0.15, 0.4, 0.3]}
+ ]
+}

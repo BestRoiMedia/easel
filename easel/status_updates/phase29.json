@@ -1,0 +1,70 @@
+{
+ "updates": [
+  {
+   "section": 24,
+   "text": "Terrain planes, paths, slopes, cliffs, and shorelines.",
+   "status": "done",
+   "evidence": "terrain3d depth bands from the camera fan, path3d cut at those bands, slope and cliff terms in the height function, cliff3d wall, shoreline contours; forest_path, cliff_shore, village_hills, lake_night read full size and cropped"
+  },
+  {
+   "section": 24,
+   "text": "Tree branching, roots, and foliage masses.",
+   "status": "done",
+   "evidence": "tree_skeleton oak/birch/pine/poplar/willow/palm/dead: limbs, root flares on the ground, foliage heaped from sub-masses; viewed at full size and close zoom; tests species_* and root_flares"
+  },
+  {
+   "section": 24,
+   "text": "Species-informed plant growth.",
+   "status": "done",
+   "evidence": "plant_marks fern, reed, bush, wildflower, grass are structurally different; test species_produce_different_mark_counts and reed_is_upright_fern_spreads; growth habits are estimated"
+  },
+  {
+   "section": 24,
+   "text": "Rock planes and fracture structure.",
+   "status": "partial",
+   "evidence": "rock_blocks: faces cut by shared bedding and joint planes, fracture lines cross faces, blocks split along joints; tested and viewed, still reads faceted low-poly at the largest sizes"
+  },
+  {
+   "section": 24,
+   "text": "Water surfaces, waves, banks, and reflections.",
+   "status": "partial",
+   "evidence": "water3d: fresnel depth ramp on the terrain grid, mirrored reflections through point_at for any camera, lens waves, ripples, foam on the actual shore contour; viewed in lake_night and cliff_shore; sea colour under a lit cliff still muddy"
+  },
+  {
+   "section": 24,
+   "text": "Cloud masses and their lighting.",
+   "status": "done",
+   "evidence": "cloud3d cumulus/stratus/cirrus on a world altitude plane with sun-facing lit mass and flat base; colours change with time of day; test cloud_lit_side_faces_sun_x"
+  },
+  {
+   "section": 24,
+   "text": "Buildings integrated into terrain.",
+   "status": "done",
+   "evidence": "site3d reuses building3d: seated at mean ground, stone plinth to lowest corner, draped apron and cast shadow, door anchor; tests plinth_reaches_downhill_ground, LAND_SITE_* checks; viewed in village_hills and lake_night"
+  },
+  {
+   "section": 24,
+   "text": "Foreground framing.",
+   "status": "done",
+   "evidence": "frame3d bough/trunk/grass/rock in frame coordinates, cropped by the canvas (FG_PARTIAL); forest_path uses it; check LAND_FRAME_NOT_CROPPED planted"
+  },
+  {
+   "section": 24,
+   "text": "Distance-dependent simplification.",
+   "status": "done",
+   "evidence": "tree LOD by screen size (piece counts fall with distance), terrain noise octaves fade with r, far bands use coarser tone, tufts and strata stop by scale; tests tree_detail_drops_with_distance, terrain_form_simplifies_with_distance"
+  },
+  {
+   "section": 24,
+   "text": "Variation that preserves underlying structure.",
+   "status": "done",
+   "evidence": "two random streams: seed fixes forks/whorls and rock planes, variant jitters detail; 3 variants keep limb azimuths and crown width within 12 percent; scatter individuals checked by LAND_STAMP"
+  },
+  {
+   "section": 24,
+   "text": "Environmental details chosen for the story and composition.",
+   "status": "partial",
+   "evidence": "story3d picks details from brief words, places them on the path, site or shore with a stated reason per entity; table is a small estimated starter"
+  }
+ ]
+}

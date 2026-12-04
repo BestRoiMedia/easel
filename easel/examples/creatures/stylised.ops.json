@@ -1,0 +1,36 @@
+{
+ "canvas": [
+  1500,
+  640
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "wolf_real",
+   "species": "wolf",
+   "at": [
+    330,
+    600
+   ],
+   "scale": 300
+  },
+  {
+   "op": "creature",
+   "name": "wolf_chibi",
+   "species": "wolf",
+   "at": [
+    1000,
+    600
+   ],
+   "scale": 300,
+   "style": {
+    "head": 1.55,
+    "legs": 0.72,
+    "bulk": 1.1,
+    "simplify": 0.7
+   },
+   "expression": "happy",
+   "gait": "stand"
+  }
+ ]
+}

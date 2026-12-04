@@ -1,0 +1,40 @@
+{
+ "pen_brush": 1,
+ "name": "G-pen",
+ "mode": "ribbon",
+ "size": 4,
+ "size_effector": {
+  "min": 0.12,
+  "pressure": [
+   [
+    0,
+    0
+   ],
+   [
+    0.35,
+    0.45
+   ],
+   [
+    0.7,
+    0.88
+   ],
+   [
+    1,
+    1
+   ]
+  ]
+ },
+ "taper": {
+  "in": 5,
+  "out": 9,
+  "unit": "units",
+  "targets": [
+   "size"
+  ],
+  "by_speed": 0.4
+ },
+ "stabilize": {
+  "amount": 0.25,
+  "by_speed": 0.3
+ }
+}

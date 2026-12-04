@@ -1,0 +1,76 @@
+{
+ "updates": [
+  {
+   "section": 7,
+   "text": "Moving a body part updates attached clothing and accessories.",
+   "status": "partial",
+   "evidence": "`update` re-runs ops observed to read the changed item: Kai forearm scale moves the wrap cuff (test kai_forearm_update_moves_the_cuff), Kai upper-arm scale updates contour, flats, shade (read at close zoom). A held prop does not follow: the weapon op has its own placement and is not bound to the hand."
+  },
+  {
+   "section": 7,
+   "text": "Reshaping a surface updates its shading and texture.",
+   "status": "done",
+   "evidence": "test reshape_regenerates_flats_shade_texture (stroke reshape -> flats, shade, vector texture, no pieces outside the new form); portrait neckline: dress shade and satin follow, read at close zoom"
+  },
+  {
+   "section": 7,
+   "text": "Changing a hair mass updates its highlights and internal divisions.",
+   "status": "done",
+   "evidence": "test hair_mass_update_moves_highlights_and_divisions: portrait hair.volume through update changes cap, ring highlight and lock divisions, leaves the dress"
+  },
+  {
+   "section": 7,
+   "text": "Moving a light updates affected shadows.",
+   "status": "done",
+   "evidence": "update of a light op: test moving_a_light_updates_shading / moving_a_light_leaves_the_line_art; corpus sweep of light edits matched full replay. Per-item, pixel mask reported in impact"
+  },
+  {
+   "section": 7,
+   "text": "Changing a camera updates construction guides.",
+   "status": "partial",
+   "evidence": "generic: any op can be updated and readers re-run, but there is no camera object and no camera demo was built"
+  },
+  {
+   "section": 7,
+   "text": "Palette edits propagate through linked colors.",
+   "status": "done",
+   "evidence": "update of a palette op re-runs readers by colour NAME (pal:NAME reads): tests palette_update_does_not_cross_link_a_shared_hex, palette_update_repaints_raster_stroke, palette_update_leaves_other_raster_stroke"
+  },
+  {
+   "section": 7,
+   "text": "Stable references survive ordinary shape revisions.",
+   "status": "done",
+   "evidence": "test ids_stable_across_a_parameter_sweep (4 revisions) and stable_ids_survive_revision"
+  },
+  {
+   "section": 7,
+   "text": "Dependency cycles and broken references are detected.",
+   "status": "done",
+   "evidence": "update: DEP_CYCLE, DEP_FORWARD_REF, DEP_BROKEN_REF with paths and document untouched (planted in tests); easel.py deps reports declared cycles, relation cycles and missing refs with paths"
+  },
+  {
+   "section": 7,
+   "text": "The AI can preview exactly what an edit will affect.",
+   "status": "done",
+   "evidence": "update --dry-run and easel.py preview: items, entities, layers, pixels, bbox, mask PNG. Tests dry_run_0..2_predicts_the_real_mask compare the dry-run mask to the committed mask array-equal; also portrait and Kai"
+  },
+  {
+   "section": 7,
+   "text": "A failed edit leaves the document intact.",
+   "status": "done",
+   "evidence": "Doc.begin/commit/rollback buffer all writes: tests failed_update_changes_nothing, failed_batch_changes_nothing, failed_amend_changes_nothing compare log and refs bytes and the canvas hash"
+  },
+  {
+   "section": 38,
+   "text": "Dry-run previews.",
+   "status": "done",
+   "evidence": "update --dry-run, easel.py preview; log, refs unchanged (tests dry_run_*_changes_nothing, cli_update_dry_run)"
+  },
+  {
+   "section": 38,
+   "text": "Atomic batches.",
+   "status": "done",
+   "evidence": "apply_ops runs in one transaction; a failed op or update rolls the whole batch back (tests failed_batch_changes_nothing, failed_update_in_batch_rolls_back_the_batch)"
+  }
+ ]
+}

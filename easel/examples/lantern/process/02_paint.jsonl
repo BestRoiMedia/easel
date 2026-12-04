@@ -1,0 +1,40 @@
+{"op": "outline", "layer": "ink", "source": ["flats"], "weight": "outer", "lift": 0.25, "label": "silhouette"}
+{"op": "shade", "source": "flats", "levels": [0.34, 0.16, 0.06], "regions": ["finial", "dome", "cap", "collar", "lip", "tank", "knob"], "forms": {"fount": ["lip", "tank"], "top": ["cap", "dome"]}, "respect_lines": 0.35, "label": "metal_cel3"}
+{"op": "shade", "source": "flats", "levels": [0.3, 0.12], "regions": ["bracket_l", "bracket_r", "arm_l", "arm_r", "front"], "forms": {"bl": ["bracket_l", "arm_l"], "br": ["bracket_r", "arm_r"]}, "label": "wood_cel"}
+{"op": "shade", "source": "flats", "levels": [0.24, 0.09], "regions": ["glass"], "label": "glass_form"}
+{"op": "highlight", "source": "flats", "kind": "band", "size": 0.06, "regions": ["lip", "tank"], "forms": {"fount": ["lip", "tank"]}, "id": "fount_band"}
+{"op": "highlight", "source": "flats", "kind": "spec", "size": 0.32, "regions": ["finial", "knob"]}
+{"op": "highlight", "source": "flats", "kind": "band", "size": 0.07, "regions": ["cap", "dome"], "forms": {"top": ["cap", "dome"]}}
+{"op": "highlight", "source": "flats", "kind": "band", "size": 0.1, "regions": ["cap"], "light": [0, 1], "color": "glow", "opacity": 0.85, "id": "cap_bounce", "label": "bounce_from_glass"}
+{"op": "rim", "source": "flats", "width": 0.05, "regions": ["lip", "tank", "cap", "dome", "glass"], "forms": {"fount": ["lip", "tank"], "top": ["cap", "dome"]}}
+{"op": "ao", "source": "flats", "pairs": [["top", "tank"], ["glass", "collar"], ["glass", "lip"], ["glass", "cap"], ["dome", "cap"], ["front", "bracket_l"]], "radius": 4}
+{"op": "layer", "name": "cast", "kind": "vector", "above": "shade", "clip": true}
+{"op": "shape", "layer": "cast", "id": "cast_shadow", "shape": {"type": "ellipse", "c": [132, 206], "r": [40, 5.5]}, "fill": "ink", "opacity": 0.32, "line": null, "clip": "top"}
+{"op": "texture", "kind": "speckle", "source": "flats", "regions": ["cap", "dome"], "spacing": 5, "density": 0.45, "r": 0.7, "layer": "grain"}
+{"op": "texture", "kind": "wood", "source": "flats", "regions": ["top", "front", "bracket_l", "bracket_r"], "angle": 0, "spacing": 4, "knots": 0, "layer": "grain"}
+{"op": "texture", "kind": "paper", "strength": 0.13, "scale": 0.8, "source": "flats", "regions": ["finial", "dome", "cap", "collar", "lip", "tank", "knob", "top", "front", "bracket_l", "bracket_r", "arm_l", "arm_r"], "layer": "tooth", "blend": "multiply"}
+{"op": "layer", "name": "wall_shadow", "kind": "vector", "index": 0}
+{"op": "glow", "layer": "wall_shadow", "id": "shelf_wall_shadow", "at": [128, 228], "r": 104, "color": "ink", "rings": 14, "opacity": 0.5, "squash": 0.16, "clip": {"shape": {"type": "rect", "xywh": [24, 225, 208, 24]}}}
+{"op": "shape", "layer": "wall_shadow", "id": "bracket_shadow_l", "shape": {"type": "blob", "points": [[55, 230.6], [72.5, 230.6], [72.5, 267], [68.8, 267], [68.8, 255], [65.5, 244], [60.5, 236], [55.5, 233]], "tension": 0.2}, "fill": "ink", "opacity": 0.26, "line": null}
+{"op": "shape", "layer": "wall_shadow", "id": "bracket_shadow_r", "shape": {"type": "blob", "points": [[195, 230.6], [177.5, 230.6], [177.5, 267], [181.2, 267], [181.2, 255], [184.5, 244], [189.5, 236], [194.5, 233]], "tension": 0.2}, "fill": "ink", "opacity": 0.26, "line": null}
+{"op": "layer", "name": "flame_glow", "kind": "vector", "below": "ink", "frame": 0}
+{"op": "glow", "layer": "flame_glow", "id": "glass_glow", "at": [120, 150], "r": 32, "color": "glow", "rings": 10, "opacity": 0.8, "squash": 1.25, "clip": "glass"}
+{"op": "glow", "layer": "flame_glow", "id": "shelf_light", "at": [120, 207], "r": 72, "color": "glow", "rings": 10, "opacity": 0.42, "squash": 0.18, "clip": ["top"]}
+{"op": "glow", "layer": "flame_glow", "id": "front_light", "at": [120, 213], "r": 80, "color": "glow", "rings": 10, "opacity": 0.3, "squash": 0.2, "clip": ["front"]}
+{"op": "layer", "name": "flame", "kind": "vector", "below": "ink", "frame": 0}
+{"op": "shape", "layer": "flame", "id": "flame", "shape": {"type": "blob", "points": [[120, 124], [126.5, 143], [126, 156], [120, 163.5], [114, 156], [113.5, 143]], "tension": 0.5}, "fill": "flame", "line": "detail", "line_color": "flame.deep"}
+{"op": "shape", "layer": "flame", "id": "flame_core", "shape": {"type": "blob", "points": [[120, 139], [123.5, 151], [120, 160], [116.5, 151]], "tension": 0.5}, "fill": "flame.highlight", "line": null}
+{"op": "layer", "name": "shine", "kind": "vector", "below": "ink"}
+{"op": "stroke", "layer": "shine", "id": "glass_streak", "gesture": {"g": "c_curve", "from": [103.5, 121], "to": [102, 166], "bulge": 0.12, "pressure": "swell"}, "brush": "marker", "weight": 3.4, "color": "shine", "opacity": 0.9, "anti_overflow": "flats"}
+{"op": "stroke", "layer": "shine", "id": "glass_kick", "gesture": {"g": "c_curve", "from": [133, 124], "to": [136, 134], "bulge": -0.15, "pressure": "swell"}, "brush": "marker", "weight": 1.8, "color": "shine", "opacity": 0.75, "anti_overflow": "flats"}
+{"op": "layer", "name": "wires", "kind": "vector", "below": "ink"}
+{"op": "stroke", "layer": "wires", "id": "wire_side", "gesture": {"g": "follow", "target": "globe", "t0": 0.03, "t1": 0.97, "offset": -9}, "weight": "detail", "symmetry": "sym", "magnet": 3, "snap_layers": ["ink"]}
+{"op": "stroke", "layer": "wires", "id": "wire_mid", "gesture": {"g": "line", "from": [120, 113.5], "to": [120, 170.5]}, "weight": "detail", "magnet": 3, "snap_layers": ["ink"]}
+{"op": "stroke", "layer": "wires", "id": "wire_ring", "gesture": {"g": "c_curve", "from": [96, 148], "to": [144, 148], "bulge": 0.07}, "weight": "detail", "magnet": 3, "snap_layers": ["ink"]}
+{"op": "layer", "name": "rivets", "kind": "vector", "above": "ink"}
+{"op": "shape", "layer": "rivets", "id": "rivet_101", "shape": {"type": "ellipse", "c": [101.6, 104.2], "r": 2.6}, "fill": "brass", "shade": {"cel": 0.35, "highlight": "spec", "hl_size": 0.4}, "line": "detail"}
+{"op": "shape", "layer": "rivets", "id": "rivet_138", "shape": {"type": "ellipse", "c": [138.4, 104.2], "r": 2.6}, "fill": "brass", "shade": {"cel": 0.35, "highlight": "spec", "hl_size": 0.4}, "line": "detail"}
+{"op": "shape", "layer": "rivets", "id": "screw_65_247", "shape": {"type": "ellipse", "c": [65.6, 247], "r": 1.1}, "fill": "iron", "line": null}
+{"op": "shape", "layer": "rivets", "id": "screw_65_258", "shape": {"type": "ellipse", "c": [65.6, 258], "r": 1.1}, "fill": "iron", "line": null}
+{"op": "shape", "layer": "rivets", "id": "screw_174_247", "shape": {"type": "ellipse", "c": [174.4, 247], "r": 1.1}, "fill": "iron", "line": null}
+{"op": "shape", "layer": "rivets", "id": "screw_174_258", "shape": {"type": "ellipse", "c": [174.4, 258], "r": 1.1}, "fill": "iron", "line": null}

@@ -1,0 +1,257 @@
+{
+ "id": "effects",
+ "kind": "effects",
+ "source_spec": "TEMPLATES/costumes_props_effects_scenes.md (+ templates_measure/props marks)",
+ "provenance_rule": "a value is MEASURED when its dict carries mean/sd/n with provenance 'measured...'; bare numbers and [lo, hi] ranges are book/estimated (cites in 'source'/'provenance')",
+ "data": {
+  "template": "effects",
+  "anti_stamp": {
+   "spacing_cv_min": 0.12,
+   "spike_len_cv_min": 0.2,
+   "source": "book [HR] p112"
+  },
+  "speedlines": {
+   "count": 70,
+   "groups": {
+    "size": [
+     3,
+     8
+    ],
+    "gap": [
+     1.5,
+     3.0
+    ]
+   },
+   "length": [
+    0.25,
+    0.8
+   ],
+   "slow_length": [
+    0.1,
+    0.25
+   ],
+   "weight": [
+    0.6,
+    2.2
+   ],
+   "taper": "trailing",
+   "keep_out_margin": 6,
+   "source": "book [FX] p80-84,[HR] p108; numbers estimated"
+  },
+  "focuslines": {
+   "count": 120,
+   "inner_r_over_diag": {
+    "mean": 0.27,
+    "sd": 0.05,
+    "n": 4,
+    "provenance": "measured-weak(n=4) [HR] p104,p111"
+   },
+   "inner_jitter": {
+    "value": 0.42,
+    "range": [
+     0.28,
+     0.56
+    ],
+    "provenance": "measured-weak(n=4) inner-end CV"
+   },
+   "len_cv": {
+    "value": 0.45,
+    "range": [
+     0.35,
+     0.83
+    ],
+    "provenance": "measured-weak(n=4)"
+   },
+   "gap_cv_min": 0.5,
+   "groups": {
+    "size": [
+     2,
+     6
+    ],
+    "gap": [
+     1.0,
+     2.5
+    ]
+   },
+   "weight": [
+    0.5,
+    3.5
+   ],
+   "taper": "inward",
+   "wedge": [
+    0,
+    1
+   ],
+   "hand_ratio": [
+    0,
+    0.5
+   ],
+   "source": "book [FX] p81,[HR] p104,p111"
+  },
+  "burst": {
+   "spikes": [
+    7,
+    15
+   ],
+   "star_long_rays": [
+    4,
+    8
+   ],
+   "cross_rays": 4,
+   "adjacent_equal": false,
+   "len_jitter": {
+    "value": 0.53,
+    "sd": 0.09,
+    "n": 3,
+    "provenance": "measured-weak(n=3) [HR] p111 ray-length CV"
+   },
+   "star_rays_detected": [
+    10,
+    24
+   ],
+   "centre_y_in_panel": 0.63,
+   "black_flash_steps": [
+    "centre",
+    "ruled_lines_to_centre",
+    "fill_gaps_black"
+   ],
+   "source": "book [HR] p111-112"
+  },
+  "fire": {
+   "tongues": [
+    3,
+    6
+   ],
+   "styles": [
+    "lines",
+    "mass",
+    "stipple",
+    "tone",
+    "white_on_black"
+   ],
+   "cels": [
+    3,
+    4
+   ],
+   "timing": "twos|threes",
+   "glow_requires_source": true,
+   "source": "book [HR] p50-52,p110"
+  },
+  "fog": {
+   "levels": [
+    3,
+    4
+   ],
+   "parallax": 0.6,
+   "quantised": true,
+   "source": "book [HR] p46,p114"
+  },
+  "water": {
+   "styles": [
+    "black",
+    "outline",
+    "line",
+    "tone",
+    "dense_lines"
+   ],
+   "droplet_dist": [
+    1,
+    5,
+    25
+   ],
+   "near_far_size_ratio_min": 3,
+   "source": "book [HR] p38,p67,[M2] p124"
+  },
+  "lightning": {
+   "trunk_w": 4,
+   "jag": 0.22,
+   "branches": 5,
+   "branch_decay": 0.55,
+   "depth": 3,
+   "halo": 1.5,
+   "repeat_tol": {
+    "angle_deg": 5,
+    "len": 0.1
+   },
+   "only_in": "window_opening",
+   "source": "book [HR] p112; numbers estimated"
+  },
+  "aura": {
+   "kinds": [
+    "diffusion",
+    "concentration",
+    "waves",
+    "rotation",
+    "haze",
+    "ascending",
+    "descending"
+   ],
+   "media": [
+    "pen",
+    "blot",
+    "tone",
+    "combo"
+   ],
+   "combo_order": [
+    "pen",
+    "tone",
+    "shave",
+    "tone",
+    "shave",
+    "white_pen"
+   ],
+   "source": "book [HR] p19-22,p28"
+  },
+  "debris": {
+   "size_dist": "long_tail",
+   "spread_deg": [
+    30,
+    60
+   ],
+   "tail_x_size": [
+    0.5,
+    1.5
+   ],
+   "provenance": "general"
+  },
+  "sparkle": {
+   "size": [
+    1,
+    6
+   ],
+   "dist": [
+    1,
+    5,
+    25
+   ],
+   "min_gap": 4,
+   "grid": false,
+   "source": "book [FX] p40-41,p117,[HR] p111"
+  },
+  "trail": {
+   "count": 12,
+   "ghosts": 3,
+   "opacity": [
+    0.5,
+    0.15
+   ],
+   "fade_frames": 2,
+   "source": "book [HR] p108-110"
+  },
+  "wind": {
+   "arcs": [
+    3,
+    6
+   ],
+   "behind_weight": 0.35,
+   "source": "book [M2] p123,[HR] p109"
+  },
+  "checks": [
+   "PATTERN_REPEAT",
+   "FX_CENTER_EMPTY",
+   "HATCH_SCALE",
+   "TONE_MOIRE",
+   "LIGHT_SOURCE"
+  ]
+ }
+}

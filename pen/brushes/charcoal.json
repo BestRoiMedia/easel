@@ -1,0 +1,43 @@
+{
+ "pen_brush": 1,
+ "name": "Charcoal (dual tip)",
+ "mode": "stamp",
+ "size": 7,
+ "size_effector": {
+  "min": 0.4,
+  "pressure": 0.3
+ },
+ "interval": 0.2,
+ "tips": [
+  {
+   "type": "rect",
+   "round": 0.4
+  }
+ ],
+ "rotation": {
+  "follow": true,
+  "jitter": 20
+ },
+ "texture": {
+  "density": 0.4,
+  "scale": 1.4,
+  "stress": 0.5
+ },
+ "dual": {
+  "preset": {
+   "mode": "stamp",
+   "size": 9,
+   "interval": 0.35,
+   "scatter": 0.3,
+   "tips": [
+    {
+     "type": "ellipse"
+    }
+   ],
+   "rotation": {
+    "jitter": 90
+   }
+  },
+  "mode": "intersect"
+ }
+}

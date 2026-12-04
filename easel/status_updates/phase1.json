@@ -1,0 +1,52 @@
+{
+ "updates": [
+  {
+   "section": 40,
+   "text": "Deterministic operation replay.",
+   "status": "done",
+   "evidence": "tests/test_golden.py: 21 docs, fresh processes"
+  },
+  {
+   "section": 40,
+   "text": "Versioned formats and migrations.",
+   "status": "partial",
+   "evidence": "meta.easel read, written, newer refused; only v1 exists"
+  },
+  {
+   "section": 40,
+   "text": "Autosave and crash recovery.",
+   "status": "partial",
+   "evidence": "torn log tail recovers; refs.json not atomic"
+  },
+  {
+   "section": 40,
+   "text": "Stale-cache detection.",
+   "status": "done",
+   "evidence": "test_doc_safety: stale_template_snapshot_not_served, engine_version_covers_*"
+  },
+  {
+   "section": 40,
+   "text": "Reproducible final rendering.",
+   "status": "partial",
+   "evidence": "versions pinned, ENV_DRIFT warning"
+  },
+  {
+   "section": 40,
+   "text": "Clear missing-resource and unsupported-feature diagnostics.",
+   "status": "partial",
+   "evidence": "import failures clear; missing-image not done"
+  },
+  {
+   "section": 43,
+   "text": "Deterministic replay tests.",
+   "status": "done",
+   "evidence": "golden corpus"
+  },
+  {
+   "section": 43,
+   "text": "Recovery tests after interruption.",
+   "status": "partial",
+   "evidence": "torn-log only"
+  }
+ ]
+}

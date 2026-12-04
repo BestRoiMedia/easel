@@ -1,0 +1,698 @@
+{
+ "vesna": {
+  "note": "adult heroine: wine-rose hair, jade eyes, a mole under her left eye (image-left in front view). Proportions from templates/head.json vesna",
+  "system": {
+   "sex": "f",
+   "age": 29,
+   "eye_w": 0.235,
+   "hw": 0.372,
+   "mouth_w": 0.096,
+   "asym": {
+    "eye_y": 0.003,
+    "brow_y": 0.006
+   }
+  },
+  "palette": {
+   "hair": "#7e2552",
+   "hair_dk": "#661d49",
+   "hair_deep": "#4c153c",
+   "hair_mid": "#a03a6e",
+   "hair_lit": "#cd6b92",
+   "brow": "#5c1f43",
+   "iris": "#2c9a78",
+   "iris_deep": "#0f4d40",
+   "iris_lit": "#9befc6",
+   "iris_rim": "#0a3f39"
+  },
+  "hairstyles": {
+   "default": {
+    "style": "long_swept",
+    "part": -20
+   },
+   "up": {
+    "style": "bun",
+    "bun": "low",
+    "part": -20
+   }
+  },
+  "body": {
+   "build": "heroine_avg",
+   "style": "anime"
+  },
+  "costumes": {
+   "default": {
+    "garments": [
+     {
+      "id": "gown",
+      "type": "dress",
+      "fill": "gown",
+      "neckline": {
+       "shape": "scoop",
+       "depth": 0.35,
+       "width": 0.45
+      },
+      "sleeves": "none",
+      "skirt": {
+       "to": "ankle",
+       "flare": 8
+      }
+     }
+    ],
+    "palette": {
+     "gown": {
+      "base": "#1f5d4c",
+      "shadow": "#163f35",
+      "deep": "#0f2b25",
+      "lining": "#163f35",
+      "line": "#102a24"
+     }
+    }
+   },
+   "travel": {
+    "garments": [
+     {
+      "id": "tr",
+      "type": "trousers",
+      "fill": "tr",
+      "fit": "tight"
+     },
+     {
+      "id": "shirt",
+      "type": "blouse",
+      "fill": "shirt",
+      "over": [
+       "tr"
+      ],
+      "sleeves": "long"
+     },
+     {
+      "id": "coat",
+      "type": "coat",
+      "fill": "coat",
+      "over": [
+       "shirt"
+      ],
+      "sleeves": "long",
+      "hem": {
+       "to": "knee"
+      }
+     }
+    ],
+    "palette": {
+     "tr": {
+      "base": "#3b2f44",
+      "shadow": "#28202f",
+      "lining": "#1c1622"
+     },
+     "shirt": {
+      "base": "#e4d9c3",
+      "shadow": "#bdaf97",
+      "lining": "#a89a82"
+     },
+     "coat": {
+      "base": "#6b2a44",
+      "shadow": "#4a1d30",
+      "lining": "#2d1220"
+     }
+    }
+   }
+  },
+  "features": [
+   {
+    "id": "mole",
+    "kind": "mole",
+    "at": [
+     -0.175,
+     0.165
+    ],
+    "size": 0.0085,
+    "colour": "#3d2433"
+   }
+  ],
+  "expressions": {
+   "allowed": [
+    "content",
+    "joy",
+    "laugh",
+    "sad",
+    "anger",
+    "surprise",
+    "smug",
+    "shy",
+    "determined",
+    "fear",
+    "tired"
+   ],
+   "intensity": {
+    "default": [
+     0,
+     1.25
+    ],
+    "anger": [
+     0,
+     1.0
+    ]
+   },
+   "controls": {
+    "mouth_open": [
+     0,
+     0.9
+    ]
+   },
+   "sheet": [
+    "neutral",
+    "joy",
+    "laugh",
+    "sad",
+    "anger",
+    "surprise",
+    "smug",
+    "shy"
+   ]
+  },
+  "exaggeration": {
+   "bounds": {
+    "eye_w": [
+     0.95,
+     1.15
+    ],
+    "brow_thick": [
+     0.85,
+     1.35
+    ],
+    "lip_full": [
+     0.9,
+     1.25
+    ],
+    "jaw": [
+     0.95,
+     1.06
+    ]
+   }
+  },
+  "construction": {
+   "rules": [
+    "the side part falls to the character's right at every view",
+    "the mole stays on her left cheek: never mirror her"
+   ]
+  },
+  "corrections": []
+ },
+ "kai": {
+  "note": "adult staff fighter: indigo ponytail, amber eyes, teal sleeveless top, crimson sash at the hip. Colours sampled from examples/kai kai_anime_v7 by eye; proportions are estimated (adult female, slightly narrower eyes than Vesna, a sharper tilt)",
+  "system": {
+   "sex": "f",
+   "age": 26,
+   "eye_w": 0.214,
+   "hw": 0.362,
+   "eye_tilt": 10.5,
+   "brow_thick": 1.12,
+   "mouth_w": 0.088,
+   "chin_w": 0.046,
+   "asym": {
+    "brow_y": -0.005
+   }
+  },
+  "palette": {
+   "hair": "#3f33a8",
+   "hair_dk": "#2f2486",
+   "hair_deep": "#201767",
+   "hair_mid": "#5145c4",
+   "hair_lit": "#938ce6",
+   "brow": "#2a2076",
+   "iris": "#d9890f",
+   "iris_deep": "#8a4c08",
+   "iris_lit": "#ffd878",
+   "iris_rim": "#5a3006",
+   "lip": "#b8606a",
+   "lip_dark": "#7f3844",
+   "lip_lit": "#e0a0a2"
+  },
+  "hairstyles": {
+   "default": {
+    "style": "ponytail",
+    "part": 12,
+    "length": 1.1
+   },
+   "down": {
+    "style": "curtain",
+    "part": 12,
+    "length": 1.0
+   }
+  },
+  "body": {
+   "build": "heroine_athletic",
+   "style": "anime"
+  },
+  "costumes": {
+   "default": {
+    "garments": [
+     {
+      "id": "tr",
+      "type": "trousers",
+      "fill": "tr",
+      "fit": "tight"
+     },
+     {
+      "id": "top",
+      "type": "tee",
+      "fill": "top",
+      "over": [
+       "tr"
+      ],
+      "sleeves": "none",
+      "neckline": {
+       "shape": "crew",
+       "depth": 0.08,
+       "width": 0.3
+      },
+      "fit": "tight",
+      "tucked": true
+     }
+    ],
+    "sashes": [
+     {
+      "id": "s",
+      "fill": "sash",
+      "side": "r",
+      "tail": 1.6
+     }
+    ],
+    "palette": {
+     "tr": {
+      "base": "#4e4470",
+      "shadow": "#352d4e",
+      "lining": "#241f36"
+     },
+     "top": {
+      "base": "#23888f",
+      "shadow": "#176468",
+      "deep": "#114a4f",
+      "lining": "#114a4f",
+      "line": "#0d3a3e"
+     },
+     "sash": {
+      "base": "#c8283f",
+      "shadow": "#8d1a2f"
+     }
+    }
+   },
+   "coat": {
+    "garments": [
+     {
+      "id": "tr",
+      "type": "trousers",
+      "fill": "tr",
+      "fit": "tight"
+     },
+     {
+      "id": "top",
+      "type": "tunic",
+      "fill": "top",
+      "over": [
+       "tr"
+      ],
+      "sleeves": "none"
+     },
+     {
+      "id": "coat",
+      "type": "coat",
+      "fill": "coat",
+      "over": [
+       "top"
+      ],
+      "sleeves": "long",
+      "hem": {
+       "to": "knee"
+      }
+     }
+    ],
+    "sashes": [
+     {
+      "id": "s",
+      "fill": "sash",
+      "side": "r",
+      "tail": 1.2
+     }
+    ],
+    "palette": {
+     "tr": {
+      "base": "#4e4470",
+      "shadow": "#352d4e",
+      "lining": "#241f36"
+     },
+     "top": {
+      "base": "#23888f",
+      "shadow": "#176468",
+      "lining": "#114a4f"
+     },
+     "coat": {
+      "base": "#2c2a3e",
+      "shadow": "#1c1a2a",
+      "lining": "#c8283f"
+     },
+     "sash": {
+      "base": "#c8283f",
+      "shadow": "#8d1a2f"
+     }
+    }
+   }
+  },
+  "features": [
+   {
+    "id": "scar",
+    "kind": "scar",
+    "path": [
+     [
+      0.2,
+      0.16
+     ],
+     [
+      0.235,
+      0.215
+     ],
+     [
+      0.255,
+      0.265
+     ]
+    ],
+    "colour": "#b98a84",
+    "weight": 1.6
+   }
+  ],
+  "expressions": {
+   "allowed": [
+    "content",
+    "joy",
+    "laugh",
+    "sad",
+    "cry",
+    "anger",
+    "rage",
+    "surprise",
+    "shock",
+    "fear",
+    "smug",
+    "determined",
+    "tired",
+    "wink"
+   ],
+   "intensity": {
+    "default": [
+     0,
+     1.5
+    ]
+   },
+   "sheet": [
+    "neutral",
+    "determined",
+    "joy",
+    "laugh",
+    "anger",
+    "rage",
+    "surprise",
+    "smug"
+   ]
+  },
+  "exaggeration": {
+   "bounds": {
+    "eye_w": [
+     0.95,
+     1.2
+    ],
+    "brow_thick": [
+     0.85,
+     1.45
+    ],
+    "jaw": [
+     0.95,
+     1.05
+    ]
+   }
+  },
+  "construction": {
+   "rules": [
+    "the high ponytail stays on the crown at every view",
+    "the scar is on her right cheek (image-right in front view)"
+   ]
+  },
+  "corrections": []
+ },
+ "orrin": {
+  "note": "older man: silver hair, square jaw, grey-blue eyes, grey moustache, a scar through the right brow. Age 64 carries wrinkles and lid droop from construct.AGE_BANDS; proportions otherwise estimated",
+  "system": {
+   "sex": "m",
+   "age": 64,
+   "gonion": 0.7,
+   "jaw": 1.12,
+   "hw": 0.372,
+   "brow_thick": 2.0,
+   "brow_arch": 0.4,
+   "asym": {
+    "brow_y": -0.008,
+    "eye_w": 0.004
+   }
+  },
+  "palette": {
+   "hair": "#aeb0ba",
+   "hair_dk": "#8d909b",
+   "hair_deep": "#6e717c",
+   "hair_mid": "#c5c7d0",
+   "hair_lit": "#ecedf2",
+   "brow": "#6e6f78",
+   "iris": "#577487",
+   "iris_deep": "#2d4152",
+   "iris_lit": "#a8c8d8",
+   "iris_rim": "#20303e",
+   "skin": "#efd5bf",
+   "skin_shade": "#d3a98f",
+   "skin_deep": "#ad8068",
+   "skin_line": "#83563f",
+   "blush": "#d99a8a",
+   "lip": "#a87268",
+   "lip_dark": "#70443c",
+   "lip_lit": "#c49a8e"
+  },
+  "hairstyles": {
+   "default": {
+    "style": "short",
+    "part": -14
+   },
+   "slick": {
+    "style": "pixie",
+    "part": 18
+   }
+  },
+  "body": {
+   "build": "elder_m",
+   "style": "hero"
+  },
+  "costumes": {
+   "default": {
+    "garments": [
+     {
+      "id": "tr",
+      "type": "trousers",
+      "fill": "tr",
+      "fit": "fitted"
+     },
+     {
+      "id": "shirt",
+      "type": "tee",
+      "fill": "shirt",
+      "over": [
+       "tr"
+      ]
+     },
+     {
+      "id": "coat",
+      "type": "coat",
+      "fill": "coat",
+      "over": [
+       "shirt"
+      ],
+      "sleeves": "long",
+      "hem": {
+       "to": "knee"
+      }
+     }
+    ],
+    "palette": {
+     "tr": {
+      "base": "#3d3b3a",
+      "shadow": "#2a2828",
+      "lining": "#1c1b1b"
+     },
+     "shirt": {
+      "base": "#c7b79a",
+      "shadow": "#a39477",
+      "lining": "#897c61"
+     },
+     "coat": {
+      "base": "#58443a",
+      "shadow": "#3e3028",
+      "deep": "#2a201b",
+      "lining": "#7a2f3c",
+      "line": "#2a201b"
+     }
+    }
+   },
+   "farm": {
+    "garments": [
+     {
+      "id": "tr",
+      "type": "trousers",
+      "fill": "tr",
+      "fit": "fitted"
+     },
+     {
+      "id": "shirt",
+      "type": "shirt_dress",
+      "fill": "shirt",
+      "over": [
+       "tr"
+      ],
+      "sleeves": "elbow",
+      "hem": {
+       "to": "hip"
+      }
+     }
+    ],
+    "palette": {
+     "tr": {
+      "base": "#4a5a3c",
+      "shadow": "#343f2a",
+      "lining": "#232b1d"
+     },
+     "shirt": {
+      "base": "#a6885f",
+      "shadow": "#806947",
+      "lining": "#6a5638"
+     }
+    }
+   }
+  },
+  "features": [
+   {
+    "id": "moustache",
+    "kind": "moustache",
+    "path": [
+     [
+      -0.115,
+      0.3
+     ],
+     [
+      -0.06,
+      0.267
+     ],
+     [
+      0.0,
+      0.272
+     ],
+     [
+      0.06,
+      0.267
+     ],
+     [
+      0.115,
+      0.3
+     ],
+     [
+      0.05,
+      0.3
+     ],
+     [
+      0.0,
+      0.292
+     ],
+     [
+      -0.05,
+      0.3
+     ]
+    ],
+    "colour": "#8d909b"
+   },
+   {
+    "id": "scar_brow",
+    "kind": "scar",
+    "path": [
+     [
+      0.13,
+      -0.15
+     ],
+     [
+      0.16,
+      -0.08
+     ],
+     [
+      0.18,
+      -0.02
+     ]
+    ],
+    "colour": "#b78a78",
+    "weight": 1.5
+   }
+  ],
+  "expressions": {
+   "allowed": [
+    "content",
+    "determined",
+    "anger",
+    "sad",
+    "tired",
+    "surprise"
+   ],
+   "intensity": {
+    "default": [
+     0,
+     1.0
+    ]
+   },
+   "controls": {
+    "smile": [
+     -0.5,
+     0.55
+    ],
+    "mouth_open": [
+     0,
+     0.55
+    ]
+   },
+   "sheet": [
+    "neutral",
+    "content",
+    "determined",
+    "anger",
+    "sad",
+    "tired",
+    {
+     "emotion": "surprise",
+     "intensity": 0.8
+    }
+   ]
+  },
+  "exaggeration": {
+   "bounds": {
+    "jaw": [
+     0.95,
+     1.12
+    ],
+    "brow_thick": [
+     0.85,
+     1.25
+    ],
+    "eye_w": [
+     0.95,
+     1.08
+    ]
+   }
+  },
+  "construction": {
+   "rules": [
+    "scar through the right brow, image-right in front view",
+    "moustache follows the lip line and stops at the mouth corners"
+   ]
+  },
+  "corrections": []
+ }
+}

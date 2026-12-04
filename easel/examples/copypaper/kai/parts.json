@@ -1,0 +1,546 @@
+{
+ "reviewer": "Claude Opus (copypaper fidelity agent), reading the plan pages",
+ "looked": [
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p01_overview.png",
+   "code": "YG6G",
+   "saw": "whole figure with numbered regions: staff across the body, hands on it, long ponytail right, regions match the earlier parts list"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p02_tile_01.png",
+   "code": "A9TJ",
+   "saw": "head close-up: bangs 24-29, face 9 with eye areas 43 44, ear 11 13 14, neck 15 115, collar 76-78"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p03_tile_02.png",
+   "code": "W9R9",
+   "saw": "ponytail tips 40 153 and the two background gaps 42 and 46 inside the hair"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p04_tile_03.png",
+   "code": "MUQQ",
+   "saw": "elbow of her right arm 16 and 121 with the wrist shadow 116, and the gap 47 between arm and staff"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p05_tile_04.png",
+   "code": "DEXE",
+   "saw": "top 80 87 53 with sash 60 61 knot 62 63 127-130, staff 155 across the waist, gap 48"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p06_tile_07.png",
+   "code": "JKCJ",
+   "saw": "sash tails 68 69 over the trousers, hand 123 and staff end 124 156, trouser fold shadows 97-103"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p07_tile_09.png",
+   "code": "GQHJ",
+   "saw": "left trouser cuff folds 105 106 109 and boot cuff 1 and shaft 3"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p08_tile_10.png",
+   "code": "FH9T",
+   "saw": "right trouser leg folds 104 107 and boot top 2 4"
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/fid/kai.easel/controller/pages/copypaper_plan_f62558/p09_tile_12.png",
+   "code": "XHVV",
+   "saw": "left boot foot 5 with heel 7 and sole strips 8 and 157"
+  }
+ ],
+ "ignore": [
+  41,
+  42,
+  45,
+  46,
+  47,
+  48
+ ],
+ "parts": [
+  {
+   "name": "hair_tail",
+   "material": "hair",
+   "kind": "hair",
+   "regions": [
+    19,
+    20,
+    21,
+    22,
+    23,
+    30,
+    33,
+    38,
+    40,
+    140,
+    141,
+    142,
+    143,
+    144,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151,
+    152,
+    153,
+    154
+   ],
+   "budget": 420,
+   "lines": 200,
+   "light": "source",
+   "band_soft": 0.4,
+   "line_gain": 1.1,
+   "min_line": 7,
+   "light_bias": 0.7,
+   "soft": 1.6
+  },
+  {
+   "name": "boot_l",
+   "material": "boot",
+   "regions": [
+    1,
+    3,
+    5,
+    7
+   ],
+   "budget": 180,
+   "lines": 60,
+   "light": "source",
+   "soft": 1.9
+  },
+  {
+   "name": "sole_l",
+   "material": "sole",
+   "regions": [
+    8,
+    157
+   ],
+   "budget": 70,
+   "lines": 12,
+   "shadow": "none",
+   "soft": 1.4
+  },
+  {
+   "name": "boot_r",
+   "material": "boot",
+   "regions": [
+    2,
+    4,
+    6
+   ],
+   "budget": 180,
+   "lines": 60,
+   "light": "source",
+   "soft": 2.5
+  },
+  {
+   "name": "sole_r",
+   "material": "sole",
+   "regions": [
+    158
+   ],
+   "budget": 60,
+   "lines": 10,
+   "shadow": "none",
+   "soft": 1.4
+  },
+  {
+   "name": "trousers",
+   "material": "trousers",
+   "regions": [
+    71,
+    72,
+    73,
+    74,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110
+   ],
+   "budget": 420,
+   "lines": 120,
+   "light": "source",
+   "line_gain": 1.0,
+   "min_line": 8.0
+  },
+  {
+   "name": "neck",
+   "material": "skin",
+   "regions": [
+    15,
+    115
+   ],
+   "budget": 40,
+   "lines": 10,
+   "shadow": "source",
+   "soft": 1.0
+  },
+  {
+   "name": "top",
+   "material": "top",
+   "regions": [
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89
+   ],
+   "budget": 240,
+   "lines": 90,
+   "light": "source",
+   "min_line": 8.0
+  },
+  {
+   "name": "arm_l",
+   "material": "skin",
+   "regions": [
+    16,
+    18,
+    116,
+    121
+   ],
+   "cut_poly": [
+    [
+     215,
+     318
+    ],
+    [
+     320,
+     318
+    ],
+    [
+     320,
+     436
+    ],
+    [
+     215,
+     436
+    ]
+   ],
+   "budget": 110,
+   "lines": 26,
+   "shadow": "source",
+   "min_line": 3.5
+  },
+  {
+   "name": "arm_r",
+   "material": "skin",
+   "regions": [
+    17,
+    118,
+    119,
+    120,
+    122
+   ],
+   "cut_poly": [
+    [
+     520,
+     640
+    ],
+    [
+     606,
+     640
+    ],
+    [
+     630,
+     722
+    ],
+    [
+     590,
+     745
+    ],
+    [
+     520,
+     745
+    ]
+   ],
+   "budget": 120,
+   "lines": 30,
+   "shadow": "source",
+   "min_line": 3.5
+  },
+  {
+   "name": "sash",
+   "material": "sash",
+   "regions": [
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    139
+   ],
+   "budget": 320,
+   "lines": 170,
+   "light": "source",
+   "min_line": 3.5,
+   "line_gain": 1.5,
+   "ink_ceiling": 0.92,
+   "shadow_min": 40.0
+  },
+  {
+   "name": "ear",
+   "material": "skin",
+   "regions": [
+    11,
+    13,
+    14
+   ],
+   "budget": 34,
+   "lines": 12,
+   "shadow": "source",
+   "min_line": 3,
+   "soft": 1.0
+  },
+  {
+   "name": "face",
+   "material": "skin",
+   "regions": [
+    9,
+    10,
+    12,
+    43,
+    44,
+    112,
+    113,
+    114
+   ],
+   "budget": 90,
+   "lines": 30,
+   "shadow": "source",
+   "line_gain": 0.75,
+   "min_line": 4.0,
+   "accent": 0.08,
+   "soft": 1.0,
+   "shadow_min": 140.0,
+   "ink_ceiling": 0.82
+  },
+  {
+   "name": "hair_front",
+   "material": "hair",
+   "kind": "hair",
+   "regions": [
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    31,
+    32,
+    34,
+    35,
+    36,
+    37,
+    39,
+    145
+   ],
+   "budget": 420,
+   "lines": 140,
+   "light": "source",
+   "band_soft": 0.4,
+   "line_gain": 1.1,
+   "min_line": 7,
+   "light_bias": 0.7,
+   "soft": 1.6
+  },
+  {
+   "name": "tie",
+   "material": "tie",
+   "regions": [
+    59
+   ],
+   "budget": 24,
+   "lines": 6,
+   "shadow": "none"
+  },
+  {
+   "name": "staff",
+   "material": "wood",
+   "kind": "wood",
+   "regions": [
+    111,
+    117,
+    124,
+    155,
+    156
+   ],
+   "budget": 160,
+   "lines": 6,
+   "shadow": "source",
+   "tuck": 46,
+   "light": "source",
+   "soft": 1.2,
+   "poly": [
+    [
+     59.8,
+     179.6
+    ],
+    [
+     80.2,
+     160.4
+    ],
+    [
+     988.2,
+     1122.4
+    ],
+    [
+     967.8,
+     1141.6
+    ]
+   ],
+   "straighten": 1.3
+  },
+  {
+   "name": "hand_l",
+   "material": "skin",
+   "regions": [
+    16,
+    18,
+    116,
+    121
+   ],
+   "poly": [
+    [
+     215,
+     318
+    ],
+    [
+     320,
+     318
+    ],
+    [
+     320,
+     436
+    ],
+    [
+     215,
+     436
+    ]
+   ],
+   "budget": 140,
+   "lines": 40,
+   "shadow": "source",
+   "line_gain": 0.8,
+   "min_line": 5.0,
+   "ink_ceiling": 0.72,
+   "soft": 1.2
+  },
+  {
+   "name": "hand_r",
+   "material": "skin",
+   "regions": [
+    17,
+    123
+   ],
+   "poly": [
+    [
+     520,
+     640
+    ],
+    [
+     606,
+     640
+    ],
+    [
+     630,
+     722
+    ],
+    [
+     590,
+     745
+    ],
+    [
+     520,
+     745
+    ]
+   ],
+   "budget": 140,
+   "lines": 40,
+   "shadow": "source",
+   "line_gain": 0.8,
+   "min_line": 4.0,
+   "ink_ceiling": 0.72,
+   "soft": 1.4
+  },
+  {
+   "name": "eye_l",
+   "material": "iris",
+   "feature": "eye",
+   "box": [
+    437,
+    246,
+    30,
+    23
+   ]
+  },
+  {
+   "name": "eye_r",
+   "material": "iris",
+   "feature": "eye",
+   "box": [
+    484,
+    230,
+    40,
+    26
+   ]
+  }
+ ]
+}

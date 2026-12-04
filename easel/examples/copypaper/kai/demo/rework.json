@@ -1,0 +1,44 @@
+{
+ "actions": [
+  {
+   "kind": "recolor",
+   "part": "top",
+   "color": "#7a3b7e"
+  },
+  {
+   "kind": "replace",
+   "part": "hand_l",
+   "with": [
+    {
+     "op": "hand",
+     "id": "kai_hand_l",
+     "side": "r",
+     "at": [
+      283,
+      438
+     ],
+     "L": 136,
+     "pose": "grip",
+     "grip": {
+      "at": [
+       266,
+       382
+      ],
+      "dir": 46.9,
+      "radius": 0.095,
+      "back": [
+       -0.2,
+       -0.3,
+       0.9
+      ],
+      "thumb_sign": -1
+     },
+     "fill": "skin",
+     "shade": "skin.shadow",
+     "line": "ink_skin",
+     "weight": 1.0
+    }
+   ]
+  }
+ ]
+}

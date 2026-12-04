@@ -1,0 +1,24 @@
+{
+ "pen_brush": 1,
+ "name": "Watercolor",
+ "mode": "ribbon",
+ "size": 10,
+ "size_effector": {
+  "min": 0.5,
+  "pressure": 0.4
+ },
+ "taper": {
+  "in": 15,
+  "out": 20,
+  "unit": "percent"
+ },
+ "watercolor": {
+  "edge": 0.12,
+  "edge_opacity": 0.8,
+  "fill_opacity": 0.4,
+  "edge_tone": 0.85
+ },
+ "stabilize": {
+  "amount": 0.4
+ }
+}

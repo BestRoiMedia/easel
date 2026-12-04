@@ -1,0 +1,76 @@
+{
+ "updates": [
+  {
+   "section": 15,
+   "text": "Palm, thumb base, knuckle, and finger-segment construction.",
+   "status": "done",
+   "evidence": "hands.py: palm rings + thenar/hypothenar pads, MCP row with arc, three-segment fingers, separate thumb chain from CMC; closed grips and poses read in the review renders (back, palm, thumb, pinky views)"
+  },
+  {
+   "section": 15,
+   "text": "Finger grouping and simplification.",
+   "status": "partial",
+   "evidence": "hands.py LOD by size: under 26 px L one mass, under 58 px no nails/creases, full above; tests tiny_hand_groups_to_one_mass, small_hand_has_no_marks, big_hand_has_nails_and_creases; thresholds estimated from review crops"
+  },
+  {
+   "section": 15,
+   "text": "Relaxed, open, pointing, clasped, and gripping poses.",
+   "status": "partial",
+   "evidence": "hand op poses relaxed/open/flat/point/fist/claw/pinch/clasped/grip; bone lengths tested on all; clasped is a single hand pose only, no interlaced two-hand fingers"
+  },
+  {
+   "section": 15,
+   "text": "Perspective-aware finger overlap.",
+   "status": "done",
+   "evidence": "forms split by the shaft plane and sorted by 3D depth, weak perspective via lens or the rig camera; tests perspective_changes_projection, finger_foreshortens_toward_viewer, fingers_cross_in_front_of_shaft"
+  },
+  {
+   "section": 15,
+   "text": "Thumb placement and opposition.",
+   "status": "done",
+   "evidence": "solve_grip FABRIK thumb outside the finger stack, on top of index/middle; measured landing_frac .71-1.3 (book .26-.72 met only on thin shafts, reach-limited), cross 55-89 deg; tests thumb_on_top_*, checks CONTACT_THUMB"
+  },
+  {
+   "section": 15,
+   "text": "Grip geometry around objects.",
+   "status": "done",
+   "evidence": "solve_grip (MCP+PIP search, DIP .35 of PIP cap 25, PIP row converge .88, band fractions) on cylinders R .06-.13 L; held_prop two-handed staff; tests solver cases; renders final_grips, zoomstaff"
+  },
+  {
+   "section": 15,
+   "text": "Front-to-back ordering of hand and object.",
+   "status": "done",
+   "evidence": "forms partitioned against the shaft by 3D depth, painted on hand back/front layers with the prop between; check CONTACT_FRONT_BACK, tests palm_toward_viewer_*, back_of_hand_*, planted_layer_order_front_back"
+  },
+  {
+   "section": 15,
+   "text": "Contact pressure and compression.",
+   "status": "partial",
+   "evidence": "finger pad compression in the tip radius (.15, estimated, not drawn as a shape change), soft contact band on the prop under the fingers (held_prop); no fingertip flattening drawn"
+  },
+  {
+   "section": 15,
+   "text": "Foot arches, heels, toes, and ankle landmarks.",
+   "status": "done",
+   "evidence": "foot3d sphere-graph foot with DATA/characters and DATA/hands landmarks; arch line inner side, malleoli inner higher, toes row and nails; tests foot_view_*, arch_line_on_inner_side, toes_form_a_row"
+  },
+  {
+   "section": 15,
+   "text": "Shoes fitted to feet.",
+   "status": "partial",
+   "evidence": "shoe/boot/sandal built from the same skeleton with foot.json envelope (.04/.08/.06), sole and heel block; test shoe_fits_over_foot; boot shaft does not fit the figure's calf width yet"
+  },
+  {
+   "section": 15,
+   "text": "Ground contact.",
+   "status": "done",
+   "evidence": "foot3d ground/contact_shadow options, FOOT_GROUND check with planted floating foot test; rig foot attaches to the figure ankle"
+  },
+  {
+   "section": 15,
+   "text": "Automatic close-up checks for difficult interactions.",
+   "status": "partial",
+   "evidence": "checks/contact.py: gap, penetration, order, PIP row, DIP, thumb, front/back layers, prop off hand, wrist attach, ground + `closeups` crop boxes in stats; visual judgment still needs looking"
+  }
+ ]
+}

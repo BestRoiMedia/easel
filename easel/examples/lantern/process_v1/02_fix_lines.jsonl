@@ -1,0 +1,2 @@
+{"op":"edit","target":"corbel","set":{"gesture":{"points":[[39,230.5],[51,230.5],[49.5,246],[46.5,256],[45,259],[43.5,256],[40.5,246]],"tension":0.25}},"label":"corbel_front_view"}
+{"op":"edit","target":"handle","set":{"gesture":{"r":[21,33]},"weight":1.9}}

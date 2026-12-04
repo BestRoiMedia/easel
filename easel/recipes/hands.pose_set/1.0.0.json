@@ -1,0 +1,355 @@
+{
+ "id": "hands.pose_set",
+ "version": "1.0.0",
+ "domain": "hands",
+ "title": "Standalone hand poses",
+ "summary": "One hand per pose from the jointed hand solve: relaxed, open, flat, point, fist. Reads best at 150 pixels hand length and up.",
+ "canvas": {
+  "w": "=cell*len(poses)+30",
+  "h": "=cell+50",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {},
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "cell": {
+   "type": "number",
+   "default": 170,
+   "min": 110,
+   "max": 360,
+   "source": "estimated",
+   "note": ""
+  },
+  "L": {
+   "type": "number",
+   "default": 110,
+   "min": 34,
+   "max": 260,
+   "source": "estimated",
+   "note": "hand length in document units; at L 34 and ppu 2 fingers still separate but details are tiny"
+  },
+  "side": {
+   "type": "enum",
+   "default": "r",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "r",
+    "l"
+   ]
+  },
+  "poses": {
+   "type": "list",
+   "default": [
+    "relaxed",
+    "open",
+    "flat",
+    "point",
+    "fist"
+   ],
+   "source": "choice",
+   "note": ""
+  },
+  "roll": {
+   "type": "number",
+   "default": 0,
+   "min": -180,
+   "max": 180,
+   "source": "estimated",
+   "note": ""
+  },
+  "yaw": {
+   "type": "number",
+   "default": 0,
+   "min": -50,
+   "max": 50,
+   "source": "estimated",
+   "note": ""
+  },
+  "skin": {
+   "type": "color",
+   "default": "#e9c8ae",
+   "source": "choice",
+   "note": ""
+  },
+  "prop": {
+   "type": "color",
+   "default": "#8a6642",
+   "source": "choice",
+   "note": ""
+  },
+  "view": {
+   "type": "enum",
+   "default": "back",
+   "source": "book",
+   "note": "",
+   "values": [
+    "back",
+    "palm",
+    "thumb",
+    "pinky"
+   ]
+  },
+  "key_x": {
+   "type": "number",
+   "default": -0.55,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": ""
+  },
+  "cast_shadow": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": "true stamps a drop shadow behind standalone hands"
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette and layers",
+   "check": "skin ramp present",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "skin": {
+       "base": "=skin",
+       "shadow": "=mix(skin,'#a8505a',.3)"
+      },
+      "wood": {
+       "base": "=prop",
+       "shadow": "=mix(prop,'#000000',.32)"
+      }
+     }
+    },
+    {
+     "op": "layer",
+     "name": "hands",
+     "kind": "vector"
+    },
+    {
+     "op": "light_guide",
+     "id": "key",
+     "as": "key",
+     "dir": [
+      "=key_x",
+      -0.75,
+      0.6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hands",
+   "title": "Hands from the joint solve",
+   "check": "five fingers in order, thumb opposed, palm one mass",
+   "ops": [
+    {
+     "$each": "poses",
+     "as": "pose",
+     "do": [
+      {
+       "op": "hand",
+       "id": "{{p}}h{{i}}",
+       "layer": "hands",
+       "side": "=side",
+       "at": [
+        "=cell*.5+cell*i+15",
+        "=cell*.9"
+       ],
+       "L": "=L",
+       "pose": "=pose",
+       "view": "=view",
+       "roll": "=roll",
+       "yaw": "=yaw"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light",
+   "title": "Key light as painted shapes owned by each hand",
+   "check": "the shade side is consistent across the row and agrees with the key",
+   "ops": [
+    {
+     "op": "light_pass",
+     "id": "{{p}}hands_lp",
+     "layers": [
+      "hands"
+     ],
+     "treatment": "cel",
+     "cast": "=cast_shadow",
+     "contact": "=cast_shadow"
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "back",
+   "params": {
+    "view": "back"
+   }
+  },
+  {
+   "name": "palm",
+   "params": {
+    "view": "palm"
+   }
+  },
+  {
+   "name": "turned",
+   "params": {
+    "view": "back",
+    "yaw": 35
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "key_x": -0.55
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "key_x": 0.55
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "layer",
+   "light_guide",
+   "hand",
+   "light_pass"
+  ],
+  "templates": [
+   "templates/hand.json"
+  ],
+  "recipes": []
+ },
+ "assumptions": [
+  "Standalone hands: not on a figure, so wrists are not connected to arms."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Finger order, joint limits",
+    "source": "hands.py header; DATA/hands",
+    "kind": "book"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "L 60-260 tested; a hand of L 34 at ppu 2 still separates the fingers but details get small",
+    "basis": "read of the L=34 render"
+   }
+  ],
+  "choices": [
+   {
+    "text": "cel shade",
+    "why": "reads at small size"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "hand_drop_shadow",
+   "what": "With cast shadows on, each standalone hand stamps a dark shadow patch behind it, as if pasted on a card.",
+   "cause": "light_pass casts onto the canvas for items with nothing behind them.",
+   "correction": "cast false when there is no receiving surface; the key still shapes the fingers.",
+   "evidence": [
+    "recipes/hands.pose_set/failures/hand_drop_shadow_bad.png"
+   ],
+   "benchmark": "R02",
+   "bad": {
+    "cast_shadow": true
+   },
+   "good": {
+    "cast_shadow": false
+   },
+   "detector": null,
+   "note": "seen on the first render of this recipe; judged by looking"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "dark_skin_palm",
+    "params": {
+     "view": "palm",
+     "skin": "#7c5238",
+     "poses": [
+      "relaxed",
+      "open",
+      "fist"
+     ]
+    }
+   },
+   {
+    "name": "left_hand_turned",
+    "params": {
+     "side": "l",
+     "yaw": 30,
+     "roll": 40,
+     "poses": [
+      "point",
+      "flat"
+     ],
+     "skin": "#f2d7c5",
+     "L": 140
+    }
+   },
+   {
+    "name": "small_thumb_view",
+    "params": {
+     "view": "thumb",
+     "L": 80,
+     "cell": 120,
+     "skin": "#c8a085"
+    }
+   }
+  ],
+  "gates": []
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {
+    "poses": [
+     "relaxed",
+     "fist"
+    ],
+    "cell": 130,
+    "L": 90
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

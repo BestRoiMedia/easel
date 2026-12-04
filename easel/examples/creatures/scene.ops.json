@@ -1,0 +1,215 @@
+{
+ "canvas": [
+  1400,
+  900
+ ],
+ "ops": [
+  {
+   "op": "palette",
+   "colors": {
+    "ink": "#231d1c",
+    "skin": {
+     "base": "#e4b48e",
+     "shadow": "#b57e63"
+    },
+    "cloth": {
+     "base": "#567ea8",
+     "shadow": "#3a5574"
+    },
+    "apple": "#c0392b",
+    "hair": "#6a4023",
+    "grass": "#a7ab74"
+   }
+  },
+  {
+   "op": "layer",
+   "name": "bg",
+   "kind": "vector"
+  },
+  {
+   "op": "layer",
+   "name": "body",
+   "kind": "vector"
+  },
+  {
+   "op": "shape",
+   "id": "ground",
+   "layer": "bg",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     0,
+     730,
+     1400,
+     170
+    ]
+   },
+   "fill": "grass",
+   "line": null
+  },
+  {
+   "op": "creature",
+   "name": "horse",
+   "species": "horse",
+   "at": [
+    500,
+    790
+   ],
+   "scale": 430,
+   "gait": "stand",
+   "expression": "calm",
+   "head_pitch": -24,
+   "neck": -26
+  },
+  {
+   "op": "figure",
+   "name": "mira",
+   "root": [
+    985,
+    509.7294832667926
+   ],
+   "hu": 76.0,
+   "build": "heroine_avg",
+   "style": "hero",
+   "layer": "pose",
+   "rig": {
+    "yaw": -68,
+    "stance": {
+     "type": "contrapposto",
+     "weight": "l"
+    },
+    "neck": {
+     "turn": -6
+    },
+    "reach": {
+     "hand_l": {
+      "to": [
+       0,
+       0.07740941824591821,
+       1.5186633055805459
+      ]
+     }
+    }
+   }
+  },
+  {
+   "op": "body",
+   "figure": "mira",
+   "id": "mira",
+   "layer": "body"
+  },
+  {
+   "op": "garment",
+   "figure": "mira",
+   "id": "mira_dress",
+   "type": "dress",
+   "layer": "costume",
+   "fill": "cloth"
+  },
+  {
+   "op": "shape",
+   "id": "hair_mass",
+   "layer": "body",
+   "shape": {
+    "type": "poly",
+    "points": [
+     [
+      950.0893634429298,
+      288.12980535288693
+     ],
+     [
+      962.3253634429299,
+      267.15380535288693
+     ],
+     [
+      986.7973634429298,
+      260.1618053528869
+     ],
+     [
+      1009.5213634429298,
+      274.1458053528869
+     ],
+     [
+      1018.2613634429298,
+      302.1138053528869
+     ],
+     [
+      1027.00136344293,
+      331.8298053528869
+     ],
+     [
+      1028.7493634429297,
+      359.79780535288694
+     ],
+     [
+      1014.7653634429298,
+      361.54580535288693
+     ],
+     [
+      1000.7813634429298,
+      345.8138053528869
+     ],
+     [
+      990.2933634429298,
+      326.58580535288695
+     ],
+     [
+      979.8053634429298,
+      309.10580535288693
+     ],
+     [
+      971.0653634429298,
+      295.1218053528869
+     ],
+     [
+      962.3253634429299,
+      290.57700535288694
+     ]
+    ]
+   },
+   "fill": "hair"
+  },
+  {
+   "op": "shape",
+   "id": "eye",
+   "layer": "body",
+   "shape": {
+    "type": "ellipse",
+    "c": [
+     962.3253634429299,
+     302.1138053528869
+    ],
+    "r": [
+     2.6,
+     3.6
+    ]
+   },
+   "fill": "ink"
+  },
+  {
+   "op": "shape",
+   "id": "apple",
+   "layer": "body",
+   "shape": {
+    "type": "ellipse",
+    "c": [
+     868.59,
+     491.63
+    ],
+    "r": [
+     20,
+     19
+    ]
+   },
+   "fill": "apple"
+  },
+  {
+   "op": "creature_contact",
+   "name": "feeding",
+   "a": "cr.horse.nose",
+   "b": "fig.mira.wr_n",
+   "tol": 62,
+   "relation": "feeds"
+  }
+ ]
+}

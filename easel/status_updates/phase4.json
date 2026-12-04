@@ -1,0 +1,76 @@
+{
+ "updates": [
+  {
+   "section": 8,
+   "text": "Editable cubic and quadratic B\u00e9zier curves.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Original control points retained throughout the workflow.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Smooth, corner, cusp, and mixed joins.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Tangent and curvature constraints.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Shared boundaries and endpoints.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Open and closed paths.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Compound paths and holes.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Robust unions, intersections, differences, and offsets.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Variable-width ribbons and tubes.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Simplification that preserves meaningful shape features.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Accurate bounds, intersections, and nearest-point queries.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  },
+  {
+   "section": 8,
+   "text": "Predictable behavior with small features and self-intersections.",
+   "status": "partial",
+   "evidence": "easel/curves.py, tests/test_curves.py 68/68; not yet in the drawing workflow (phase 6)"
+  }
+ ]
+}

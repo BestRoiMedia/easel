@@ -1,0 +1,780 @@
+{
+ "pen": 1,
+ "w": 256,
+ "h": 320,
+ "seed": 11,
+ "light": [
+  -0.62,
+  -0.78
+ ],
+ "palette": {
+  "ink": "#1d1520",
+  "iron": "#454a5c",
+  "brass": "#c9933a",
+  "glass": {
+   "base": "#ffcf6e",
+   "shadow": "#f3a447",
+   "deep": "#e07b35"
+  },
+  "flame": "#ff8a3d",
+  "core": "#fff3c4",
+  "wax": "#efe2c7"
+ },
+ "weights": {
+  "outer": 5.2,
+  "inner": 2.4,
+  "detail": 1.4,
+  "hair": 0.8
+ },
+ "parts": [
+  {
+   "id": "glow",
+   "glow": {
+    "c": [
+     128,
+     168
+    ],
+    "r": 118,
+    "color": "glass.highlight",
+    "rings": 7,
+    "opacity": 0.55
+   }
+  },
+  {
+   "id": "cast_shadow",
+   "flat": {
+    "type": "ellipse",
+    "c": [
+     132,
+     290
+    ],
+    "r": [
+     64,
+     9
+    ]
+   },
+   "color": "ink",
+   "opacity": 0.2
+  },
+  {
+   "id": "handle",
+   "shape": {
+    "type": "tube",
+    "points": [
+     [
+      107,
+      70
+     ],
+     [
+      103,
+      42
+     ],
+     [
+      128,
+      20
+     ],
+     [
+      153,
+      42
+     ],
+     [
+      149,
+      70
+     ]
+    ],
+    "widths": [
+     6,
+     7,
+     7.5,
+     7,
+     6
+    ],
+    "round": 0.55,
+    "rotate": 4,
+    "origin": [
+     128,
+     70
+    ]
+   },
+   "fill": "iron",
+   "shade": {
+    "cel": 0.12,
+    "highlight": "band",
+    "hl_size": 0.04
+   }
+  },
+  {
+   "id": "glass",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     97,
+     102,
+     62,
+     128
+    ],
+    "r": 5,
+    "wobble": 0.6
+   },
+   "fill": "glass",
+   "shade": {
+    "cel": 0.2,
+    "deep": 0.07
+   },
+   "line": "detail",
+   "marks": [
+    {
+     "points": [
+      [
+       107,
+       118
+      ],
+      [
+       105,
+       160
+      ],
+      [
+       106,
+       205
+      ]
+     ],
+     "weight": 3.2,
+     "brush": "marker",
+     "color": "glass.highlight",
+     "opacity": 0.85,
+     "taper": [
+      0.3,
+      0.4
+     ]
+    },
+    {
+     "points": [
+      [
+       114,
+       116
+      ],
+      [
+       113,
+       135
+      ]
+     ],
+     "weight": 1.6,
+     "brush": "marker",
+     "color": "glass.highlight",
+     "opacity": 0.8,
+     "taper": [
+      0.3,
+      0.5
+     ]
+    }
+   ],
+   "line_color": "glass.deep"
+  },
+  {
+   "id": "glass_glow",
+   "shape": {
+    "type": "intersection",
+    "of": [
+     {
+      "type": "ellipse",
+      "c": [
+       129,
+       170
+      ],
+      "r": [
+       30,
+       52
+      ]
+     },
+     {
+      "type": "rect",
+      "xywh": [
+       99,
+       104,
+       58,
+       124
+      ]
+     }
+    ]
+   },
+   "fill": "glass.light",
+   "line": null,
+   "silhouette": false,
+   "opacity": 0.85
+  },
+  {
+   "id": "glass_floor",
+   "shape": {
+    "type": "ellipse",
+    "c": [
+     128,
+     227
+    ],
+    "r": [
+     28,
+     4
+    ]
+   },
+   "fill": "glass.deep",
+   "line": null,
+   "silhouette": false,
+   "opacity": 0.8
+  },
+  {
+   "id": "candle",
+   "shape": {
+    "type": "blob",
+    "points": [
+     [
+      118,
+      190
+     ],
+     [
+      129,
+      186
+     ],
+     [
+      139,
+      190
+     ],
+     [
+      140,
+      228
+     ],
+     [
+      117,
+      228
+     ]
+    ],
+    "tension": 0.75
+   },
+   "fill": "wax",
+   "shade": {
+    "cel": 0.3,
+    "highlight": "band"
+   },
+   "line": "detail",
+   "marks": [
+    {
+     "points": [
+      [
+       123,
+       191
+      ],
+      [
+       122.5,
+       199
+      ],
+      [
+       123.5,
+       204
+      ]
+     ],
+     "weight": 2.0,
+     "color": "wax.shadow",
+     "pressure": [
+      1,
+      0.8,
+      1.3
+     ]
+    },
+    {
+     "points": [
+      [
+       134,
+       192
+      ],
+      [
+       134.5,
+       198
+      ]
+     ],
+     "weight": 1.8,
+     "color": "wax.shadow",
+     "pressure": [
+      1,
+      1.2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wick",
+   "stroke": {
+    "points": [
+     [
+      129,
+      189
+     ],
+     [
+      129,
+      183
+     ],
+     [
+      130,
+      180
+     ]
+    ],
+    "weight": 1.6,
+    "taper": [
+     0.0,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "flame",
+   "shape": {
+    "type": "blob",
+    "points": [
+     [
+      134,
+      126
+     ],
+     [
+      135,
+      140
+     ],
+     [
+      140,
+      156
+     ],
+     [
+      139,
+      172
+     ],
+     [
+      130,
+      183
+     ],
+     [
+      120,
+      176
+     ],
+     [
+      118,
+      162
+     ],
+     [
+      124,
+      150
+     ],
+     [
+      129,
+      140
+     ]
+    ],
+    "tension": 0.4
+   },
+   "fill": "flame",
+   "shade": {
+    "cel": 0.16
+   },
+   "line": 1.8,
+   "lift": 0.6,
+   "silhouette": false,
+   "line_color": "glass.deep"
+  },
+  {
+   "id": "flame_core",
+   "shape": {
+    "type": "blob",
+    "points": [
+     [
+      131,
+      148
+     ],
+     [
+      135,
+      163
+     ],
+     [
+      130,
+      177
+     ],
+     [
+      124,
+      167
+     ],
+     [
+      127,
+      158
+     ]
+    ],
+    "tension": 0.35
+   },
+   "fill": "core",
+   "line": null,
+   "silhouette": false
+  },
+  {
+   "id": "post_l",
+   "shape": {
+    "type": "tube",
+    "points": [
+     [
+      98,
+      104
+     ],
+     [
+      97,
+      168
+     ],
+     [
+      98,
+      230
+     ]
+    ],
+    "widths": [
+     9,
+     7.5,
+     9
+    ],
+    "round": 0.3
+   },
+   "fill": "iron",
+   "shade": {
+    "cel": 0.3,
+    "highlight": "band",
+    "hl_size": 0.06
+   }
+  },
+  {
+   "id": "post_r",
+   "shape": {
+    "type": "tube",
+    "points": [
+     [
+      158,
+      104
+     ],
+     [
+      159,
+      168
+     ],
+     [
+      158,
+      230
+     ]
+    ],
+    "widths": [
+     9,
+     7.5,
+     9
+    ],
+    "round": 0.3
+   },
+   "fill": "iron",
+   "shade": {
+    "cel": 0.38,
+    "deep": 0.14
+   },
+   "hatch": {
+    "where": "shadow",
+    "angle": 70,
+    "spacing": 3.2
+   }
+  },
+  {
+   "id": "roof",
+   "shape": {
+    "type": "blob",
+    "points": [
+     [
+      88,
+      100
+     ],
+     [
+      100,
+      84
+     ],
+     [
+      118,
+      72
+     ],
+     [
+      128,
+      69
+     ],
+     [
+      138,
+      72
+     ],
+     [
+      156,
+      84
+     ],
+     [
+      168,
+      100
+     ],
+     [
+      128,
+      103
+     ]
+    ],
+    "tension": 0.5,
+    "wobble": 0.5
+   },
+   "fill": "iron",
+   "shade": {
+    "cel": 0.3,
+    "deep": 0.12,
+    "rim": 0.035,
+    "highlight": "spec",
+    "hl_size": 0.2
+   },
+   "hatch": {
+    "where": "deep",
+    "angle": 30,
+    "spacing": 3.2,
+    "cross": true
+   },
+   "texture": {
+    "type": "speckle",
+    "spacing": 5,
+    "density": 0.45,
+    "r": 0.55
+   },
+   "marks": [
+    {
+     "points": [
+      [
+       112,
+       88
+      ],
+      [
+       115,
+       86
+      ]
+     ],
+     "weight": 2.2
+    },
+    {
+     "points": [
+      [
+       141,
+       86
+      ],
+      [
+       144,
+       88
+      ]
+     ],
+     "weight": 2.2
+    }
+   ]
+  },
+  {
+   "id": "knob",
+   "shape": {
+    "type": "ellipse",
+    "c": [
+     128,
+     67
+    ],
+    "r": [
+     9,
+     6.5
+    ]
+   },
+   "fill": "brass",
+   "shade": {
+    "cel": 0.3,
+    "highlight": "spec",
+    "hl_size": 0.3
+   }
+  },
+  {
+   "id": "roof_rim",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     84,
+     97,
+     88,
+     11
+    ],
+    "r": 4,
+    "wobble": 0.4
+   },
+   "fill": "brass",
+   "shade": {
+    "cel": 0.32,
+    "deep": 0.12,
+    "highlight": "band",
+    "hl_size": 0.09
+   },
+   "marks": [
+    {
+     "points": [
+      [
+       96,
+       102.5
+      ],
+      [
+       96.6,
+       102.5
+      ]
+     ],
+     "weight": 2.6
+    },
+    {
+     "points": [
+      [
+       128,
+       102.5
+      ],
+      [
+       128.6,
+       102.5
+      ]
+     ],
+     "weight": 2.6
+    },
+    {
+     "points": [
+      [
+       160,
+       102.5
+      ],
+      [
+       160.6,
+       102.5
+      ]
+     ],
+     "weight": 2.6
+    }
+   ]
+  },
+  {
+   "id": "base_rim",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     86,
+     226,
+     84,
+     11
+    ],
+    "r": 4,
+    "wobble": 0.4
+   },
+   "fill": "brass",
+   "shade": {
+    "cel": 0.32,
+    "deep": 0.12,
+    "highlight": "band",
+    "hl_size": 0.09
+   },
+   "marks": [
+    {
+     "points": [
+      [
+       98,
+       231.5
+      ],
+      [
+       98.6,
+       231.5
+      ]
+     ],
+     "weight": 2.6
+    },
+    {
+     "points": [
+      [
+       158,
+       231.5
+      ],
+      [
+       158.6,
+       231.5
+      ]
+     ],
+     "weight": 2.6
+    }
+   ]
+  },
+  {
+   "id": "foot",
+   "shape": {
+    "type": "poly",
+    "points": [
+     [
+      94,
+      235
+     ],
+     [
+      162,
+      235
+     ],
+     [
+      156,
+      258
+     ],
+     [
+      100,
+      258
+     ]
+    ],
+    "round": 3,
+    "wobble": 0.5
+   },
+   "fill": "iron",
+   "shade": {
+    "cel": 0.34,
+    "deep": 0.12,
+    "highlight": "band"
+   },
+   "hatch": {
+    "where": "shadow",
+    "angle": 60,
+    "spacing": 3.4
+   },
+   "texture": {
+    "type": "speckle",
+    "spacing": 5,
+    "density": 0.45,
+    "r": 0.55
+   }
+  },
+  {
+   "id": "ao_glass_roof",
+   "occlusion": {
+    "behind": "glass",
+    "front": "roof_rim",
+    "radius": 7,
+    "color": "glass.deep"
+   }
+  },
+  {
+   "id": "ao_glass_base",
+   "occlusion": {
+    "behind": "glass",
+    "front": "base_rim",
+    "radius": 6,
+    "color": "glass.deep"
+   }
+  },
+  {
+   "id": "ao_glass_postl",
+   "occlusion": {
+    "behind": "glass",
+    "front": "post_l",
+    "radius": 4,
+    "color": "glass.deep"
+   }
+  },
+  {
+   "id": "ao_glass_postr",
+   "occlusion": {
+    "behind": "glass",
+    "front": "post_r",
+    "radius": 4,
+    "color": "glass.deep"
+   }
+  }
+ ],
+ "outer_lift": 0.3
+}

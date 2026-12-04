@@ -1,0 +1,130 @@
+{
+ "updates": [
+  {
+   "section": 27,
+   "text": "Skin, hair, fabric, leather, metal, wood, stone, glass, ceramic, and water.",
+   "status": "partial",
+   "evidence": "materials.MATERIALS table (plus satin, velvet, sheer, gold; artdirection names resolve); sampler of 12 materials on sphere, cylinder and folded swatch in cel and soft, viewed full and in crops; tests *_makes_marks, *_marks_clipped_to_owner; NOT done: swatches read; on a figure only skin, hair, satin and gold were tried, and the large hair mass still reads flat"
+  },
+  {
+   "section": 27,
+   "text": "Roughness and highlight behavior.",
+   "status": "done",
+   "evidence": "roughness sets the Blinn/Ward lobe; roughness_sweep test: larger with roughness, on the lit side"
+  },
+  {
+   "section": 27,
+   "text": "Surface-oriented highlights.",
+   "status": "done",
+   "evidence": "highlights are functions of the surface normal, not stickers: cylinder streak follows a tilted axis (test streak_follows_turned_axis), moves with the light through update (highlight_moves_with_the_light); hair and satin anisotropic"
+  },
+  {
+   "section": 27,
+   "text": "Transparency and translucency.",
+   "status": "partial",
+   "evidence": "glass and water redraw what is behind them bent by the normal, sheer unbent; back-lit thin parts glow; prop scene bottle over a checker, test glass_shows_what_is_behind, refraction_bends_it; tests back_light_glows_through_a_thin_part, sheer_shows_the_body_unbent ; sheer over a stripe viewed and reads; NOT done: the back-lit skin glow is emitted but is invisible in the render, because the warm colour is too close to the base"
+  },
+  {
+   "section": 27,
+   "text": "Reflections constrained by receiving geometry.",
+   "status": "done",
+   "evidence": "rays hit caster cards: floor reflection below the contact line and clipped to the receiver; prop scene floor; tests reflection_inside_receiver, reflection_below_contact_line, planted REFLECTION_ESCAPE"
+  },
+  {
+   "section": 27,
+   "text": "Satin highlights following folds and tension.",
+   "status": "done",
+   "evidence": "folds are ridges on the height field; satin follows a fold edit through update (test satin_highlight_follows_a_fold_edit); portrait dress in cel and soft viewed in close-up"
+  },
+  {
+   "section": 27,
+   "text": "Metal reflections that describe planes.",
+   "status": "done",
+   "evidence": "studio environment with horizon band and key-side strip: sphere bends the horizon, cylinder one streak along the axis, bevel plate reads one plane per face; tests plate_centre_reads_one_plane, cylinder_streak_runs_along_it"
+  },
+  {
+   "section": 27,
+   "text": "Texture scale tied to object size and perspective.",
+   "status": "done",
+   "evidence": "texture sampled in world uv: real_size scales it, spheres compress at the edge, a floor converges with depth; tests larger_world_scale_means_larger_features, floor_texture_converges_with_depth"
+  },
+  {
+   "section": 27,
+   "text": "Style-appropriate simplification.",
+   "status": "done",
+   "evidence": "simplify 0/1/2 keeps fewer marks; cel default 1, soft 0; test three_simplification_levels_reduce_marks"
+  },
+  {
+   "section": 27,
+   "text": "Material changes that preserve construction and lighting.",
+   "status": "done",
+   "evidence": "update of a material_pass swaps only material items; tests swap_keeps_construction, swap_keeps_the_lighting"
+  },
+  {
+   "section": 29,
+   "text": "Hard, firm, soft, broken, and lost edges.",
+   "status": "partial",
+   "evidence": "edge_pass fill and ink modes hard/firm/soft/broken/lost by rule or span; edge demo and prop scene viewed; test all_modes_applied_through_spans; NOT done: all modes exist and are tested, but the one-drawing demo shows lost and broken only weakly"
+  },
+  {
+   "section": 29,
+   "text": "Independent fill-edge and ink-edge treatment.",
+   "status": "done",
+   "evidence": "fill feather is the fill's own alpha, ink is width/opacity of the line; fill:false and ink:false leave the other untouched (fill_only_leaves_ink_untouched, ink_only_leaves_fill_untouched); an intact line keeps its fill edge so no halo"
+  },
+  {
+   "section": 29,
+   "text": "Focal emphasis.",
+   "status": "partial",
+   "evidence": "focal point sharpens a step within focal_r; test focal_edges_sharper_than_far; focal context recorded for checks; NOT done: measured on one ball, not on a full scene"
+  },
+  {
+   "section": 29,
+   "text": "Contact edges versus turning surfaces.",
+   "status": "done",
+   "evidence": "boundary roles contact/occlusion/turning/structural from the surface labels, stand_on and relations; tests turning_and_contact_roles, contact_edge_carries_weight, turning_edge_is_not_hard"
+  },
+  {
+   "section": 29,
+   "text": "Structural edges versus texture edges.",
+   "status": "done",
+   "evidence": "ink lines classified structural or texture by length vs owner area and role names; test structural_and_texture_lines_classified"
+  },
+  {
+   "section": 29,
+   "text": "Selective contour omission.",
+   "status": "done",
+   "evidence": "lost ink only where L* across the edge is below lost_l and away from the focal point; tests lost_only_where_value_closes_the_shape, planted EDGE_LOST_UNDEFENDED"
+  },
+  {
+   "section": 29,
+   "text": "Local sharpening and softening.",
+   "status": "done",
+   "evidence": "edge_pass spans {at, r, fill, ink} sharpen or soften locally; test all_modes_applied_through_spans"
+  },
+  {
+   "section": 29,
+   "text": "Detail budgets by subject and depth.",
+   "status": "partial",
+   "evidence": "edge_pass budget by focal/subject/far keeps marks nearest the focal point; tests budget_cuts_far_texture, budget_keeps_focal_detail; NOT done: enforced and counted in tests; not reviewed in a picture"
+  },
+  {
+   "section": 29,
+   "text": "Atmospheric edge treatment.",
+   "status": "partial",
+   "evidence": "surface depth softens ink and widens fill feather; test depth_softens_ink; prop scene far surfaces viewed; NOT done: ink and feather respond to depth in tests; a high-contrast far edge keeps a hard fill, and no fog-depth scene was reviewed"
+  },
+  {
+   "section": 29,
+   "text": "Checks for uniformly hard contours and competing detail.",
+   "status": "done",
+   "evidence": "checks/edges.py EDGE_UNIFORM_CONTOUR, EDGE_LOST_UNDEFENDED, DETAIL_COMPETE, MATERIAL_FLAT, REFLECTION_ESCAPE with planted cases; speed.py reports edge_broken"
+  },
+  {
+   "section": 29,
+   "text": "Protection of intentional crispness in clean styles.",
+   "status": "done",
+   "evidence": "style clean/cel keeps fills untouched and ink present; EDGE_MONO/EDGE_RUN suppressed; planted EDGE_CRISP_SOFTENED; tests clean_* and speed_protects_clean_contours"
+  }
+ ]
+}

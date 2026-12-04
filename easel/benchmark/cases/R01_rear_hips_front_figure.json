@@ -1,0 +1,25 @@
+{
+ "id": "R01",
+ "kind": "regression",
+ "title": "Rear hips drawn on a front-facing figure",
+ "brief": "Kai, a staff fighter in a lunge, pelvis turned to the viewer (about 25 degrees off front), wearing a crop top, sash and fitted leggings.",
+ "failure": "Mitch's verdict on Kai v3: the hips read as seen from behind. The pelvis was a round egg with the near thigh wrapping over it and one bowed arc under it, so the front of the figure had a rear end. The pose said front; the drawing said back.",
+ "source": {"caught_by": "Mitch", "version": "Kai v3 (before) corrected in v4", "where": "README.md section 'Full book data and per-segment facing'; commits 6a0a8e8, 1d3ee14"},
+ "evidence": [
+  {"path": "examples/kai/rounds/F_hips_before_after.png", "shows": "left v3: round pelvis, thigh over it, arc below reading as buttocks; right v4: creases to the centre, seam, navel, knot on the front hip"},
+  {"path": "examples/kai/rounds/F_construction_facing.png", "shows": "the construction with per-segment facing"}
+ ],
+ "replay": {"bad": {"ops": "examples/kai/kai_anime_v3.ops.jsonl", "canvas": [320, 420], "ppu": 2, "seed": 31}, "fixed": {"ops": "examples/kai/kai_anime_v4.ops.jsonl", "canvas": [320, 420], "ppu": 2, "seed": 31},
+            "note": "replay with `easel.py new` then `batch`. Canvas and seed come from examples/kai/variants.sh; v3's real seed is not recorded, so treat the pixels as equivalent, not identical."},
+ "expected": "A front or three-quarter-front pelvis shows thigh-top creases that meet at the centre, a centre seam or fold, the belly continuing down into the hips, and garment details (sash knot, waistband) on the front. No single large bowed arc under the hips.",
+ "engine_construction": true,
+ "automatic": [
+  {"id": "facing_gate", "kind": "engine_codes", "codes": ["FACING_MISMATCH"], "applies_if": "figure", "what": "the figure spec's segment facings contradict the drawn cues (a front pelvis over the undeclared round-egg pelvis, or front and back cues together)", "confidence": "high", "calibration_n": 2, "limits": "reads the figure spec, so it only proves the construction is consistent; a hand-drawn figure with no figure op is UNMEASURED, and a correct spec can still be drawn badly."},
+  {"id": "hip_arc", "kind": "engine_codes", "codes": ["HIP_ARC_REAR"], "applies_if": "figure", "what": "the finished render has one long horizontal bowed edge near the hips (rasterfacing.py)", "confidence": "low", "calibration_n": 4, "limits": "fitted on 4 of our own Kai renders (2 right, 2 wrong); never a gate, per rasterfacing.py. A bow from a belt or skirt hem can trigger it."}
+ ],
+ "requires_looking": ["whether the hip area actually reads as the front of the body at viewing size", "whether thigh creases meet convincingly at the centre", "whether the pelvis shape matches the declared turn", "appeal of the shape; the checks say nothing about it"],
+ "required_crops": [
+  {"name": "hips", "why": "front or rear reading is decided here", "anchors": ["fig.*.pelvis", "body.*.crotch"], "box_heads": [3.2, 2.6], "offset_heads": [0, 0.1], "fallback_frac": [0.2, 0.4, 0.6, 0.35]},
+  {"name": "torso_to_knee", "why": "the hips only read correctly in the context of belly, waist and thighs", "anchors": ["fig.*.waist", "body.*.waist_c"], "box_heads": [4.2, 4.6], "offset_heads": [0, 1.4], "fallback_frac": [0.1, 0.25, 0.8, 0.55]}
+ ]
+}

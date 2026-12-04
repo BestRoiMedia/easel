@@ -1,0 +1,436 @@
+{
+ "id": "hair.volume_styles",
+ "version": "1.0.0",
+ "domain": "hair",
+ "title": "Hair as constructed volume on the head op",
+ "summary": "Twelve hairstyles built as masses, tiers and locks on the skull, with a parting and locks that root in the mass. The R04 correction for helmet and ribbon hair.",
+ "canvas": {
+  "w": "=w",
+  "h": "=w*1.15",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {
+  "head_pal": {
+   "skin": "=skin",
+   "skin_shade": "=mix(skin,'#a8505a',.3)",
+   "skin_deep": "=mix(skin,'#7a3040',.42)",
+   "skin_line": "=mix(skin,'#3a1a24',.55)",
+   "blush": "=mix(skin,'#ee5a78',.42)",
+   "lip": "=mix(skin,'#c23a5c',.62)",
+   "iris": "=iris",
+   "iris_deep": "=mix(iris,'#07201e',.62)",
+   "iris_lit": "=mix(iris,'#ffffff',.6)",
+   "iris_rim": "=mix(iris,'#07201e',.75)",
+   "hair": "=hair",
+   "hair_dk": "=mix(hair,'#160a26',.2)",
+   "hair_deep": "=mix(hair,'#160a26',.42)",
+   "hair_mid": "=mix(hair,'#ffffff',.14)",
+   "hair_lit": "=mix(hair,'#ffffff',.42)",
+   "brow": "=mix(hair,'#160a26',.25)"
+  }
+ },
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "w": {
+   "type": "number",
+   "default": 480,
+   "min": 240,
+   "max": 1200,
+   "source": "estimated",
+   "note": ""
+  },
+  "h": {
+   "type": "number",
+   "default": 200,
+   "min": 120,
+   "max": 500,
+   "source": "estimated",
+   "note": ""
+  },
+  "at_x": {
+   "type": "number",
+   "default": 240,
+   "min": 0,
+   "max": 1400,
+   "source": "estimated",
+   "note": ""
+  },
+  "at_y": {
+   "type": "number",
+   "default": 230,
+   "min": 0,
+   "max": 1400,
+   "source": "estimated",
+   "note": ""
+  },
+  "yaw": {
+   "type": "number",
+   "default": -25,
+   "min": -70,
+   "max": 70,
+   "source": "estimated",
+   "note": ""
+  },
+  "style": {
+   "type": "enum",
+   "default": "long_swept",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "long_swept",
+    "curtain",
+    "bob",
+    "short",
+    "pixie",
+    "spiky",
+    "bun",
+    "ponytail",
+    "braids",
+    "curly",
+    "coily",
+    "locs"
+   ]
+  },
+  "wind_x": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "wind push"
+  },
+  "flyaway_n": {
+   "type": "int",
+   "default": 0,
+   "min": 0,
+   "max": 6,
+   "source": "choice",
+   "note": "thin accent strands; the recorded ribbon defect is the loose kind (R04), which this engine's rooted strands do not reproduce"
+  },
+  "volume": {
+   "type": "number",
+   "default": 1.0,
+   "min": 0.7,
+   "max": 1.3,
+   "source": "estimated",
+   "note": "hair clearance factor"
+  },
+  "skin": {
+   "type": "color",
+   "default": "#e9c8ae",
+   "source": "choice",
+   "note": ""
+  },
+  "hair": {
+   "type": "color",
+   "default": "#7f2654",
+   "source": "choice",
+   "note": ""
+  },
+  "iris": {
+   "type": "color",
+   "default": "#2fa37a",
+   "source": "choice",
+   "note": ""
+  },
+  "light_x": {
+   "type": "number",
+   "default": -0.62,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette: hair needs its base and shadow ramp",
+   "check": "hair ramp present",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "skin": {
+       "base": "=skin",
+       "shadow": "=mix(skin,'#a8505a',.3)"
+      },
+      "hair": {
+       "base": "=hair",
+       "shadow": "=mix(hair,'#160a26',.38)"
+      },
+      "white": "#fffaf5",
+      "iris": {
+       "base": "=iris"
+      },
+      "lip": "=mix(skin,'#c23a5c',.6)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "construction",
+   "title": "Skull guide",
+   "check": "parting and hair volume sit on the skull, not on the face",
+   "ops": [
+    {
+     "op": "construct_head",
+     "name": "{{p}}guide",
+     "at": [
+      "=at_x",
+      "=at_y"
+     ],
+     "h": "=h",
+     "view": "3q",
+     "turn": "=yaw",
+     "style": "anime",
+     "type": "heroine"
+    }
+   ]
+  },
+  {
+   "id": "hair",
+   "title": "Head with volume hair: masses, tiers, locks",
+   "check": "crown has real clearance, front locks overlap the face edge; strands root in the mass",
+   "ops": [
+    {
+     "op": "head",
+     "name": "{{p}}h",
+     "at": [
+      "=at_x",
+      "=at_y"
+     ],
+     "h": "=h",
+     "yaw": "=yaw",
+     "expression": "neutral",
+     "light": [
+      "=light_x",
+      -0.62
+     ],
+     "palette": "=head_pal",
+     "hair": {
+      "engine": "volume",
+      "style": "=style",
+      "wind": [
+       "=wind_x",
+       0
+      ],
+      "flyaways": {
+       "n": "=flyaway_n"
+      },
+      "volume": "=volume"
+     }
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "three_quarter",
+   "params": {
+    "yaw": -25
+   }
+  },
+  {
+   "name": "front",
+   "params": {
+    "yaw": 0
+   }
+  },
+  {
+   "name": "other",
+   "params": {
+    "yaw": 40
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "light_x": -0.62
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "light_x": 0.62
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "head",
+   "construct_head"
+  ],
+  "templates": [
+   "templates/head.json"
+  ],
+  "recipes": [
+   "heads.constructed_head"
+  ]
+ },
+ "assumptions": [
+  "Hair sits on a head op skull; for an authored head use the authored bust hair sets instead."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Hair clearance over the skull at least .05 H",
+    "source": "checks/hair.py CLEAR_MIN; NOTES_characters (manga_big p70)",
+    "kind": "book"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "flyaway_n 0-6",
+    "basis": "a conservative limit; 14 did not measure as ribbons but was not judged close up for appeal"
+   },
+   {
+    "text": "volume .7-1.3",
+    "basis": "held-out renders"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Twelve named styles",
+    "why": "cover the benchmark briefs without strands-as-ribbons"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "helmet_hair",
+   "what": "Smooth flat cap with no breaks: looks like a helmet.",
+   "cause": "Low volume and no lock division.",
+   "correction": "Use a volume style with locks and keep volume above .7; the engine reports HAIR_HELMET.",
+   "evidence": [
+    "examples/vesna/vesna_v1@2x.png"
+   ],
+   "benchmark": "R04",
+   "bad": {
+    "style": "pixie",
+    "volume": 0.3
+   },
+   "good": {
+    "style": "long_swept",
+    "volume": 1.0
+   },
+   "detector": {
+    "kind": "engine_codes",
+    "absent": [
+     "HAIR_HELMET",
+     "HAIR_NO_CLEARANCE"
+    ],
+    "pair_expect": "bad_present"
+   }
+  },
+  {
+   "id": "ribbon_hair",
+   "what": "Strand accents float free as even-width ribbons.",
+   "cause": "Too many flyaways, strands not rooted.",
+   "correction": "Limit flyaways to 6; give each strand a root in the mass and taper it (hair engine does this).",
+   "evidence": [
+    "benchmark/evidence/R04_helmet_ribbon_hair/mira_corrected.png"
+   ],
+   "benchmark": "R04",
+   "bad": {
+    "flyaway_n": 14,
+    "style": "long_swept"
+   },
+   "good": {
+    "flyaway_n": 3,
+    "style": "long_swept"
+   },
+   "detector": null,
+   "note": "even 14 flyaways measured 0 long thin pieces: engine strands taper and root, so this recipe does not reproduce ribbons; the pair is rendered and judged by looking"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "afro_front",
+    "params": {
+     "style": "coily",
+     "yaw": 0,
+     "hair": "#2b1c14",
+     "skin": "#7c5238",
+     "iris": "#5b3a20"
+    }
+   },
+   {
+    "name": "braids_side",
+    "params": {
+     "style": "braids",
+     "yaw": 45,
+     "hair": "#a8742c",
+     "skin": "#f2d7c5"
+    }
+   },
+   {
+    "name": "spiky_wind",
+    "params": {
+     "style": "spiky",
+     "yaw": -30,
+     "wind_x": 0.5,
+     "hair": "#3f6cc7",
+     "skin": "#e9c8ae"
+    }
+   },
+   {
+    "name": "ponytail_elder",
+    "params": {
+     "style": "ponytail",
+     "yaw": 15,
+     "hair": "#b9b4a8",
+     "skin": "#c8a085",
+     "flyaway_n": 2
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes",
+    "ignore": [
+     "HAIR_NO_CLEARANCE"
+    ]
+   },
+   {
+    "kind": "benchmark",
+    "check": "hair_ribbon",
+    "spec": {
+     "count_warn": 6
+    }
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {
+    "style": "bob"
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

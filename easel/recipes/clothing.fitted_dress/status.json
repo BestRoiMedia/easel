@@ -1,0 +1,471 @@
+{
+ "id": "clothing.fitted_dress",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "24d442619163095a",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "coat_man",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, PALETTE_OFF, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "DRAPE_FLAT_PATCH",
+           "FILLS_DOUBLE_OUTLINE",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/coat_man.png",
+       "sha": "b4fdc8c8f5940769",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "robe_turned",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_LOCAL, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "COLOR_NO_HUE_SHIFT",
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/robe_turned.png",
+       "sha": "19edde5115bbbb52",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "blouse_v",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/blouse_v.png",
+       "sha": "18e393960cdaa595",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:12:51"
+    },
+    {
+     "auto": "PASS",
+     "body": "24d442619163095a",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "coat_man",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "DRAPE_FLAT_PATCH",
+           "FILLS_DOUBLE_OUTLINE",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/coat_man.png",
+       "sha": "b4fdc8c8f5940769",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "robe_turned",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "COLOR_NO_HUE_SHIFT",
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/robe_turned.png",
+       "sha": "19edde5115bbbb52",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "blouse_v",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/blouse_v.png",
+       "sha": "18e393960cdaa595",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:15:34"
+    },
+    {
+     "auto": "PASS",
+     "body": "bbbd7650f57ffb64",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "coat_man",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "DRAPE_FLAT_PATCH",
+           "FILLS_DOUBLE_OUTLINE",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/coat_man.png",
+       "sha": "b4fdc8c8f5940769",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "robe_turned",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "COLOR_NO_HUE_SHIFT",
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/robe_turned.png",
+       "sha": "19edde5115bbbb52",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "blouse_v",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "COLOR_NO_HUE_SHIFT",
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/blouse_v.png",
+       "sha": "95cd8dfae3b8b993",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:18:52"
+    },
+    {
+     "auto": "PASS",
+     "body": "9972854a52f7c503",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "coat_man",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "DRAPE_FLAT_PATCH",
+           "FILLS_DOUBLE_OUTLINE",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/coat_man.png",
+       "sha": "9f1f5619abc1f994",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "robe_turned",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "COLOR_NO_HUE_SHIFT",
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SKIN_SLIVER",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/robe_turned.png",
+       "sha": "a56500f295664523",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "blouse_v",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "COLOR_NO_HUE_SHIFT",
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "GESTURE_STRAIGHT",
+           "LIGHT_SHADOW_AGAINST_KEY",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "SHADOW_MUD",
+           "SYMMETRY_STIFF"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "clothing.fitted_dress/eval/1.0.0/blouse_v.png",
+       "sha": "dd1951bd51b48c0b",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:22:41"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "confirmed": null,
+     "id": "off_sternum_neckline",
+     "note": "the garment op's neckline always sits on the sternum, so this recipe cannot render the defect; engine test test_garment plants it; the paired authored example is heads.authored_bust diagonal_neckline",
+     "reproducible": false
+    },
+    {
+     "confirmed": null,
+     "id": "flat_shading",
+     "note": "prevented by construction in this recipe (drapery drives the shade)",
+     "reproducible": false
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "9972854a52f7c503",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "ad9783561714fbda"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

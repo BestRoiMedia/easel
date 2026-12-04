@@ -1,0 +1,707 @@
+{
+ "id": "garments",
+ "kind": "garments",
+ "source_spec": "TEMPLATES/costumes_props_effects_scenes.md (+ templates_measure/props marks)",
+ "provenance_rule": "a value is MEASURED when its dict carries mean/sd/n with provenance 'measured...'; bare numbers and [lo, hi] ranges are book/estimated (cites in 'source'/'provenance')",
+ "data": {
+  "template": "garments",
+  "units": "hu",
+  "anchors_required": [
+   "neck",
+   "sh_X",
+   "el_X",
+   "wr_X",
+   "pelvis",
+   "hip_X",
+   "kn_X",
+   "an_X"
+  ],
+  "ease": {
+   "tight": 0.02,
+   "tee": 0.06,
+   "shirt": 0.08,
+   "sweater": 0.12,
+   "coat": [
+    0.15,
+    0.25
+   ],
+   "layer_step_min": 0.03,
+   "provenance": "estimated; layer order book [C] p14-17"
+  },
+  "top": {
+   "to": {
+    "hip": "pelvis+0.1",
+    "cropped": "waist"
+   },
+   "hem_H_frac": {
+    "mean": 0.455,
+    "sd": 0.036,
+    "n": 27,
+    "min": 0.387,
+    "max": 0.505,
+    "provenance": "measured(n=27) DATA/costumes"
+   },
+   "hem_hu_moe": {
+    "mean": 2.31,
+    "sd": 0.13,
+    "n": 7
+   },
+   "long_cuff_H_frac": {
+    "mean": 0.492,
+    "sd": 0.033,
+    "n": 5,
+    "provenance": "measured(n=5)"
+   },
+   "cuff_above_top_hem_hu": {
+    "mean": 0.21,
+    "sd": 0.3,
+    "n": 5
+   },
+   "short_sleeve_hu_moe": {
+    "mean": 1.59,
+    "sd": 0.04,
+    "n": 2,
+    "provenance": "measured-weak(n=2)"
+   },
+   "sleeve": {
+    "cap": "upper_arm@0.25",
+    "short": "upper_arm@0.5",
+    "elbow": "el",
+    "three_q": "forearm@0.5",
+    "wrist": "wr"
+   },
+   "raised_arm_hem_rise_hu": [
+    0.15,
+    0.35
+   ],
+   "tucked_gathers": [
+    3,
+    6
+   ],
+   "source": "book [C] p42-43,p50-51"
+  },
+  "coat": {
+   "length": [
+    "hip+0.2",
+    "mid_thigh",
+    "kn-0.1",
+    "kn+0.2",
+    "ankle_bone"
+   ],
+   "closed_overlap": [
+    0.1,
+    0.2
+   ],
+   "collar_depth_hu": [
+    0.2,
+    0.35
+   ],
+   "cloak_tubes": [
+    3,
+    6
+   ],
+   "source": "book [C] p46-47,p88-89; numbers estimated"
+  },
+  "skirt": {
+   "pleats_n": 24,
+   "inner_face_ratio": 0.333,
+   "sample": "equal_angle",
+   "vp_above_waist_widths": {
+    "value": 1.375,
+    "provenance": "measured-weak(n=1) DATA/costumes p45"
+   },
+   "hem_H_frac": {
+    "mean": 0.549,
+    "sd": 0.025,
+    "n": 26,
+    "min": 0.526,
+    "max": 0.631,
+    "provenance": "measured(n=26) DATA/costumes"
+   },
+   "hem_above_knee_hu": {
+    "mean": 0.94,
+    "sd": 0.19,
+    "min": 0.7,
+    "max": 1.16,
+    "n": 8,
+    "provenance": "measured(n=8) [C] p42-56"
+   },
+   "knee_H_frac": {
+    "mean": 0.71,
+    "sd": 0.017,
+    "n": 8,
+    "provenance": "measured(n=8)"
+   },
+   "omega_depth": [
+    0.6,
+    1.0
+   ],
+   "frill_extra_flare_deg": [
+    10,
+    20
+   ],
+   "source": "book [C] p32-33,p42,p44,p86"
+  },
+  "trousers": {
+   "crotch_below_pelvis_hu": 0.45,
+   "fold_v": [
+    "hip_crease",
+    "groin",
+    "knee_back",
+    "ankle"
+   ],
+   "hakama": {
+    "front_pleats": 4,
+    "back_pleats": 2,
+    "hem": "ankle_bone",
+    "crotch": "kn"
+   },
+   "source": "book [C] p31,p34,p69"
+  },
+  "armor": {
+   "lames": [
+    2,
+    5
+   ],
+   "overlap": 0.25,
+   "edge_roll_units": 0.8,
+   "rivet_pitch": 3.5,
+   "rivet_inset": 1.4,
+   "overlap_ao_units": [
+    1.0,
+    1.5
+   ],
+   "levels": 3,
+   "provenance": "general"
+  },
+  "band": {
+   "squeeze_units": [
+    0.3,
+    1.2
+   ],
+   "bulge_units": [
+    0.5,
+    1.0
+   ],
+   "belt_w_hu": [
+    0.1,
+    0.14
+   ],
+   "choker_w_hu": [
+    0.05,
+    0.08
+   ],
+   "source": "book [C] p36-37; numbers estimated"
+  },
+  "wrap": {
+   "pitch_hu": [
+    0.12,
+    0.2
+   ],
+   "overlap": [
+    0.3,
+    0.5
+   ],
+   "source": "book [HR] p72 (curved bands); numbers estimated"
+  },
+  "shoe": {
+   "sole_hu": [
+    0.06,
+    0.12
+   ],
+   "boot_tops": {
+    "ankle": "an+0.5",
+    "mid_calf": "kn-0.4",
+    "knee": "kn-0.05"
+   },
+   "provenance": "general"
+  },
+  "lod": {
+   "drop_lod2_below_px": 128,
+   "drop_lod1_below_px": 64,
+   "accent_scale": [
+    1.25,
+    1.5
+   ],
+   "accent_min_px": 4
+  },
+  "checks": [
+   "LAYER_INSIDE",
+   "HEM_ELLIPSE",
+   "PLEAT_PARALLEL",
+   "PLEAT_SPACING",
+   "HEM_UNIFORM",
+   "BAND_FLOAT",
+   "ARMOR_OVERLAP_ORDER",
+   "ARMOR_GAP",
+   "ARMOR_STRAIGHT_EDGE",
+   "ACCENT_LOST",
+   "COSTUME_CONTINUITY"
+  ],
+  "canonical_unit": "fractions of total height (the book's figures are 5.83 +- 0.36 heads, so head units do not transfer)",
+  "relations": {
+   "cardigan_hem": "cuff height",
+   "coat_hem": "cuff + 0.04 H",
+   "top_hem_width_hu": {
+    "thick_outer(coat/blazer/cardigan/sweater)": {
+     "mean": 1.09,
+     "sd": 0.078,
+     "min": 1.0,
+     "max": 1.186,
+     "n": 4
+    },
+    "light(sailor/polo)": {
+     "mean": 0.912,
+     "sd": 0.145,
+     "min": 0.745,
+     "max": 1.0,
+     "n": 3
+    }
+   },
+   "cites": [
+    "DATA/costumes/SUMMARY.md"
+   ]
+  },
+  "construction": {
+   "provenance": "Phase 8. materials: TEMPLATES material table (book/general); ease tight .02, tee .06, shirt .08, sweater .12, coat .15-.25 (TEMPLATES G1/G2, estimated); hem fractions DATA/costumes (top .455 n=27, skirt .549 n=26); everything else estimated",
+   "materials": {
+    "cotton": {
+     "stiff": 0.3,
+     "thick": 0.2,
+     "stretch": 0,
+     "folds": [
+      3,
+      5
+     ]
+    },
+    "twill": {
+     "stiff": 0.6,
+     "thick": 0.3,
+     "stretch": 0,
+     "folds": [
+      1,
+      3
+     ]
+    },
+    "knit": {
+     "stiff": 0.35,
+     "thick": 0.5,
+     "stretch": 0.5,
+     "folds": [
+      2,
+      4
+     ]
+    },
+    "wool": {
+     "stiff": 0.7,
+     "thick": 0.8,
+     "stretch": 0.05,
+     "folds": [
+      1,
+      2
+     ]
+    },
+    "silk": {
+     "stiff": 0.2,
+     "thick": 0.1,
+     "stretch": 0.05,
+     "folds": [
+      4,
+      6
+     ]
+    },
+    "sheer": {
+     "stiff": 0.1,
+     "thick": 0.05,
+     "stretch": 0,
+     "folds": [
+      4,
+      7
+     ]
+    },
+    "leather": {
+     "stiff": 0.8,
+     "thick": 0.7,
+     "stretch": 0.05,
+     "folds": [
+      1,
+      3
+     ]
+    },
+    "metal": {
+     "stiff": 1.0,
+     "thick": 1.0,
+     "stretch": 0,
+     "folds": [
+      0,
+      0
+     ]
+    }
+   },
+   "fits": {
+    "tight": {
+     "ease": 0.02,
+     "slope": 1.6,
+     "bridge": 0.75,
+     "support": 0.72,
+     "compress": 0.08,
+     "limb_flare": 0
+    },
+    "fitted": {
+     "ease": 0.04,
+     "slope": 1.1,
+     "bridge": 0.7,
+     "support": 0.6,
+     "compress": 0.03,
+     "limb_flare": 0.02
+    },
+    "shirt": {
+     "ease": 0.08,
+     "slope": 0.7,
+     "bridge": 0.8,
+     "support": 0.45,
+     "compress": 0,
+     "limb_flare": 0.03
+    },
+    "loose": {
+     "ease": 0.1,
+     "slope": 0.22,
+     "bridge": 0.95,
+     "support": 0.35,
+     "compress": 0,
+     "limb_flare": 0.05,
+     "flare": 6
+    },
+    "coat": {
+     "ease": 0.18,
+     "slope": 0.25,
+     "bridge": 1.0,
+     "support": 0.45,
+     "compress": 0,
+     "limb_flare": 0.04,
+     "flare": 4
+    },
+    "corset": {
+     "ease": 0.012,
+     "slope": 2.5,
+     "bridge": 0.85,
+     "support": 0.95,
+     "compress": 0.45,
+     "corset": true,
+     "rigid": 0.5
+    },
+    "armor": {
+     "ease": 0.05,
+     "slope": 0.4,
+     "bridge": 1.0,
+     "support": 1.0,
+     "compress": 0.6,
+     "rigid": 1.0
+    }
+   },
+   "types": {
+    "dress": {
+     "construction": "fitted",
+     "fit": "fitted",
+     "material": "silk",
+     "waist": {
+      "seam": "waist"
+     },
+     "neckline": {
+      "shape": "scoop",
+      "depth": 0.35,
+      "width": 0.3,
+      "back": 0.1
+     },
+     "sleeves": "short",
+     "skirt": {
+      "to": "knee",
+      "flare": 9
+     },
+     "closure": {
+      "kind": "zip",
+      "at": "cb"
+     }
+    },
+    "tee": {
+     "construction": "fitted",
+     "fit": "fitted",
+     "material": "knit",
+     "neckline": {
+      "shape": "crew",
+      "depth": 0.12,
+      "width": 0.15,
+      "back": 0.05
+     },
+     "sleeves": "short",
+     "hem": {}
+    },
+    "blouse": {
+     "construction": "fitted",
+     "fit": "shirt",
+     "material": "cotton",
+     "neckline": {
+      "shape": "v",
+      "depth": 0.3,
+      "width": 0.2,
+      "back": 0.06
+     },
+     "sleeves": {
+      "kind": "long",
+      "cuff": 0.14
+     },
+     "collar": {
+      "kind": "shirt",
+      "height": 0.14
+     },
+     "closure": {
+      "kind": "buttons",
+      "n": 6,
+      "at": "cf"
+     },
+     "tucked": true,
+     "hem": {
+      "to": "high_hip"
+     }
+    },
+    "tunic": {
+     "construction": "fitted",
+     "fit": "loose",
+     "material": "cotton",
+     "neckline": {
+      "shape": "v",
+      "depth": 0.3,
+      "width": 0.2,
+      "back": 0.1
+     },
+     "sleeves": "elbow",
+     "hem": {
+      "to": "low_hip"
+     }
+    },
+    "shirt_dress": {
+     "construction": "fitted",
+     "fit": "shirt",
+     "material": "cotton",
+     "waist": {
+      "seam": "waist",
+      "cinch": false
+     },
+     "neckline": {
+      "shape": "v",
+      "depth": 0.25,
+      "width": 0.2,
+      "back": 0.06
+     },
+     "sleeves": {
+      "kind": "long",
+      "cuff": 0.12
+     },
+     "skirt": {
+      "to": "knee",
+      "flare": 6
+     },
+     "closure": {
+      "kind": "buttons",
+      "n": 8,
+      "at": "cf"
+     }
+    },
+    "skirt": {
+     "torso": false,
+     "construction": "fitted",
+     "fit": "fitted",
+     "material": "twill",
+     "waist": {
+      "seam": "waist"
+     },
+     "skirt": {
+      "to": "H",
+      "H": 0.549,
+      "flare": 14,
+      "pleats": {
+       "n": 24
+      }
+     }
+    },
+    "pencil_skirt": {
+     "torso": false,
+     "construction": "fitted",
+     "fit": "fitted",
+     "material": "wool",
+     "waist": {
+      "seam": "waist"
+     },
+     "skirt": {
+      "to": "knee",
+      "flare": 1,
+      "slit": {
+       "at": -180,
+       "height": 0.16,
+       "width": 4
+      }
+     }
+    },
+    "trousers": {
+     "torso": true,
+     "construction": "fitted",
+     "fit": "fitted",
+     "material": "twill",
+     "waist": {
+      "seam": "waist"
+     },
+     "hem": {
+      "to": "crotch"
+     },
+     "neckline": {
+      "shape": "crew",
+      "depth": 0,
+      "width": 0.0,
+      "back": 0.0
+     },
+     "trousers": {
+      "hem": "ankle"
+     },
+     "torso_only_below_waist": true,
+     "sleeves": "none"
+    },
+    "coat": {
+     "construction": "coat",
+     "fit": "coat",
+     "material": "wool",
+     "neckline": {
+      "shape": "v",
+      "depth": 0.5,
+      "width": 0.25,
+      "back": 0.05
+     },
+     "sleeves": {
+      "kind": "long",
+      "cuff": 0.0
+     },
+     "skirt": {
+      "to": "mid_thigh",
+      "flare": 5
+     },
+     "waist": {
+      "seam": "waist",
+      "cinch": false
+     },
+     "collar": {
+      "kind": "lapel",
+      "height": 0.2
+     },
+     "closure": {
+      "kind": "buttons",
+      "n": 4,
+      "at": "cf",
+      "overlap": 0.15
+     }
+    },
+    "corset": {
+     "construction": "corset",
+     "fit": "corset",
+     "material": "leather",
+     "neckline": {
+      "shape": "sweetheart",
+      "depth": 0.55,
+      "width": 0.45,
+      "back": 0.5
+     },
+     "sleeves": "none",
+     "hem": {
+      "to": "high_hip"
+     },
+     "closure": {
+      "kind": "laces",
+      "n": 7,
+      "at": "cf",
+      "half_width": 5.0
+     },
+     "armhole": {
+      "depth": 0.0,
+      "width": 36
+     }
+    },
+    "robe": {
+     "construction": "wrap",
+     "fit": "loose",
+     "material": "cotton",
+     "neckline": {
+      "shape": "v",
+      "depth": 0.75,
+      "width": 0.28,
+      "back": 0.05
+     },
+     "sleeves": {
+      "kind": "long"
+     },
+     "waist": {
+      "seam": "waist",
+      "cinch": true,
+      "ease": 0.03
+     },
+     "skirt": {
+      "to": "ankle",
+      "flare": 2
+     },
+     "closure": {
+      "kind": "wrap",
+      "overlap": 0.32
+     },
+     "sash": {
+      "width": 0.28
+     }
+    },
+    "cuirass": {
+     "construction": "armor",
+     "fit": "armor",
+     "material": "metal",
+     "neckline": {
+      "shape": "round",
+      "depth": 0.22,
+      "width": 0.2,
+      "back": 0.1
+     },
+     "sleeves": "none",
+     "hem": {
+      "to": "low_hip"
+     },
+     "armhole": {
+      "depth": 0.15,
+      "width": 40
+     },
+     "darts": false,
+     "lames": 3
+    }
+   },
+   "chest_defaults": {
+    "support": 0.5,
+    "compress": 0.0
+   },
+   "layer_step": 0.03,
+   "raised_arm_hem_rise_hu": [
+    0.15,
+    0.35
+   ],
+   "tucked_gathers": [
+    3,
+    6
+   ],
+   "skirt_lengths": {
+    "mini": 0.46,
+    "thigh": 0.5,
+    "mid_thigh": 0.52,
+    "knee": 0.62,
+    "midi": 0.74,
+    "ankle": 0.91,
+    "floor": 0.97
+   },
+   "coverage": {
+    "above_apex_hu": 0.08,
+    "slit_max_u": 0.34
+   },
+   "folds": {}
+  }
+ }
+}

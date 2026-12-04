@@ -1,0 +1,204 @@
+{
+ "reviewer": {
+  "kind": "ai",
+  "name": "claude-opus-5.5 (easel phase 23 agent, read every page)"
+ },
+ "pages": [
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p01_full.png",
+   "code": "R3GW",
+   "saw": "The whole picture: a rusted iron fire poker with a brass ring, cord-wrapped grip, long shaft and a hooked barbed end, upright on cream paper."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p02_00_overview.png",
+   "code": "RDXV",
+   "saw": "Overview with two crops marked: the ring end flagged as a pinhole and the hook end; the rest of the shaft is a single simple form."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p03_01_pinhole_1.png",
+   "code": "HR96",
+   "saw": "Ring close-up: the pinhole suspect is simply the ring's opening, the ink circle is clean and a brass ring with a brown band sits inside it."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p04_02_face.png",
+   "code": "WWJM",
+   "saw": "Hook close-up, labelled face by the tool: grey hook with flat round rust dots, a pale highlight along both the upper and the lower edge, a heavy even outline."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p05_03_sizes.png",
+   "code": "L7UL",
+   "saw": "Sizes: reads at 96 and 64 as a poker; at 48 the ring blurs and at 32 only a shaft with a slight hook is left."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p06_04_values.png",
+   "code": "M676",
+   "saw": "Values: the object separates cleanly from the pale paper and its silhouette with ring and hook is immediately recognisable."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p07_05_passes.png",
+   "code": "T4KJ",
+   "saw": "Passes: contour steady and heavy, fills flat, lighting pass is almost empty except the rust dots and small highlights on the brass."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p08_06_alpha.png",
+   "code": "7NTN",
+   "saw": "Alpha edges of the ring and hook on five backgrounds: no coloured fringe on the black or magenta panels."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p09_exports.png",
+   "code": "FGUP",
+   "saw": "Exports: working and exported panels look identical and the difference panel is fully black; every format reads back as a match."
+  }
+ ],
+ "answers": [
+  {
+   "question": "request",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p02_00_overview.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p05_03_sizes.png"
+   ],
+   "note": "It reads plainly as a fire poker, but this document stores no brief, so I can only judge it against the one-line README description of a Grimwood fire poker."
+  },
+  {
+   "question": "reads",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p05_03_sizes.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p06_04_values.png"
+   ],
+   "note": "Silhouette with ring and hook is unmistakable, and it is still clearly a poker at 64 px; the object is the subject here because there is no character."
+  },
+  {
+   "question": "pose_expression",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p02_00_overview.png"
+   ],
+   "note": "A hand tool with no figure or face, so neither pose nor expression exists to be judged on this overview."
+  },
+  {
+   "question": "anatomy",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p02_00_overview.png"
+   ],
+   "note": "No anatomy; the object is drawn almost flat, and the brass bands sit square to the slightly tilted shaft so the simple perspective holds together."
+  },
+  {
+   "question": "clothing",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p01_full.png"
+   ],
+   "note": "Nothing here is worn or clothed; the full picture shows only the tool on plain paper."
+  },
+  {
+   "question": "hands",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p01_full.png"
+   ],
+   "note": "No hands and nothing held or resting on anything; it floats on the paper with no contact to assess."
+  },
+  {
+   "question": "volume",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p07_05_passes.png"
+   ],
+   "note": "No hair or fabric in the picture; the passes page shows only metal, brass and a cord wrap on a shaft."
+  },
+  {
+   "question": "light",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p07_05_passes.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p06_04_values.png"
+   ],
+   "note": "The shaft has a clear dark side, but on the hook crop the highlight runs along both the upper and lower edge, so the light direction there is ambiguous."
+  },
+  {
+   "question": "hierarchy",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p02_00_overview.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p06_04_values.png"
+   ],
+   "note": "One object on plain ground: the darkest, highest-contrast marks are the ring and hook, which are exactly the parts that identify it."
+  },
+  {
+   "question": "gaps",
+   "answer": "no",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p03_01_pinhole_1.png"
+   ],
+   "note": "The only suspect is the ring's own opening, which is intended; the ink is continuous around it and no stray gaps or tangents appear."
+  },
+  {
+   "question": "size",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p05_03_sizes.png"
+   ],
+   "note": "At the 96 px target it reads cleanly with ring, grip, shaft and hook all distinct; only at 32 px does the ring blur away."
+  },
+  {
+   "question": "exports",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p09_exports.png"
+   ],
+   "note": "The difference panel is black and the working and exported images are the same; the readback list shows a match for each format."
+  },
+  {
+   "question": "corrections",
+   "answer": "not_applicable",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p01_full.png"
+   ],
+   "note": "This drawing has no stored corrections in a ledger or brief, so no later edit could have undone anything."
+  }
+ ],
+ "corrections": [],
+ "dimensions": {
+  "construction": {
+   "judgement": "mostly_sound",
+   "evidence": "Ring, grip, shaft and hook connect plainly on the overview; it is a simple, nearly flat construction.",
+   "confidence": "medium"
+  },
+  "readability": {
+   "judgement": "sound",
+   "evidence": "The silhouette and the 64 px view both say poker immediately.",
+   "confidence": "high"
+  },
+  "appeal": {
+   "judgement": "mostly_sound",
+   "evidence": "A solid game prop with a nice hand-inked weight; the rust is a regular dot pattern that looks a bit like polka dots up close.",
+   "confidence": "medium"
+  },
+  "finish": {
+   "judgement": "mostly_sound",
+   "evidence": "Clean line and fills on the crops; the hook highlight runs on both edges, and the rust dots are mechanical at high zoom.",
+   "confidence": "high"
+  }
+ },
+ "findings": [
+  {
+   "code": "RUST_DOTS_MECHANICAL",
+   "class": "aesthetic",
+   "kind": "finish",
+   "region": "prop",
+   "detail": "Rust is an even scatter of flat round dots; up close it reads like a pattern instead of corrosion.",
+   "confidence": 0.5,
+   "evidence": "The hook crop shows evenly sized, round rust dots.",
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/poker.easel/controller/pages/final_6efa0ec45e/p04_02_face.png",
+   "at": [
+    40,
+    185
+   ]
+  }
+ ],
+ "verdict": "ready_with_limitations",
+ "limits": "No brief is stored in this document, so the request is judged from the README's one-liner. Reviewed as a still only; it is a game prop that may be seen smaller than these pages. Appeal is one reader's response."
+}

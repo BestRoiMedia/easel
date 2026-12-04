@@ -1,0 +1,977 @@
+{
+ "easel_artdirection": 1,
+ "revision": 0,
+ "title": "Vesna on the rooftop at last light",
+ "brief_revision": 0,
+ "idiom": "anime",
+ "treatment": {
+  "realism": 0.3,
+  "exaggeration": 0.25,
+  "simplification": 0.45,
+  "stylisation": 0.61
+ },
+ "shape_language": {
+  "primary": "elongated",
+  "secondary": "round",
+  "share": {
+   "primary": 65,
+   "secondary": 25,
+   "accent": 10,
+   "src": "estimated, one family dominating (DATA/speed/rules.json SPD-R40, SPD-R48)"
+  },
+  "balance": "the richer the curves, the more severe the straights next to them (DATA/speed/rules.json SPD-R48)",
+  "pattern": {
+   "pattern": "s_curve",
+   "reads": "comfort",
+   "src": "DATA/layout/layout_rules.json pattern_mood_map"
+  },
+  "silhouette": "must read as a dark shape at thumbnail size"
+ },
+ "subjects": {
+  "vesna": {
+   "entity": "v",
+   "shape": "elongated",
+   "proportions": {
+    "family": "anime_adult",
+    "heads_tall": {
+     "value": 7.5,
+     "range": [
+      6.16,
+      7.75
+     ],
+     "src": "DATA/characters/bodies.json stats anime|f|standing",
+     "prov": "measured",
+     "n": 3
+    },
+    "shoulder_width": {
+     "value": 0.881,
+     "range": [
+      0.75,
+      1.38
+     ],
+     "src": "DATA/characters/bodies.json stats anime|f|standing",
+     "prov": "measured",
+     "n": 5
+    },
+    "hip_width": {
+     "value": 0.643,
+     "range": [
+      0.61,
+      0.94
+     ],
+     "src": "DATA/characters/bodies.json stats anime|m|standing",
+     "prov": "measured",
+     "n": 4
+    },
+    "leg_fraction": {
+     "value": 0.44,
+     "range": [
+      0.36,
+      0.54
+     ],
+     "src": "DATA/characters/bodies.json stats anime|m|standing",
+     "prov": "measured",
+     "n": 6
+    },
+    "ratio_system": "1:2:3",
+    "build": "slim",
+    "figure_spec": {
+     "style": "anime",
+     "build": "anime_heroine",
+     "heads": 7.5,
+     "crotch_frac": 0.4507
+    },
+    "figure_fit": {
+     "leg_fraction_target": 0.44,
+     "leg_fraction_reached": 0.549,
+     "note": "figure.py torso tables set the crotch once the head count is fixed; a gap here needs torso overrides in the figure op"
+    }
+   },
+   "eye": {
+    "type": "mysterious",
+    "iris_w_of_eye": {
+     "value": 0.476,
+     "range": [
+      0.37,
+      0.57
+     ],
+     "src": "interpolated between DATA/characters/eyes.json stats realistic (n=4), DATA/characters/eyes.json stats anime (n=42), DATA/characters/eyes.json stats chibi (n=4) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "aspect_h_over_w": {
+     "value": 0.962,
+     "range": [
+      0.466,
+      2.154
+     ],
+     "src": "interpolated between DATA/characters/heads.json stats age:adult|view:front (n=13), DATA/characters/heads.json stats anime|view:front (n=63), DATA/characters/heads.json stats chibi|view:front (n=7) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "width_of_head_w": {
+     "value": 0.224,
+     "range": [
+      0.208,
+      0.253
+     ],
+     "src": "interpolated between DATA/characters/heads.json stats age:adult|view:front (n=12), DATA/characters/heads.json stats anime|view:front (n=41), DATA/characters/heads.json stats chibi|view:front (n=6) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "highlights": "few, larger",
+    "lid": "sharp",
+    "accent": "the eye colour may be the accent hue (DATA/master_color/rules.json eyes_accent p182)",
+    "src": "DATA/manga_big/eyes_expressions.json book_eye_types",
+    "gaze": "back toward the viewer, not quite meeting the eye"
+   },
+   "mouth": {
+    "width_of_head_h": {
+     "value": 0.139,
+     "range": [
+      0.115,
+      0.183
+     ],
+     "src": "interpolated between DATA/characters/heads.json stats age:adult|view:front (n=19), DATA/characters/heads.json stats anime|view:front (n=56), DATA/characters/heads.json stats chibi|view:front (n=3) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "placement_between_nose_chin": {
+     "value": 0.343,
+     "range": [
+      0.313,
+      0.451
+     ],
+     "src": "interpolated between DATA/characters/heads.json stats age:adult|view:front (n=21), DATA/characters/heads.json stats anime|view:front (n=69), DATA/characters/heads.json stats chibi|view:front (n=2) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "lips": "one line and a shadow under",
+    "rule": "the mouth and the brows carry the emotion",
+    "src": "DATA/manga_big/eyes_expressions.json expression_rules p95"
+   },
+   "jaw": {
+    "width_of_head_h": {
+     "value": 0.498,
+     "range": [
+      0.45,
+      0.64
+     ],
+     "src": "interpolated between DATA/characters/heads.json stats age:adult|view:front (n=13), DATA/characters/heads.json stats anime|view:front (n=62), DATA/characters/heads.json stats chibi|view:front (n=3) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "head_w_over_h": {
+     "value": 0.754,
+     "range": [
+      0.614,
+      0.897
+     ],
+     "src": "interpolated between DATA/characters/heads.json stats age:adult|view:front (n=13), DATA/characters/heads.json stats anime|view:front (n=41), DATA/characters/heads.json stats chibi|view:front (n=6) at stylisation 0.61",
+     "prov": "measured"
+    },
+    "shape": "long, chin narrow and quiet",
+    "src": "DATA/manga_big/heads.json book_rules construction p67"
+   },
+   "hand": {
+    "length_heads": {
+     "value": 0.62,
+     "range": [
+      0.5,
+      0.78
+     ],
+     "src": "figure.py STYLES anime hand",
+     "prov": "estimated"
+    },
+    "detail": "knuckle arc, finger groups, nails only near the focus",
+    "grip": null,
+    "rules": [
+     "knuckle_arc"
+    ],
+    "src": "DATA/hands/rules.json"
+   },
+   "hair": {
+    "sections": [
+     "front",
+     "side",
+     "back"
+    ],
+    "treatment": "ribbon locks: masses first, highlight bands follow each swing",
+    "lock_count_large": {
+     "value": 10,
+     "range": [
+      3,
+      20
+     ],
+     "src": "estimated",
+     "prov": "estimated"
+    },
+    "volume_gap_of_head": {
+     "value": 0.12,
+     "range": [
+      0.06,
+      0.2
+     ],
+     "src": "ops_fig.py hair volume default",
+     "prov": "estimated"
+    },
+    "highlight_recipe": "similar_hue",
+    "motion": "follows wind",
+    "src": "DATA/manga_big/hair.json; DATA/master_color/harmony.json hair_shadow_highlight_recipes p147"
+   }
+  }
+ },
+ "character_rules": [
+  {
+   "id": "line_of_action",
+   "applies": "figure",
+   "rule": "one gentle curve first, usually the spine; no more than one bend",
+   "src": "DATA/manga_big/pose_rules.json line_of_action p150-151"
+  },
+  {
+   "id": "shoulder_hip_tilt",
+   "applies": "figure",
+   "rule": "shoulders and hips tilt in opposite directions; parallel reads stiff",
+   "src": "DATA/manga_big/pose_rules.json foundation, contrapposto p149-151"
+  },
+  {
+   "id": "silhouette",
+   "applies": "all",
+   "rule": "the pose must read in silhouette; use negative space, change the angle if unclear",
+   "src": "DATA/manga_big/pose_rules.json silhouette p153"
+  },
+  {
+   "id": "head_hair_gap",
+   "applies": "head",
+   "rule": "keep a gap between the skull guide and the hair line, or it reads wet and flat",
+   "src": "DATA/manga_big/hair.json volume p70"
+  },
+  {
+   "id": "hair_three_sections",
+   "applies": "head",
+   "rule": "front, side and back sections; ribbons that fall and curl, stray hairs leave and rejoin",
+   "src": "DATA/manga_big/hair.json three_sections, long_hair"
+  },
+  {
+   "id": "brows_mouth_carry",
+   "applies": "head",
+   "rule": "brows and mouth alone change the emotion on a neutral face",
+   "src": "DATA/manga_big/eyes_expressions.json expression_rules p95"
+  },
+  {
+   "id": "knuckle_arc",
+   "applies": "hand",
+   "rule": "the knuckle row is an arc, not a straight line, and fingers lean toward the centre",
+   "src": "DATA/hands/rules.json; DATA/hands/rules.json disagreements 'draw an arc'"
+  },
+  {
+   "id": "hold_contact",
+   "applies": "hand",
+   "rule": "the pole goes through the hands first; pads compress against what they hold",
+   "src": "DATA/manga_big SUMMARY pole grip; DATA/hands/rules.json hands2 p41"
+  },
+  {
+   "id": "colour_order",
+   "applies": "figure",
+   "rule": "hair and eyes are chosen first, clothing after",
+   "src": "DATA/master_color/rules.json tone_character_table p31"
+  },
+  {
+   "id": "likeness_differences",
+   "applies": "head",
+   "rule": "likeness lives in how this head differs from the type: keep small asymmetries",
+   "src": "DATA/speed/rules.json SPD-R54, SPD-R55"
+  },
+  {
+   "id": "dither",
+   "applies": "all",
+   "rule": "slight, felt departures from accuracy give life; too much is caricature",
+   "src": "DATA/speed/rules.json SPD-R09"
+  }
+ ],
+ "line": {
+  "ratio": {
+   "outer": 1.0,
+   "interior": 0.605,
+   "detail": 0.42,
+   "src": "ops_fig.py STYLE_PRESETS anime 1.9/1.15/0.8, thinner by Mitch's direction"
+  },
+  "outer_permille_of_figure_h": {
+   "value": 2.07,
+   "range": [
+    1.67,
+    3.16
+   ],
+   "src": "DATA/ink_fx_horror/lines.json silhouette_side_and_height summary silhouette_mean_permille_H_full_figures",
+   "prov": "measured",
+   "n": 6
+  },
+  "shadow_side_over_lit": {
+   "value": 1.51,
+   "range": [
+    1.38,
+    1.64
+   ],
+   "src": "DATA/ink_fx_horror/lines.json silhouette_side_and_height summary shadow_over_lit_when_light_rule_applied",
+   "prov": "measured",
+   "n": 2
+  },
+  "near_over_far": {
+   "value": 1.52,
+   "range": [
+    1.0,
+    1.72
+   ],
+   "src": "DATA/ink_fx_horror/lines.json silhouette_side_and_height summary near_over_far 1.72 at full strength",
+   "prov": "measured",
+   "n": 1
+  },
+  "taper_share": {
+   "value": 0.38,
+   "range": [
+    0.3,
+    0.45
+   ],
+   "src": "DATA/ink_fx_horror/SUMMARY.md taper mix 30-45%",
+   "prov": "book"
+  },
+  "uniform_line_forbidden": true,
+  "colour": "the darkest accent of the local colour, not pure black (DATA/color_theory/rules.json dark_accent_lineart_highlight_sky p10)",
+  "hierarchy": [
+   "silhouette",
+   "overlaps",
+   "interior forms",
+   "detail"
+  ],
+  "contour": "closed on the near side, may break on the lit edge",
+  "src": "DATA/speed/rules.json SPD-R05, SPD-R06"
+ },
+ "edges": {
+  "mix": {
+   "lost": {
+    "value": 0.127,
+    "range": [
+     0.113,
+     0.403
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_lost",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted -0.08 from the master-drawing median for the anime idiom"
+   },
+   "soft": {
+    "value": 0.064,
+    "range": [
+     0.049,
+     0.112
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_soft",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted -0.02 from the master-drawing median for the anime idiom"
+   },
+   "firm": {
+    "value": 0.495,
+    "range": [
+     0.328,
+     0.581
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_firm",
+    "prov": "measured",
+    "n": 27
+   },
+   "hard": {
+    "value": 0.312,
+    "range": [
+     0.123,
+     0.401
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_hard",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted +0.10 from the master-drawing median for the anime idiom"
+   }
+  },
+  "hard_near_vs_far": {
+   "value": 1.02,
+   "range": [
+    0.446,
+    3.7
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing edge_hard_near_far_ratio; hard edges need not pile up at the focus (DATA/speed/rules.json SPD-R38)",
+   "prov": "measured",
+   "n": 27
+  },
+  "max_single_class": {
+   "value": 0.7,
+   "range": [
+    0.414,
+    0.7
+   ],
+   "src": "speed.py SPEED_CAL edge_mono",
+   "prov": "estimated"
+  },
+  "max_hard_run": {
+   "value": 0.35,
+   "range": [
+    0.0,
+    0.35
+   ],
+   "src": "speed.py SPEED_CAL edge_run",
+   "prov": "estimated"
+  }
+ },
+ "value": {
+  "key": "mid_low",
+  "median_L": {
+   "value": 36.0,
+   "range": [
+    24,
+    48
+   ],
+   "src": "estimated band; only the contrast and dominance limits are calibrated (Speed plates, speed.py)",
+   "prov": "estimated"
+  },
+  "contrast_p5_p95": {
+   "value": 52.0,
+   "range": [
+    34,
+    70
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing raw_range_p5_p95_Lstar p10 33.88 median 52 p90 69.5; band by key estimated",
+   "prov": "estimated",
+   "n": 27
+  },
+  "dominant_family_share": {
+   "value": 0.586,
+   "range": [
+    0.35,
+    0.75
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing dominance (median), limits speed.py SPEED_CAL",
+   "prov": "measured",
+   "n": 27
+  },
+  "value_families": {
+   "value": 3,
+   "range": [
+    3,
+    3
+   ],
+   "src": "DATA/speed/rules.json SPD-R20: light, halftone, shadow",
+   "prov": "book"
+  },
+  "significant_masses": {
+   "value": 5,
+   "range": [
+    3,
+    8
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing sig_masses_ge1.5pct median",
+   "prov": "measured",
+   "n": 27
+  },
+  "black_share": {
+   "value": 0.0002,
+   "range": [
+    0.0,
+    0.0174
+   ],
+   "src": "DATA/ink_fx_horror/blacks.json groups inking_book_figures black_pct median, p90 0.0174",
+   "prov": "measured",
+   "n": 953
+  },
+  "pure_extreme_share_max": {
+   "value": 0.03,
+   "range": [
+    0.0,
+    0.03
+   ],
+   "src": "speed.py SPEED_CAL extreme_area; DATA/speed/rules.json SPD-R42",
+   "prov": "estimated"
+  },
+  "light_dark_rule": "chosen by mood, not by a fixed split (DATA/speed/rules.json SPD-R45)",
+  "contrast_hue_tradeoff": "do not stack strong colour contrast on strong tone contrast in adjacent regions (DATA/speed/rules.json SPD-R43)",
+  "group_rule": "big simple masses; the stronger the contrast, the simpler the masses (DATA/speed/rules.json SPD-R39)"
+ },
+ "colour": {
+  "hue_relation": "analogous",
+  "tone_relation": "similar_tone",
+  "harmony": "natural",
+  "harmony_rule": "hues near yellow lighter, near blue darker",
+  "roles": {
+   "base": 60,
+   "subordinate": 30,
+   "accent": 10,
+   "src": "DATA/master_color/harmony.json role_proportions p100"
+  },
+  "loud_voices_max": {
+   "value": 1,
+   "range": [
+    0,
+    3
+   ],
+   "src": "DATA/color_theory/calibration.json loud_count (p90 2, max 3); DATA/color_theory/rules.json voices_rule",
+   "prov": "measured",
+   "n": 28
+  },
+  "main_hue_share": {
+   "value": 0.664,
+   "range": [
+    0.448,
+    0.919
+   ],
+   "src": "DATA/color_theory/calibration.json main_hue_share (median)",
+   "prov": "measured",
+   "n": 28
+  },
+  "saturation": "balanced",
+  "hierarchy": [
+   {
+    "role": "accent",
+    "chroma_max": 70,
+    "note": "the loud voice: small area"
+   },
+   {
+    "role": "subject_local",
+    "chroma_max": 50
+   },
+   {
+    "role": "midground",
+    "chroma_max": 32
+   },
+   {
+    "role": "background",
+    "chroma_max": 18,
+    "note": "quiet: at or under LOUD_C 32"
+   }
+  ],
+  "hierarchy_src": "harmony.py LOUD_C 32, ceilings estimated",
+  "subject_vs_background": "unify by adjacent hues or shared tone (DATA/master_color/rules.json character_background_unify p91)",
+  "light": {
+   "temperature": "warm",
+   "lit_side": "toward yellow",
+   "shadow_side": "toward blue and violet, opposite the light",
+   "rules": [
+    "value_requires_hue_shift",
+    "opposite_directions",
+    "shadow_not_black"
+   ],
+   "src": "DATA/color_theory/rules.json p10, p13; DATA/master_color/rules.json light_shadow_hue p95"
+  },
+  "hair_recipe": "similar_hue",
+  "hidden_colours": null,
+  "palette_seeds": [
+   {
+    "kind": "world",
+    "name": "evening",
+    "colors": [
+     "#d57400",
+     "#687f7f",
+     "#d2a587",
+     "#d8896d",
+     "#ec6620",
+     "#398f96"
+    ],
+    "note": "warm and deep"
+   },
+   {
+    "kind": "world",
+    "name": "autumn",
+    "colors": [
+     "#f7c600",
+     "#cb5219",
+     "#816435",
+     "#f0eab0",
+     "#5e6927",
+     "#ddac67"
+    ]
+   },
+   {
+    "kind": "world",
+    "name": "urban",
+    "colors": [
+     "#424649",
+     "#707f87",
+     "#bbaed4",
+     "#00537f",
+     "#bec8ce",
+     "#bbd6e6"
+    ]
+   },
+   {
+    "kind": "emotion",
+    "name": "affection",
+    "key_rule": "centre on pale colours so accents carry it: yellows/greens for a bright prospect, dark muddy accents for a rival or worry",
+    "base": [
+     "#bce1df",
+     "#e7d5e8",
+     "#dfeaf8",
+     "#f8cfe1"
+    ],
+    "accent": [
+     "#e4e865",
+     "#e890ba",
+     "#fce9ea"
+    ]
+   }
+  ],
+  "key_colours": [
+   "dark magenta",
+   "navy",
+   "emerald",
+   "gold"
+  ],
+  "avoid": []
+ },
+ "materials": {
+  "used": [
+   "cloth_matte",
+   "glass",
+   "hair",
+   "metal_gold",
+   "skin"
+  ],
+  "table": {
+   "cloth_matte": {
+    "steps": 1,
+    "shadow_shift": "darker and cooler",
+    "highlight": "none",
+    "edge": "firm at folds, soft along the turn",
+    "line": "fold ends tapered",
+    "texture": 0.036,
+    "src": "DATA/master_color/rules.json build_order_clothing p148 (estimated details)"
+   },
+   "glass": {
+    "steps": 1,
+    "shadow_shift": "shows what is behind it",
+    "highlight": "hard small window shape",
+    "edge": "hard",
+    "line": "lead lines only",
+    "texture": 0.0,
+    "src": "estimated"
+   },
+   "hair": {
+    "steps": 2,
+    "shadow_shift": "toward the recipe in colour.hair_recipe",
+    "highlight": "ribbon band following the lock's swing",
+    "edge": "firm",
+    "line": "by lock group, not by strand",
+    "texture": 0.073,
+    "src": "DATA/master_color/harmony.json hair_shadow_highlight_recipes p147; DATA/speed/rules.json SPD-R17"
+   },
+   "metal_gold": {
+    "steps": 2,
+    "shadow_shift": "toward orange-brown, lit side toward yellow",
+    "highlight": "a single streak, small and bright",
+    "edge": "hard",
+    "line": "dark brown",
+    "texture": 0.0,
+    "src": "DATA/weapons/weapon_parts.json material_rendering_rules; DATA/master_color/rules.json light_shadow_hue p95"
+   },
+   "skin": {
+    "steps": 1,
+    "shadow_shift": "toward red and rose, never gray",
+    "highlight": "soft, small, on forehead, nose and cheek only",
+    "edge": "soft inside, firm at the contour",
+    "line": "warm dark brown, not the ink colour",
+    "texture": 0.0,
+    "src": "DATA/master_color/rules.json shadow_not_black p28; ops_fig.py line_colors skin"
+   }
+  },
+  "library": [
+   "cloth_matte",
+   "cloth_silk",
+   "ectoplasm",
+   "flame",
+   "glass",
+   "hair",
+   "leather",
+   "metal_gold",
+   "metal_polished",
+   "skin",
+   "stone",
+   "wax",
+   "wood",
+   "wrap_grip"
+  ],
+  "note": "any name in `library` can be asked for later: query(ad, 'material', name=...)"
+ },
+ "background": {
+  "detail_vs_subject": {
+   "value": 0.211,
+   "range": [
+    0.02,
+    1.0
+   ],
+   "src": "estimated: DATA/layout/layout_rules.json BG_LOW_DETAIL states the relation, no number",
+   "prov": "estimated"
+  },
+  "texture_density": {
+   "value": 0.084,
+   "range": [
+    0.0,
+    0.5
+   ],
+   "src": "estimated: 'texture only to the main item', DATA/layout/layout_rules.json BLOCK_SHAPES",
+   "prov": "estimated"
+  },
+  "atmospheric": "far things lighter, bluer and softer (DATA/master_color/rules.json atmospheric_perspective p121)",
+  "contrast_vs_subject": {
+   "value": 0.6,
+   "range": [
+    0.3,
+    0.8
+   ],
+   "src": "estimated: background may not outshout the figure, DATA/layout/layout_rules.json FOCAL_AND_FLOW",
+   "prov": "estimated"
+  },
+  "planes": "foreground partly cropped, midground is the stage, background only confirms the place (DATA/layout/layout_rules.json FG_PARTIAL, MIDGROUND_STAGE, BG_LOW_DETAIL)",
+  "rules": [
+   "ELEMENT_NOT_BLOCKING",
+   "TANGENT_GROWTH",
+   "BLOCK_SHAPES",
+   "GROUND_PLANE"
+  ],
+  "simplify": "group windows, leaves and bricks into shapes; no individual repeats outside the focus"
+ },
+ "focal": {
+  "targets": [
+   "vesna.eyes",
+   "vesna.pendant"
+  ],
+  "contrast_percentile_min": {
+   "value": 0.95,
+   "range": [
+    0.535,
+    1.0
+   ],
+   "src": "DATA/composition/measurements.json focal_contrast eyes rows (median of 8)",
+   "prov": "measured",
+   "n": 8
+  },
+  "placement": "off-centre, upper part, near but not on thirds or phi lines (DATA/speed/rules.json SPD-R53)",
+  "thirds_distance": {
+   "value": 0.143,
+   "range": [
+    0.05,
+    0.224
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing focal_d_thirds_point",
+   "prov": "measured",
+   "n": 27
+  },
+  "detail_budget": {
+   "focal": 1.0,
+   "secondary": 0.58,
+   "periphery": 0.21,
+   "src": "estimated: DATA/speed/rules.json SPD-R02, SPD-R08, relative detail"
+  },
+  "omit": [
+   "pores and skin texture",
+   "individual hair strands inside a mass",
+   "stitching outside the focus"
+  ],
+  "keep_always": [
+   "everything listed as a required detail in the brief"
+  ],
+  "counter_accent": "a small secondary accent elsewhere is allowed; hard edges need not pile up at the focus (DATA/speed/rules.json SPD-R38)",
+  "goal_resolution": {
+   "conflict": [
+    "detail",
+    "readability"
+   ],
+   "winner": "detail",
+   "loser": "readability",
+   "weights": {
+    "detail": 0.2,
+    "readability": 0.1
+   },
+   "how": "declared weights"
+  }
+ },
+ "staging": {
+  "shot": "MCU",
+  "framing": {
+   "crown_y": {
+    "value": 0.07,
+    "range": [
+     0.056,
+     0.073
+    ],
+    "src": "DATA/camera/shot_types.json MCU",
+    "prov": "measured",
+    "n": 2
+   },
+   "eye_y": {
+    "value": 0.32,
+    "range": [
+     0.31,
+     0.33
+    ],
+    "src": "DATA/camera/shot_types.json MCU",
+    "prov": "measured",
+    "n": 2
+   },
+   "head_h_frac": {
+    "value": 0.46,
+    "range": [
+     0.44,
+     0.49
+    ],
+    "src": "DATA/camera/shot_types.json MCU",
+    "prov": "measured",
+    "n": 2
+   }
+  },
+  "angle": "eye_level",
+  "angle_reads": "neutral, stable",
+  "viewpoint": "three_quarter",
+  "horizon_y": {
+   "value": 0.591,
+   "range": [
+    0.591,
+    0.591
+   ],
+   "src": "DATA/camera/shot_types.json angles eye_level; DATA/layout/layout_rules.json horizon_fractions normal",
+   "prov": "measured",
+   "n": 1
+  },
+  "line_pattern": {
+   "pattern": "s_curve",
+   "reads": "comfort",
+   "src": "DATA/layout/layout_rules.json pattern_mood_map"
+  },
+  "rules": [
+   "HL_NOT_CENTRE",
+   "CHARACTER_FIRST_LAYOUT",
+   "FOCAL_AND_FLOW"
+  ],
+  "lead_room": "more room in front of the face than behind it (DATA/camera/shot_types.json lead_room_measurements)"
+ },
+ "references": [],
+ "locked": {},
+ "decisions": [
+  {
+   "at": "shape_language.primary",
+   "value": "elongated",
+   "because": [
+    "personality/expression: reserved, wistful, wistful"
+   ],
+   "src": "DATA/manga_big/eyes_expressions.json book_eye_types; DATA/layout/layout_rules.json pattern_mood_map"
+  },
+  {
+   "at": "subjects.vesna.proportions.heads_tall",
+   "value": 7.5,
+   "because": [
+    "family anime_adult",
+    "exaggeration 0.25",
+    "shape elongated"
+   ],
+   "src": "DATA/characters/bodies.json stats anime|f|standing"
+  },
+  {
+   "at": "subjects.vesna.eye.type",
+   "value": "mysterious",
+   "because": [
+    "shape elongated"
+   ],
+   "src": "DATA/manga_big/eyes_expressions.json book_eye_types"
+  },
+  {
+   "at": "line.ratio",
+   "value": "1.0:0.605:0.42",
+   "because": [
+    "idiom anime"
+   ],
+   "src": "ops_fig.py STYLE_PRESETS anime 1.9/1.15/0.8, thinner by Mitch's direction"
+  },
+  {
+   "at": "edges.mix",
+   "value": {
+    "lost": 0.127,
+    "soft": 0.064,
+    "firm": 0.495,
+    "hard": 0.312
+   },
+   "because": [
+    "idiom anime",
+    "weather wind"
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing"
+  },
+  {
+   "at": "value.key",
+   "value": "mid_low",
+   "because": [
+    "time dusk"
+   ],
+   "src": "see value.median_L"
+  },
+  {
+   "at": "colour.relations",
+   "value": "analogous/similar_tone/natural",
+   "because": [
+    "mood affection"
+   ],
+   "src": "DATA/master_color/harmony.json; DATA/master_color/emotion_palettes.json"
+  },
+  {
+   "at": "colour.roles",
+   "value": "60/30/10",
+   "because": [
+    "saturation balanced",
+    "idiom anime"
+   ],
+   "src": "DATA/master_color/harmony.json role_proportions p100"
+  },
+  {
+   "at": "materials",
+   "value": [
+    "cloth_matte",
+    "glass",
+    "hair",
+    "metal_gold",
+    "skin"
+   ],
+   "because": [
+    "words in the brief: cloth_matte, glass, hair, metal_gold, skin",
+    "realism 0.3"
+   ],
+   "src": "DATA/weapons/weapon_parts.json material_rendering_rules"
+  },
+  {
+   "at": "background.detail_vs_subject",
+   "value": 0.211,
+   "because": [
+    "shot MCU",
+    "simplification 0.45",
+    "detail outweighs readability"
+   ],
+   "src": "DATA/layout/layout_rules.json BG_LOW_DETAIL"
+  },
+  {
+   "at": "focal.targets",
+   "value": [
+    "vesna.eyes",
+    "vesna.pendant"
+   ],
+   "because": [
+    "vesna: focal given"
+   ],
+   "src": "DATA/composition/measurements.json focal_contrast"
+  },
+  {
+   "at": "focal.goal_resolution",
+   "value": "detail",
+   "because": [
+    "declared weights",
+    "{'detail': 0.2, 'readability': 0.1}"
+   ],
+   "src": "brief goals"
+  },
+  {
+   "at": "staging.line_pattern",
+   "value": "s_curve",
+   "because": [
+    "mood affection",
+    "still"
+   ],
+   "src": "DATA/layout/layout_rules.json pattern_mood_map"
+  }
+ ]
+}

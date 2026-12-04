@@ -1,0 +1,4928 @@
+{
+ "id": "heads.authored_bust",
+ "version": "1.0.0",
+ "domain": "heads",
+ "title": "Authored bust portrait (the Vesna method)",
+ "summary": "Hand-written form layers, painted light and shadow shapes, thin deliberate lines, a crop that keeps what the method does well: face, hair, shoulders. Every character gets a new palette, a hair and garment choice and small landmark warps; the drawing itself is authored, not generated from a rig.",
+ "canvas": {
+  "ppu": 2,
+  "seed": 7
+ },
+ "authored": {
+  "source_frame": [
+   720,
+   900
+  ],
+  "default_crop": "bust",
+  "crops": {
+   "bust": [
+    0,
+    60,
+    720,
+    840
+   ],
+   "portrait": [
+    60,
+    120,
+    600,
+    750
+   ],
+   "close": [
+    140,
+    120,
+    430,
+    540
+   ]
+  },
+  "warps": {
+   "face_wide": [
+    {
+     "at": [
+      262,
+      362
+     ],
+     "d": [
+      -14,
+      0
+     ],
+     "s": 52
+    },
+    {
+     "at": [
+      442,
+      360
+     ],
+     "d": [
+      14,
+      0
+     ],
+     "s": 52
+    }
+   ],
+   "jaw_taper": [
+    {
+     "at": [
+      302,
+      430
+     ],
+     "d": [
+      14,
+      0
+     ],
+     "s": 44
+    },
+    {
+     "at": [
+      402,
+      430
+     ],
+     "d": [
+      -14,
+      0
+     ],
+     "s": 44
+    }
+   ],
+   "chin_long": [
+    {
+     "at": [
+      350,
+      448
+     ],
+     "d": [
+      0,
+      16
+     ],
+     "s": 44
+    }
+   ],
+   "eye_open": [
+    {
+     "at": [
+      300,
+      308
+     ],
+     "d": [
+      0,
+      -7
+     ],
+     "s": 17
+    },
+    {
+     "at": [
+      405,
+      306
+     ],
+     "d": [
+      0,
+      -7
+     ],
+     "s": 17
+    },
+    {
+     "at": [
+      300,
+      345
+     ],
+     "d": [
+      0,
+      6
+     ],
+     "s": 17
+    },
+    {
+     "at": [
+      405,
+      343
+     ],
+     "d": [
+      0,
+      6
+     ],
+     "s": 17
+    }
+   ],
+   "brow_low": [
+    {
+     "at": [
+      300,
+      288
+     ],
+     "d": [
+      0,
+      8
+     ],
+     "s": 28
+    },
+    {
+     "at": [
+      405,
+      286
+     ],
+     "d": [
+      0,
+      8
+     ],
+     "s": 28
+    }
+   ],
+   "mouth_w": [
+    {
+     "at": [
+      330,
+      397
+     ],
+     "d": [
+      -7,
+      0
+     ],
+     "s": 16
+    },
+    {
+     "at": [
+      376,
+      391
+     ],
+     "d": [
+      7,
+      0
+     ],
+     "s": 16
+    }
+   ],
+   "shoulder_wide": [
+    {
+     "at": [
+      180,
+      560
+     ],
+     "d": [
+      -16,
+      0
+     ],
+     "s": 85
+    },
+    {
+     "at": [
+      534,
+      560
+     ],
+     "d": [
+      16,
+      0
+     ],
+     "s": 85
+    },
+    {
+     "at": [
+      180,
+      760
+     ],
+     "d": [
+      -10,
+      0
+     ],
+     "s": 90
+    },
+    {
+     "at": [
+      534,
+      760
+     ],
+     "d": [
+      10,
+      0
+     ],
+     "s": 90
+    }
+   ]
+  }
+ },
+ "derive": {
+  "MOODS": {
+   "dusk": [
+    [
+     0,
+     "#1d1b44"
+    ],
+    [
+     0.34,
+     "#4e2d68"
+    ],
+    [
+     0.66,
+     "#a54271"
+    ],
+    [
+     1,
+     "#f28e64"
+    ]
+   ],
+   "day": [
+    [
+     0,
+     "#9fc3e4"
+    ],
+    [
+     0.55,
+     "#d5e4ec"
+    ],
+    [
+     1,
+     "#f1e9dc"
+    ]
+   ],
+   "night": [
+    [
+     0,
+     "#0d1024"
+    ],
+    [
+     0.6,
+     "#222a52"
+    ],
+    [
+     1,
+     "#3b3d68"
+    ]
+   ],
+   "studio": [
+    [
+     0,
+     "#4b4a55"
+    ],
+    [
+     1,
+     "#8a8580"
+    ]
+   ],
+   "none": [
+    [
+     0,
+     "#00000000"
+    ],
+    [
+     1,
+     "#00000000"
+    ]
+   ]
+  },
+  "crops": {
+   "bust": [
+    0,
+    60,
+    720,
+    840
+   ],
+   "portrait": [
+    60,
+    120,
+    600,
+    750
+   ],
+   "close": [
+    140,
+    120,
+    430,
+    540
+   ]
+  },
+  "crops_w": "get(crops,crop)[2]",
+  "scale": "canvas_w / crops_w",
+  "hairshadow": "mix(hair,'#160a26',.38)",
+  "hairmid": "mix(hair,'#ffffff',.14)",
+  "hairlit": "mix(hair,'#ffffff',.42)",
+  "hairshine": "mix(hair,'#ffffff',.65)",
+  "skinshadow": "mix(skin,'#a8505a',.3)",
+  "skinlight": "mix(skin,'#ffffff',.55)",
+  "blush": "mix(skin,'#ee5a78',.42)",
+  "lip": "mix(skin,'#c23a5c',.62)",
+  "jadedeep": "mix(iris,'#07201e',.62)",
+  "jadelight": "mix(iris,'#ffffff',.62)",
+  "gownlight": "mix(garment,'#ffffff',.14)",
+  "gownshadow": "mix(garment,'#000000',.42)",
+  "triml": "mix(trim,'#ffffff',.5)",
+  "sky_stops": "get(MOODS, mood)",
+  "city1": "mix(ramp(sky_stops,.4),'#000010',.35)",
+  "city2": "mix(ramp(sky_stops,.3),'#000010',.55)",
+  "crop_y": "get(crops,crop)[1]"
+ },
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": "id prefix if two recipes share a document"
+  },
+  "canvas_w": {
+   "type": "number",
+   "default": 720,
+   "min": 240,
+   "max": 1600,
+   "source": "estimated",
+   "note": "output width in document units (the method was drawn at 720)"
+  },
+  "crop": {
+   "type": "enum",
+   "default": "bust",
+   "source": "choice",
+   "note": "bust keeps Vesna's framing; close hides the neck-line of the garment",
+   "values": [
+    "bust",
+    "portrait",
+    "close"
+   ]
+  },
+  "flip": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": "mirrors the whole drawing including the light"
+  },
+  "light": {
+   "type": "enum",
+   "default": "left",
+   "source": "choice",
+   "note": "selects which painted shadow set is used; soft is the small under-chin shadow only",
+   "values": [
+    "left",
+    "right",
+    "soft"
+   ]
+  },
+  "mood": {
+   "type": "enum",
+   "default": "dusk",
+   "source": "choice",
+   "note": "background ground",
+   "values": [
+    "dusk",
+    "day",
+    "night",
+    "studio",
+    "none"
+   ]
+  },
+  "hair_style": {
+   "type": "enum",
+   "default": "long",
+   "source": "choice",
+   "note": "authored hair sets; R04 corrected",
+   "values": [
+    "long",
+    "bob",
+    "short",
+    "ponytail"
+   ]
+  },
+  "garment_style": {
+   "type": "enum",
+   "default": "sweetheart",
+   "source": "choice",
+   "note": "authored garment sets; one_shoulder is Vesna's declared asymmetric gown",
+   "values": [
+    "sweetheart",
+    "one_shoulder",
+    "high_collar",
+    "tee"
+   ]
+  },
+  "chest_form": {
+   "type": "enum",
+   "default": "plane",
+   "source": "choice",
+   "note": "flat reproduces the flat chest patch; keep plane",
+   "values": [
+    "plane",
+    "flat"
+   ]
+  },
+  "crown_detail": {
+   "type": "bool",
+   "default": true,
+   "source": "choice",
+   "note": "false reproduces the smooth helmet crown"
+  },
+  "wisps": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": "the loose wisps of Vesna's first pass; reproduces ribbon hair. Keep off"
+  },
+  "beard": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": ""
+  },
+  "age_lines": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": ""
+  },
+  "jewelry": {
+   "type": "bool",
+   "default": true,
+   "source": "choice",
+   "note": ""
+  },
+  "face_wide": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1.2,
+   "source": "estimated",
+   "note": "estimated: tested over the held-out characters"
+  },
+  "jaw_taper": {
+   "type": "number",
+   "default": 0,
+   "min": -0.9,
+   "max": 1,
+   "source": "estimated",
+   "note": "estimated: wider values fold the jaw line"
+  },
+  "chin_long": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "estimated"
+  },
+  "eye_open": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "estimated: past -1 the eye shapes pinch the iris"
+  },
+  "brow_low": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "estimated"
+  },
+  "mouth_w": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "estimated"
+  },
+  "shoulder_wide": {
+   "type": "number",
+   "default": 0,
+   "min": -1,
+   "max": 1.2,
+   "source": "estimated",
+   "note": "estimated"
+  },
+  "ink": {
+   "type": "color",
+   "default": "#2a1b2e",
+   "source": "choice",
+   "note": ""
+  },
+  "skin": {
+   "type": "color",
+   "default": "#fadfcc",
+   "source": "choice",
+   "note": ""
+  },
+  "hair": {
+   "type": "color",
+   "default": "#7f2654",
+   "source": "choice",
+   "note": ""
+  },
+  "iris": {
+   "type": "color",
+   "default": "#2fa37a",
+   "source": "choice",
+   "note": ""
+  },
+  "garment": {
+   "type": "color",
+   "default": "#2a2546",
+   "source": "choice",
+   "note": ""
+  },
+  "trim": {
+   "type": "color",
+   "default": "#e0b24f",
+   "source": "choice",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette, weights and the ordered layer stack",
+   "check": "layer order: back hair, skin, garment, face, features, crown, fringe, lines, jewelry",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "=ink",
+      "white": "#fffaf5",
+      "hair": "=hair",
+      "hairshadow": "=hairshadow",
+      "hairmid": "=hairmid",
+      "hairlit": "=hairlit",
+      "hairshine": "=hairshine",
+      "skin": "=skin",
+      "skinlight": "=skinlight",
+      "skinshadow": "=skinshadow",
+      "blush": "=blush",
+      "lip": "=lip",
+      "jade": "=iris",
+      "jadedeep": "=jadedeep",
+      "jadelight": "=jadelight",
+      "gown": "=garment",
+      "gownlight": "=gownlight",
+      "gownshadow": "=gownshadow",
+      "trim": "=trim",
+      "triml": "=triml",
+      "city1": "=city1",
+      "city2": "=city2",
+      "win": "#ffd27a",
+      "skyB": "=ramp(sky_stops,1)"
+     }
+    },
+    {
+     "op": "weights",
+     "outer": "=2.0*scale",
+     "inner": "=1.2*scale",
+     "detail": "=.8*scale",
+     "hair": "=.6*scale"
+    },
+    {
+     "op": "plan",
+     "values": {
+      "light": 0.84,
+      "half": 0.5,
+      "dark": 0.2
+     },
+     "focal": [
+      "=352*scale",
+      "=(322-crop_y)*scale"
+     ],
+     "notes": "authored bust: form layers, painted light and shadow, thin lines, crop"
+    },
+    {
+     "op": "layer",
+     "name": "background",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_behind",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_behind_paint",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "figure",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "figure_paint",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "figure_lines",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "garment",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "garment_paint",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "garment_lines",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "face",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "face_paint",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "features",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_crown",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_crown_paint",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_fringe",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_fringe_paint",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "hair_lines",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "jewelry",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "guides",
+     "kind": "vector"
+    }
+   ]
+  },
+  {
+   "id": "background",
+   "title": "Background bands, skyline and glow (or a plain ground)",
+   "when": "mood != 'none'",
+   "check": "value separation from the hair silhouette",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "s0": "=ramp(sky_stops,0)",
+      "s1": "=ramp(sky_stops,0.0169492)",
+      "s2": "=ramp(sky_stops,0.0338983)",
+      "s3": "=ramp(sky_stops,0.0508475)",
+      "s4": "=ramp(sky_stops,0.0677966)",
+      "s5": "=ramp(sky_stops,0.0847458)",
+      "s6": "=ramp(sky_stops,0.101695)",
+      "s7": "=ramp(sky_stops,0.118644)",
+      "s8": "=ramp(sky_stops,0.135593)",
+      "s9": "=ramp(sky_stops,0.152542)",
+      "s10": "=ramp(sky_stops,0.169492)",
+      "s11": "=ramp(sky_stops,0.186441)",
+      "s12": "=ramp(sky_stops,0.20339)",
+      "s13": "=ramp(sky_stops,0.220339)",
+      "s14": "=ramp(sky_stops,0.237288)",
+      "s15": "=ramp(sky_stops,0.254237)",
+      "s16": "=ramp(sky_stops,0.271186)",
+      "s17": "=ramp(sky_stops,0.288136)",
+      "s18": "=ramp(sky_stops,0.305085)",
+      "s19": "=ramp(sky_stops,0.322034)",
+      "s20": "=ramp(sky_stops,0.338983)",
+      "s21": "=ramp(sky_stops,0.355932)",
+      "s22": "=ramp(sky_stops,0.372881)",
+      "s23": "=ramp(sky_stops,0.389831)",
+      "s24": "=ramp(sky_stops,0.40678)",
+      "s25": "=ramp(sky_stops,0.423729)",
+      "s26": "=ramp(sky_stops,0.440678)",
+      "s27": "=ramp(sky_stops,0.457627)",
+      "s28": "=ramp(sky_stops,0.474576)",
+      "s29": "=ramp(sky_stops,0.491525)",
+      "s30": "=ramp(sky_stops,0.508475)",
+      "s31": "=ramp(sky_stops,0.525424)",
+      "s32": "=ramp(sky_stops,0.542373)",
+      "s33": "=ramp(sky_stops,0.559322)",
+      "s34": "=ramp(sky_stops,0.576271)",
+      "s35": "=ramp(sky_stops,0.59322)",
+      "s36": "=ramp(sky_stops,0.610169)",
+      "s37": "=ramp(sky_stops,0.627119)",
+      "s38": "=ramp(sky_stops,0.644068)",
+      "s39": "=ramp(sky_stops,0.661017)",
+      "s40": "=ramp(sky_stops,0.677966)",
+      "s41": "=ramp(sky_stops,0.694915)",
+      "s42": "=ramp(sky_stops,0.711864)",
+      "s43": "=ramp(sky_stops,0.728814)",
+      "s44": "=ramp(sky_stops,0.745763)",
+      "s45": "=ramp(sky_stops,0.762712)",
+      "s46": "=ramp(sky_stops,0.779661)",
+      "s47": "=ramp(sky_stops,0.79661)",
+      "s48": "=ramp(sky_stops,0.813559)",
+      "s49": "=ramp(sky_stops,0.830508)",
+      "s50": "=ramp(sky_stops,0.847458)",
+      "s51": "=ramp(sky_stops,0.864407)",
+      "s52": "=ramp(sky_stops,0.881356)",
+      "s53": "=ramp(sky_stops,0.898305)",
+      "s54": "=ramp(sky_stops,0.915254)",
+      "s55": "=ramp(sky_stops,0.932203)",
+      "s56": "=ramp(sky_stops,0.949153)",
+      "s57": "=ramp(sky_stops,0.966102)",
+      "s58": "=ramp(sky_stops,0.983051)",
+      "s59": "=ramp(sky_stops,1)"
+     }
+    },
+    {
+     "$authored": "background",
+     "items": [
+      {
+       "$each": "range(60)",
+       "as": "i",
+       "do": {
+        "k": "R",
+        "id": "sky{{i}}",
+        "xywh": [
+         0,
+         "=i*10.8-.6",
+         720,
+         11.8
+        ],
+        "c": "s{{i}}"
+       }
+      },
+      {
+       "k": "R",
+       "id": "skybase",
+       "xywh": [
+        0,
+        640,
+        720,
+        260
+       ],
+       "c": "skyB"
+      }
+     ]
+    },
+    {
+     "$if": "mood=='dusk' or mood=='night'",
+     "then": [
+      {
+       "$authored": "background",
+       "items": [
+        {
+         "k": "G",
+         "op": "glow",
+         "layer": "background",
+         "id": "dusk",
+         "at": [
+          120,
+          620
+         ],
+         "r": 330,
+         "color": "s47",
+         "opacity": 0.5,
+         "rings": 44,
+         "squash": 0.75,
+         "xy": [
+          "at"
+         ],
+         "sc": [
+          "r"
+         ]
+        },
+        {
+         "k": "R",
+         "id": "far0",
+         "xywh": [
+          -10,
+          679,
+          64,
+          221
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far1",
+         "xywh": [
+          54,
+          690,
+          64,
+          210
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far2",
+         "xywh": [
+          118,
+          608,
+          73,
+          292
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far3",
+         "xywh": [
+          191,
+          681,
+          47,
+          219
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far4",
+         "xywh": [
+          238,
+          584,
+          47,
+          316
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far5",
+         "xywh": [
+          285,
+          637,
+          64,
+          263
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far6",
+         "xywh": [
+          349,
+          583,
+          45,
+          317
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far7",
+         "xywh": [
+          394,
+          570,
+          70,
+          330
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far8",
+         "xywh": [
+          464,
+          661,
+          74,
+          239
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far9",
+         "xywh": [
+          538,
+          600,
+          64,
+          300
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far10",
+         "xywh": [
+          602,
+          576,
+          36,
+          324
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far11",
+         "xywh": [
+          638,
+          569,
+          39,
+          331
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far12",
+         "xywh": [
+          677,
+          621,
+          48,
+          279
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "far13",
+         "xywh": [
+          725,
+          567,
+          74,
+          333
+         ],
+         "c": "city1"
+        },
+        {
+         "k": "R",
+         "id": "near0",
+         "xywh": [
+          -14,
+          731,
+          85,
+          169
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w0_765_46",
+         "xywh": [
+          46,
+          765,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_809_-5",
+         "xywh": [
+          -5,
+          809,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_809_12",
+         "xywh": [
+          12,
+          809,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_809_29",
+         "xywh": [
+          29,
+          809,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_809_46",
+         "xywh": [
+          46,
+          809,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_831_46",
+         "xywh": [
+          46,
+          831,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_853_29",
+         "xywh": [
+          29,
+          853,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_853_46",
+         "xywh": [
+          46,
+          853,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w0_875_46",
+         "xywh": [
+          46,
+          875,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near1",
+         "xywh": [
+          71,
+          762,
+          60,
+          138
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w1_774_114",
+         "xywh": [
+          114,
+          774,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_796_80",
+         "xywh": [
+          80,
+          796,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_796_97",
+         "xywh": [
+          97,
+          796,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_818_97",
+         "xywh": [
+          97,
+          818,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_818_114",
+         "xywh": [
+          114,
+          818,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_840_80",
+         "xywh": [
+          80,
+          840,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_840_97",
+         "xywh": [
+          97,
+          840,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_862_80",
+         "xywh": [
+          80,
+          862,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_884_80",
+         "xywh": [
+          80,
+          884,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w1_884_114",
+         "xywh": [
+          114,
+          884,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near2",
+         "xywh": [
+          131,
+          739,
+          97,
+          161
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w2_751_140",
+         "xywh": [
+          140,
+          751,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_751_174",
+         "xywh": [
+          174,
+          751,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_751_191",
+         "xywh": [
+          191,
+          751,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_773_157",
+         "xywh": [
+          157,
+          773,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_773_191",
+         "xywh": [
+          191,
+          773,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_773_208",
+         "xywh": [
+          208,
+          773,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_795_174",
+         "xywh": [
+          174,
+          795,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_795_208",
+         "xywh": [
+          208,
+          795,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_817_140",
+         "xywh": [
+          140,
+          817,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_817_174",
+         "xywh": [
+          174,
+          817,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_817_191",
+         "xywh": [
+          191,
+          817,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_817_208",
+         "xywh": [
+          208,
+          817,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_839_140",
+         "xywh": [
+          140,
+          839,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_839_174",
+         "xywh": [
+          174,
+          839,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_839_208",
+         "xywh": [
+          208,
+          839,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_883_140",
+         "xywh": [
+          140,
+          883,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_883_157",
+         "xywh": [
+          157,
+          883,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w2_883_208",
+         "xywh": [
+          208,
+          883,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near3",
+         "xywh": [
+          228,
+          710,
+          68,
+          190
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w3_722_271",
+         "xywh": [
+          271,
+          722,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_766_254",
+         "xywh": [
+          254,
+          766,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_766_271",
+         "xywh": [
+          271,
+          766,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_788_254",
+         "xywh": [
+          254,
+          788,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_810_237",
+         "xywh": [
+          237,
+          810,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_832_237",
+         "xywh": [
+          237,
+          832,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_832_254",
+         "xywh": [
+          254,
+          832,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_854_237",
+         "xywh": [
+          237,
+          854,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_854_254",
+         "xywh": [
+          254,
+          854,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w3_876_271",
+         "xywh": [
+          271,
+          876,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near4",
+         "xywh": [
+          296,
+          785,
+          69,
+          115
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w4_797_305",
+         "xywh": [
+          305,
+          797,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_797_322",
+         "xywh": [
+          322,
+          797,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_797_356",
+         "xywh": [
+          356,
+          797,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_819_305",
+         "xywh": [
+          305,
+          819,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_819_322",
+         "xywh": [
+          322,
+          819,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_819_356",
+         "xywh": [
+          356,
+          819,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_841_305",
+         "xywh": [
+          305,
+          841,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_863_339",
+         "xywh": [
+          339,
+          863,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_863_356",
+         "xywh": [
+          356,
+          863,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w4_885_305",
+         "xywh": [
+          305,
+          885,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near5",
+         "xywh": [
+          365,
+          766,
+          57,
+          134
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w5_800_374",
+         "xywh": [
+          374,
+          800,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w5_800_408",
+         "xywh": [
+          408,
+          800,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w5_866_391",
+         "xywh": [
+          391,
+          866,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near6",
+         "xywh": [
+          422,
+          800,
+          57,
+          100
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w6_812_448",
+         "xywh": [
+          448,
+          812,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_834_431",
+         "xywh": [
+          431,
+          834,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_834_448",
+         "xywh": [
+          448,
+          834,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_834_465",
+         "xywh": [
+          465,
+          834,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_856_431",
+         "xywh": [
+          431,
+          856,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_856_448",
+         "xywh": [
+          448,
+          856,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_856_465",
+         "xywh": [
+          465,
+          856,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w6_878_448",
+         "xywh": [
+          448,
+          878,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near7",
+         "xywh": [
+          479,
+          764,
+          100,
+          136
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w7_798_488",
+         "xywh": [
+          488,
+          798,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_798_505",
+         "xywh": [
+          505,
+          798,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_798_522",
+         "xywh": [
+          522,
+          798,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_798_556",
+         "xywh": [
+          556,
+          798,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_820_556",
+         "xywh": [
+          556,
+          820,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_842_488",
+         "xywh": [
+          488,
+          842,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_842_556",
+         "xywh": [
+          556,
+          842,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_864_522",
+         "xywh": [
+          522,
+          864,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_864_556",
+         "xywh": [
+          556,
+          864,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_886_539",
+         "xywh": [
+          539,
+          886,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w7_886_556",
+         "xywh": [
+          556,
+          886,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near8",
+         "xywh": [
+          579,
+          764,
+          70,
+          136
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w8_776_605",
+         "xywh": [
+          605,
+          776,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_776_622",
+         "xywh": [
+          622,
+          776,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_776_639",
+         "xywh": [
+          639,
+          776,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_798_605",
+         "xywh": [
+          605,
+          798,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_798_622",
+         "xywh": [
+          622,
+          798,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_820_605",
+         "xywh": [
+          605,
+          820,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_842_605",
+         "xywh": [
+          605,
+          842,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_864_639",
+         "xywh": [
+          639,
+          864,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w8_886_605",
+         "xywh": [
+          605,
+          886,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near9",
+         "xywh": [
+          649,
+          763,
+          73,
+          137
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w9_775_658",
+         "xywh": [
+          658,
+          775,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_797_675",
+         "xywh": [
+          675,
+          797,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_797_709",
+         "xywh": [
+          709,
+          797,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_819_709",
+         "xywh": [
+          709,
+          819,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_841_658",
+         "xywh": [
+          658,
+          841,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_841_709",
+         "xywh": [
+          709,
+          841,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_863_658",
+         "xywh": [
+          658,
+          863,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_863_675",
+         "xywh": [
+          675,
+          863,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_863_709",
+         "xywh": [
+          709,
+          863,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w9_885_709",
+         "xywh": [
+          709,
+          885,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "near10",
+         "xywh": [
+          722,
+          724,
+          70,
+          176
+         ],
+         "c": "city2"
+        },
+        {
+         "k": "R",
+         "id": "w10_758_748",
+         "xywh": [
+          748,
+          758,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_780_731",
+         "xywh": [
+          731,
+          780,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_780_782",
+         "xywh": [
+          782,
+          780,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_802_748",
+         "xywh": [
+          748,
+          802,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_802_782",
+         "xywh": [
+          782,
+          802,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_846_731",
+         "xywh": [
+          731,
+          846,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_846_748",
+         "xywh": [
+          748,
+          846,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_846_782",
+         "xywh": [
+          782,
+          846,
+          7,
+          11
+         ],
+         "c": "win"
+        },
+        {
+         "k": "R",
+         "id": "w10_868_782",
+         "xywh": [
+          782,
+          868,
+          7,
+          11
+         ],
+         "c": "win"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "forms",
+   "title": "Form layers: back hair, skin, garment, face, crown, fringe as closed shapes",
+   "check": "each form is one closed shape with a real silhouette; no line art yet",
+   "ops": [
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_behind",
+       "items": [
+        {
+         "k": "S",
+         "id": "hair_mass",
+         "d": "M 256 214 C 294 150 398 150 456 212 C 500 260 498 340 500 410 C 502 482 504 552 524 616 C 534 660 548 700 568 738 C 540 730 516 714 490 682 C 498 746 520 806 560 860 C 520 852 480 818 452 764 C 442 816 446 862 466 900 L 244 900 C 232 830 212 776 196 718 C 180 748 166 766 158 782 C 170 730 176 680 182 600 C 196 500 228 354 256 214 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_behind",
+       "items": [
+        {
+         "k": "S",
+         "id": "hair_mass",
+         "d": "M 252 214 C 290 150 402 150 458 212 C 498 258 500 344 498 416 C 496 462 486 498 462 520 C 444 506 432 490 424 470 L 276 470 C 268 492 254 510 234 522 C 208 496 200 454 202 410 C 204 340 216 262 252 214 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='short'",
+     "then": [
+      {
+       "$authored": "hair_behind",
+       "items": [
+        {
+         "k": "S",
+         "id": "hair_mass",
+         "d": "M 256 214 C 294 150 398 150 456 212 C 490 250 490 310 480 356 C 470 374 456 378 450 366 C 454 300 436 260 408 244 L 296 244 C 268 262 252 300 256 368 C 248 380 234 374 226 356 C 216 310 222 252 256 214 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='ponytail'",
+     "then": [
+      {
+       "$authored": "hair_behind",
+       "items": [
+        {
+         "k": "S",
+         "id": "hair_mass",
+         "d": "M 256 214 C 294 150 398 150 456 212 C 496 260 494 332 478 370 C 470 384 458 380 452 368 C 456 300 436 262 408 244 L 296 244 C 266 262 250 300 256 370 C 248 384 232 376 224 352 C 216 306 224 252 256 214 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        },
+        {
+         "k": "S",
+         "id": "tail",
+         "d": "M 454 196 C 512 150 590 170 612 240 C 632 310 618 400 586 470 C 594 416 584 362 562 336 C 584 412 568 494 534 546 C 540 490 528 430 504 396 C 512 454 496 508 468 540 C 470 470 470 400 462 340 C 474 300 472 240 454 196 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.8
+        },
+        {
+         "k": "S",
+         "id": "tie",
+         "d": "M 448 210 C 456 200 470 200 476 210 C 480 224 476 236 468 240 C 458 238 448 226 448 210 Z",
+         "c": "trim",
+         "line": "ink",
+         "w": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_crown",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown",
+         "d": "M 240 322 C 222 282 238 216 272 194 C 298 166 352 160 388 176 C 428 178 468 220 472 266 C 482 300 470 340 454 364 C 460 306 444 268 412 252 C 374 226 348 234 324 244 C 288 256 272 296 262 334 L 252 362 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_fringe",
+       "items": [
+        {
+         "k": "S",
+         "id": "cowlick",
+         "d": "M 322 176 C 336 158 362 152 386 160 C 372 164 358 172 348 184 C 338 178 330 176 322 176 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.4,
+         "when": "crown_detail"
+        },
+        {
+         "k": "S",
+         "id": "fringe_l",
+         "d": "M 366 206 C 344 242 338 270 306 292 C 290 302 280 316 272 334 C 270 300 282 272 298 252 C 268 272 254 314 250 356 C 240 316 248 274 268 248 C 294 212 324 200 366 206 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "fringe_r",
+         "d": "M 362 204 C 374 240 386 276 424 300 C 408 278 404 260 402 246 C 422 278 442 292 456 318 C 456 276 432 238 404 220 C 388 208 376 204 362 204 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "fringe_mid",
+         "d": "M 356 208 C 346 240 340 262 330 280 C 352 266 366 248 368 216 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.1
+        },
+        {
+         "k": "S",
+         "id": "side_l",
+         "d": "M 260 296 C 254 348 268 392 264 434 C 264 474 244 494 234 520 C 244 478 244 456 234 420 C 218 372 230 322 260 296 Z",
+         "c": "hairmid",
+         "line": "ink",
+         "w": 1.5
+        },
+        {
+         "k": "S",
+         "id": "side_r",
+         "d": "M 452 284 C 452 342 432 376 440 420 C 446 454 476 474 490 486 C 452 476 424 448 422 414 C 420 368 448 332 436 292 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.6
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_crown",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown",
+         "d": "M 236 346 C 216 290 232 222 272 192 C 300 166 352 160 392 176 C 434 184 474 228 476 284 C 482 318 474 358 462 384 C 462 324 448 282 416 258 C 378 234 340 236 316 248 C 280 262 262 310 258 364 L 246 392 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_fringe",
+       "items": [
+        {
+         "k": "S",
+         "id": "fringe_a",
+         "d": "M 262 240 C 268 276 266 310 256 340 C 276 316 290 288 298 256 C 286 244 274 240 262 240 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "fringe_b",
+         "d": "M 296 226 C 304 262 306 294 302 324 C 320 300 336 268 338 236 C 322 226 308 224 296 226 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "fringe_c",
+         "d": "M 338 220 C 344 256 348 286 344 318 C 366 292 378 262 380 228 C 366 220 350 218 338 220 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "fringe_d",
+         "d": "M 380 224 C 390 256 394 288 390 318 C 410 294 424 266 424 240 C 410 230 394 224 380 224 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "fringe_e",
+         "d": "M 424 238 C 436 266 442 294 442 322 C 458 298 460 272 454 252 C 446 244 434 240 424 238 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "side_cheek_l",
+         "d": "M 252 330 C 250 390 248 448 236 512 C 216 480 214 420 226 360 Z",
+         "c": "hairmid",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "side_cheek_r",
+         "d": "M 456 330 C 462 390 470 454 462 514 C 480 480 486 420 474 360 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='short'",
+     "then": [
+      {
+       "$authored": "hair_crown",
+       "items": [
+        {
+         "k": "S",
+         "id": "spike_a",
+         "d": "M 258 228 C 248 208 250 188 264 174 C 272 192 284 204 300 212 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "spike_b",
+         "d": "M 288 200 C 290 176 306 156 332 148 C 330 168 338 184 356 192 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "spike_c",
+         "d": "M 340 188 C 354 166 378 154 406 158 C 394 170 394 188 404 204 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "spike_d",
+         "d": "M 398 202 C 416 186 438 184 456 192 C 444 204 446 220 452 236 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "crown",
+         "d": "M 240 322 C 228 276 240 222 276 196 C 302 168 354 162 392 176 C 432 182 468 222 470 268 C 480 304 468 340 454 362 C 454 306 442 270 414 252 C 376 228 344 236 322 246 C 288 258 268 298 262 340 L 250 360 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='short'",
+     "then": [
+      {
+       "$authored": "hair_fringe",
+       "items": [
+        {
+         "k": "S",
+         "id": "fringe_a",
+         "d": "M 278 240 C 292 262 304 278 322 288 C 322 268 326 252 336 240 C 320 234 296 234 278 240 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "fringe_b",
+         "d": "M 336 236 C 346 262 360 278 382 286 C 380 268 382 252 392 238 C 376 232 354 232 336 236 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "fringe_c",
+         "d": "M 392 238 C 406 260 420 274 442 280 C 438 260 432 248 422 238 C 412 236 400 236 392 238 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "sideburn_l",
+         "d": "M 252 330 C 248 352 252 374 258 388 C 266 372 270 350 268 330 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        },
+        {
+         "k": "S",
+         "id": "sideburn_r",
+         "d": "M 452 330 C 456 352 452 374 446 388 C 438 372 434 350 436 330 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='ponytail'",
+     "then": [
+      {
+       "$authored": "hair_crown",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown",
+         "d": "M 240 322 C 222 282 238 216 272 194 C 298 166 352 160 388 176 C 428 178 468 220 472 266 C 482 300 470 340 454 364 C 460 306 444 268 412 252 C 374 226 348 234 324 244 C 288 256 272 296 262 334 L 252 362 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 2.0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='ponytail'",
+     "then": [
+      {
+       "$authored": "hair_fringe",
+       "items": [
+        {
+         "k": "S",
+         "id": "fringe_l",
+         "d": "M 366 206 C 344 242 338 270 306 292 C 290 302 280 316 272 334 C 270 300 282 272 298 252 C 268 272 254 314 250 356 C 240 316 248 274 268 248 C 294 212 324 200 366 206 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "fringe_r",
+         "d": "M 362 204 C 374 240 386 276 424 300 C 408 278 404 260 402 246 C 422 278 442 292 456 318 C 456 276 432 238 404 220 C 388 208 376 204 362 204 Z",
+         "c": "hair",
+         "line": "ink",
+         "w": 1.3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$authored": "figure",
+     "items": [
+      {
+       "k": "S",
+       "id": "neck_shoulders",
+       "d": "M 312 412 C 318 454 306 474 280 484 C 240 494 200 500 178 530 C 158 560 150 620 146 672 C 140 760 132 840 130 900 L 590 900 C 586 830 580 760 574 690 C 568 620 556 560 520 528 C 494 508 442 498 416 480 C 402 468 398 444 400 412 Z",
+       "c": "skin",
+       "line": "ink",
+       "w": 1.7
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='one_shoulder'",
+     "then": [
+      {
+       "$authored": "garment",
+       "items": [
+        {
+         "k": "S",
+         "id": "gown",
+         "d": "M 186 668 C 226 628 274 632 318 654 C 346 668 368 664 396 640 C 440 600 482 552 516 524 C 544 548 556 600 556 660 C 554 730 540 800 546 900 L 182 900 C 196 830 204 750 186 668 Z",
+         "c": "gown",
+         "line": "ink",
+         "w": 1.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='sweetheart'",
+     "then": [
+      {
+       "$authored": "garment",
+       "items": [
+        {
+         "k": "S",
+         "id": "gown",
+         "d": "M 176 664 C 214 612 276 610 322 648 C 340 662 350 676 356 690 C 362 676 374 662 392 648 C 436 610 498 612 536 664 C 546 720 540 800 548 900 L 174 900 C 182 820 172 730 176 664 Z",
+         "c": "gown",
+         "line": "ink",
+         "w": 1.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='high_collar'",
+     "then": [
+      {
+       "$authored": "garment",
+       "items": [
+        {
+         "k": "S",
+         "id": "coat",
+         "d": "M 262 490 C 226 500 196 512 172 540 C 148 580 136 660 128 760 C 124 820 120 860 118 900 L 598 900 C 594 860 590 820 586 760 C 578 660 566 580 544 540 C 522 514 490 500 454 490 C 430 518 396 540 358 544 C 320 540 286 518 262 490 Z",
+         "c": "gown",
+         "line": "ink",
+         "w": 1.8
+        },
+        {
+         "k": "S",
+         "id": "collar_l",
+         "d": "M 300 410 C 288 442 270 468 250 486 C 276 516 322 546 354 548 C 336 516 326 468 320 422 Z",
+         "c": "trim",
+         "line": "ink",
+         "w": 1.5
+        },
+        {
+         "k": "S",
+         "id": "collar_r",
+         "d": "M 412 410 C 422 442 440 468 462 486 C 434 516 390 546 358 548 C 374 516 386 468 392 422 Z",
+         "c": "trim",
+         "line": "ink",
+         "w": 1.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='tee'",
+     "then": [
+      {
+       "$authored": "garment",
+       "items": [
+        {
+         "k": "S",
+         "id": "tee",
+         "d": "M 262 494 C 232 502 200 512 176 536 C 158 562 146 612 138 664 L 188 684 C 192 720 192 820 188 900 L 528 900 C 524 820 524 720 528 684 L 578 664 C 570 612 558 562 540 536 C 516 512 484 502 454 494 C 438 540 408 584 358 594 C 308 584 278 540 262 494 Z",
+         "c": "gown",
+         "line": "ink",
+         "w": 1.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$authored": "face",
+     "items": [
+      {
+       "k": "S",
+       "id": "ear",
+       "d": "M 442 312 C 466 298 474 318 466 344 C 460 362 448 372 436 358 Z",
+       "c": "skin",
+       "line": "skinshadow",
+       "w": 1.2
+      },
+      {
+       "k": "S",
+       "id": "face",
+       "d": "M 264 252 C 280 206 326 192 370 202 C 420 208 452 246 452 294 C 452 340 434 372 416 396 C 398 420 372 444 350 448 C 328 442 298 418 282 394 C 262 368 250 332 252 298 C 252 276 256 262 264 252 Z",
+       "c": "skin",
+       "line": "ink",
+       "w": 1.7
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "light_shadow",
+   "title": "Painted light and shadow shapes (no blends, no outlines)",
+   "check": "every shape has a cause: face turn, neck, garment, hair volume; light side declared",
+   "ops": [
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_behind_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "back_shadow",
+         "d": "M 268 330 C 232 430 214 540 232 640 C 244 712 244 806 230 900 L 306 900 C 312 806 296 700 278 620 C 260 530 264 420 298 350 Z",
+         "c": "hairshadow"
+        },
+        {
+         "k": "S",
+         "id": "back_lock_a",
+         "d": "M 462 360 C 474 452 486 528 512 590 C 528 632 546 672 576 716 C 540 700 512 672 492 628 C 456 560 448 450 462 360 Z",
+         "c": "hairmid"
+        },
+        {
+         "k": "S",
+         "id": "back_lock_b",
+         "d": "M 234 470 C 224 556 206 638 150 720 C 186 696 214 650 226 590 C 240 536 240 500 234 470 Z",
+         "c": "hairmid"
+        },
+        {
+         "k": "S",
+         "id": "back_lock_c",
+         "d": "M 438 620 C 446 700 456 780 474 860 C 448 820 432 740 424 660 Z",
+         "c": "hairshadow"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_behind_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "back_shadow",
+         "d": "M 280 340 C 248 400 236 460 244 516 C 262 508 276 488 284 468 C 292 412 298 370 310 340 Z",
+         "c": "hairshadow"
+        },
+        {
+         "k": "S",
+         "id": "back_lock_a",
+         "d": "M 448 330 C 472 394 480 464 460 512 C 448 500 438 486 430 468 C 438 430 446 380 448 330 Z",
+         "c": "hairmid"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='ponytail'",
+     "then": [
+      {
+       "$authored": "hair_behind_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "tail_light",
+         "d": "M 498 220 C 554 210 590 258 592 330 C 576 276 548 238 498 220 Z",
+         "c": "hairmid"
+        },
+        {
+         "k": "S",
+         "id": "tail_shadow",
+         "d": "M 504 396 C 512 454 496 508 468 540 C 470 470 470 400 462 340 C 478 348 494 368 504 396 Z",
+         "c": "hairshadow"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_crown_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown_lock_a",
+         "d": "M 290 198 C 302 186 314 180 328 178 C 316 194 310 214 306 238 C 300 222 296 208 290 198 Z",
+         "c": "hairshadow",
+         "o": 0.75,
+         "when": "crown_detail"
+        },
+        {
+         "k": "S",
+         "id": "crown_lock_b",
+         "d": "M 410 188 C 426 200 436 214 442 232 C 430 226 420 222 412 222 C 416 208 414 198 410 188 Z",
+         "c": "hairshadow",
+         "o": 0.75,
+         "when": "crown_detail"
+        },
+        {
+         "k": "S",
+         "id": "crown_light",
+         "d": "M 258 250 C 290 194 344 186 394 206 C 352 200 306 212 278 254 C 266 268 260 284 252 302 C 248 282 250 264 258 250 Z",
+         "c": "hairmid",
+         "o": 0.8,
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_r",
+         "d": "M 460 256 C 432 200 380 186 330 204 C 372 200 416 212 442 256 C 454 270 458 286 464 304 C 468 282 468 266 460 256 Z",
+         "c": "hairmid",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_s",
+         "d": "M 276 220 C 310 190 360 186 410 208 C 372 200 322 204 288 232 Z",
+         "c": "hairmid",
+         "o": 0.7,
+         "light": "soft"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_fringe_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "shine_l",
+         "d": "M 326 220 C 312 238 300 254 290 272 C 296 248 308 232 326 220 Z",
+         "c": "hairlit"
+        },
+        {
+         "k": "S",
+         "id": "shine_r",
+         "d": "M 380 220 C 388 242 398 258 412 270 C 400 246 396 230 380 220 Z",
+         "c": "hairlit"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_crown_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown_light",
+         "d": "M 256 262 C 284 200 344 188 402 206 C 352 204 306 218 280 262 C 268 278 262 290 256 306 Z",
+         "c": "hairmid",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_r",
+         "d": "M 466 262 C 438 200 380 188 322 206 C 372 204 418 218 444 262 C 456 278 462 290 468 306 Z",
+         "c": "hairmid",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_s",
+         "d": "M 276 224 C 312 192 366 190 416 212 C 374 204 324 208 290 236 Z",
+         "c": "hairmid",
+         "o": 0.7,
+         "light": "soft"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_fringe_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "shine_mid",
+         "d": "M 320 214 C 310 232 306 250 306 268 C 316 248 326 230 338 216 Z",
+         "c": "hairlit"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='short'",
+     "then": [
+      {
+       "$authored": "hair_crown_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown_light",
+         "d": "M 260 240 C 292 196 346 188 398 208 C 352 204 310 216 284 252 Z",
+         "c": "hairmid",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_r",
+         "d": "M 460 244 C 428 196 374 188 322 208 C 368 204 410 216 436 252 Z",
+         "c": "hairmid",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_s",
+         "d": "M 278 222 C 312 196 360 192 410 210 C 372 206 326 210 292 236 Z",
+         "c": "hairmid",
+         "o": 0.7,
+         "light": "soft"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='ponytail'",
+     "then": [
+      {
+       "$authored": "hair_crown_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "crown_light",
+         "d": "M 258 250 C 290 194 344 186 394 206 C 352 200 306 212 278 254 C 266 268 260 284 252 302 C 248 282 250 264 258 250 Z",
+         "c": "hairmid",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_r",
+         "d": "M 460 256 C 432 200 380 186 330 204 C 372 200 416 212 442 256 C 454 270 458 286 464 304 C 468 282 468 266 460 256 Z",
+         "c": "hairmid",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "crown_light_s",
+         "d": "M 276 220 C 310 190 360 186 410 208 C 372 200 322 204 288 232 Z",
+         "c": "hairmid",
+         "o": 0.7,
+         "light": "soft"
+        },
+        {
+         "k": "S",
+         "id": "pull_lock_a",
+         "d": "M 292 212 C 330 190 390 186 440 200 C 396 196 340 204 300 226 Z",
+         "c": "hairshadow",
+         "o": 0.8
+        },
+        {
+         "k": "S",
+         "id": "pull_lock_b",
+         "d": "M 262 258 C 292 226 350 216 410 226 C 360 226 306 240 276 270 Z",
+         "c": "hairshadow",
+         "o": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$authored": "figure_paint",
+     "items": [
+      {
+       "k": "S",
+       "id": "neck_shadow",
+       "d": "M 312 416 C 346 436 372 438 400 416 L 402 462 C 384 476 362 490 346 508 C 340 474 322 468 314 452 Z",
+       "c": "skinshadow",
+       "light": "left"
+      },
+      {
+       "k": "S",
+       "id": "neck_shadow_r",
+       "d": "M 400 416 C 366 436 340 438 312 416 L 310 462 C 328 476 350 490 366 508 C 372 474 390 468 398 452 Z",
+       "c": "skinshadow",
+       "light": "right"
+      },
+      {
+       "k": "S",
+       "id": "neck_shadow_s",
+       "d": "M 316 420 C 346 444 368 444 396 420 C 380 462 360 478 356 480 C 350 476 330 462 316 420 Z",
+       "c": "skinshadow",
+       "o": 0.8,
+       "light": "soft"
+      },
+      {
+       "k": "S",
+       "id": "shoulder_light",
+       "d": "M 252 494 C 280 496 300 510 310 528 C 272 516 226 512 200 532 C 212 508 232 500 252 494 Z",
+       "c": "skinlight",
+       "light": "left"
+      },
+      {
+       "k": "S",
+       "id": "shoulder_light_r",
+       "d": "M 462 500 C 436 502 416 512 404 530 C 442 518 484 516 512 534 C 500 512 482 504 462 500 Z",
+       "c": "skinlight",
+       "light": "right"
+      },
+      {
+       "k": "S",
+       "id": "arm_shadow",
+       "d": "M 170 560 C 156 610 152 680 148 750 C 144 810 138 860 136 900 L 158 900 C 160 830 166 760 172 700 C 176 650 178 600 170 560 Z",
+       "c": "skinshadow",
+       "o": 0.75,
+       "light": "left"
+      },
+      {
+       "k": "S",
+       "id": "arm_shadow_r",
+       "d": "M 538 600 C 558 660 566 750 572 900 L 590 900 C 586 800 580 700 570 640 C 562 600 552 575 538 600 Z",
+       "c": "skinshadow",
+       "o": 0.75,
+       "light": "left"
+      },
+      {
+       "k": "S",
+       "id": "arm_shadow_mirror",
+       "d": "M 546 560 C 560 610 564 680 568 750 C 572 810 578 860 580 900 L 558 900 C 556 830 550 760 544 700 C 540 650 538 600 546 560 Z",
+       "c": "skinshadow",
+       "o": 0.75,
+       "light": "right"
+      },
+      {
+       "k": "S",
+       "id": "arm_shadow_mirror2",
+       "d": "M 178 600 C 158 660 150 750 144 900 L 126 900 C 130 800 136 700 146 640 C 154 600 164 575 178 600 Z",
+       "c": "skinshadow",
+       "o": 0.75,
+       "light": "right"
+      },
+      {
+       "k": "S",
+       "id": "armpit_l",
+       "d": "M 188 604 C 178 628 174 650 178 668 C 168 650 172 622 180 602 Z",
+       "c": "skinshadow",
+       "o": 0.85
+      },
+      {
+       "k": "S",
+       "id": "armpit_r",
+       "d": "M 528 604 C 538 628 542 650 534 668 C 546 650 544 622 536 602 Z",
+       "c": "skinshadow",
+       "o": 0.85
+      },
+      {
+       "k": "S",
+       "id": "clav_l",
+       "d": "M 272 494 C 298 495 318 504 340 516 C 318 510 296 503 272 499 Z",
+       "c": "skinshadow",
+       "o": 0.8
+      },
+      {
+       "k": "S",
+       "id": "clav_r",
+       "d": "M 372 516 C 392 503 420 497 450 496 C 424 503 398 510 376 520 Z",
+       "c": "skinshadow",
+       "o": 0.8
+      },
+      {
+       "k": "S",
+       "id": "sternal_notch",
+       "d": "M 348 508 C 352 518 360 518 364 508 C 360 530 354 534 352 534 C 350 530 348 520 348 508 Z",
+       "c": "skinshadow"
+      }
+     ]
+    },
+    {
+     "$if": "chest_form=='plane'",
+     "then": [
+      {
+       "$authored": "figure_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "chest_turn_r",
+         "d": "M 448 526 C 464 562 466 606 456 646 C 438 628 416 618 398 620 C 418 590 436 558 448 526 Z",
+         "c": "skinshadow",
+         "o": 0.16,
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "chest_turn_l",
+         "d": "M 268 526 C 252 562 250 606 260 646 C 278 628 300 618 318 620 C 298 590 280 558 268 526 Z",
+         "c": "skinshadow",
+         "o": 0.16,
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "chest_centre",
+         "d": "M 350 548 C 353 582 355 618 354 652 C 360 618 364 582 364 548 C 360 544 354 544 350 548 Z",
+         "c": "skinshadow",
+         "o": 0.28
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='one_shoulder'",
+     "then": [
+      {
+       "$authored": "garment_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "neck_band",
+         "d": "M 186 668 C 226 628 274 632 318 654 C 346 668 368 664 396 640 C 440 600 482 552 516 524 C 492 546 470 572 452 590 C 416 622 396 646 366 666 C 340 682 310 662 282 648 C 246 636 214 646 186 668 Z",
+         "c": "gownlight",
+         "o": 0.5
+        },
+        {
+         "k": "S",
+         "id": "gown_light",
+         "d": "M 200 676 C 236 646 272 648 312 668 C 300 702 268 738 238 756 C 234 806 232 856 236 900 L 192 900 C 204 830 212 750 200 676 Z",
+         "c": "gownlight",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "gown_shadow",
+         "d": "M 446 618 C 480 586 504 560 516 540 C 540 566 548 610 546 660 C 544 730 532 800 540 900 L 462 900 C 470 820 490 760 474 700 C 466 668 452 642 446 618 Z",
+         "c": "gownshadow",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "gown_light_r",
+         "d": "M 546 690 C 520 670 480 660 436 668 C 452 708 486 738 510 760 C 512 806 512 856 508 900 L 552 900 C 540 830 534 750 546 690 Z",
+         "c": "gownlight",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "gown_shadow_r",
+         "d": "M 262 660 C 232 646 216 640 198 650 C 186 680 184 740 196 900 L 248 900 C 240 830 230 760 244 700 C 252 680 258 670 262 660 Z",
+         "c": "gownshadow",
+         "light": "right"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='sweetheart'",
+     "then": [
+      {
+       "$authored": "garment_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "neck_band",
+         "d": "M 176 664 C 214 612 276 610 322 648 C 340 662 350 676 356 690 C 362 676 374 662 392 648 C 436 610 498 612 536 664 C 502 630 440 628 400 660 C 378 678 366 694 356 706 C 346 694 332 678 314 660 C 272 628 210 630 176 664 Z",
+         "c": "gownlight",
+         "o": 0.55
+        },
+        {
+         "k": "S",
+         "id": "bust_form_l",
+         "d": "M 200 690 C 236 660 288 660 322 680 C 286 674 240 684 214 716 C 206 706 200 698 200 690 Z",
+         "c": "gownlight",
+         "o": 0.85,
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "bust_form_r",
+         "d": "M 516 690 C 480 660 430 660 394 680 C 432 678 472 692 498 730 C 508 716 514 702 516 690 Z",
+         "c": "gownshadow",
+         "o": 0.7,
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "bust_form_l2",
+         "d": "M 200 690 C 236 660 288 660 322 680 C 286 678 246 692 220 730 C 208 716 202 702 200 690 Z",
+         "c": "gownshadow",
+         "o": 0.7,
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "bust_form_r2",
+         "d": "M 516 690 C 480 660 430 660 394 680 C 430 674 476 684 502 716 C 510 706 516 698 516 690 Z",
+         "c": "gownlight",
+         "o": 0.85,
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "under_bust",
+         "d": "M 204 760 C 246 790 320 792 356 764 C 392 792 468 790 510 760 C 492 806 420 824 356 802 C 292 824 222 806 204 760 Z",
+         "c": "gownshadow",
+         "o": 0.7
+        },
+        {
+         "k": "S",
+         "id": "waist_shade_l",
+         "d": "M 202 900 C 204 840 196 790 204 760 C 218 800 228 850 234 900 Z",
+         "c": "gownshadow",
+         "o": 0.8,
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "waist_shade_r",
+         "d": "M 512 900 C 510 840 518 790 510 760 C 496 800 486 850 480 900 Z",
+         "c": "gownshadow",
+         "o": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='high_collar'",
+     "then": [
+      {
+       "$authored": "garment_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "coat_light",
+         "d": "M 170 560 C 150 620 140 720 132 900 L 200 900 C 204 790 210 700 224 620 C 214 582 192 562 170 560 Z",
+         "c": "gownlight",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "coat_shadow",
+         "d": "M 472 560 C 504 600 520 700 526 900 L 592 900 C 586 800 578 660 544 560 C 524 540 496 540 472 560 Z",
+         "c": "gownshadow",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "coat_light_r",
+         "d": "M 548 560 C 568 620 578 720 586 900 L 518 900 C 514 790 508 700 494 620 C 504 582 526 562 548 560 Z",
+         "c": "gownlight",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "coat_shadow_r",
+         "d": "M 246 560 C 214 600 198 700 192 900 L 126 900 C 132 800 140 660 174 560 C 194 540 222 540 246 560 Z",
+         "c": "gownshadow",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "collar_inner_l",
+         "d": "M 312 424 C 314 466 324 508 340 534 C 324 524 296 500 276 484 C 292 466 304 446 312 424 Z",
+         "c": "triml",
+         "o": 0.55
+        },
+        {
+         "k": "S",
+         "id": "collar_inner_r",
+         "d": "M 400 424 C 398 466 388 508 372 534 C 388 524 416 500 436 484 C 420 466 408 446 400 424 Z",
+         "c": "trim",
+         "o": 0.75
+        },
+        {
+         "k": "E",
+         "id": "button1",
+         "at": [
+          366,
+          610
+         ],
+         "r": 5,
+         "c": "triml"
+        },
+        {
+         "k": "E",
+         "id": "button2",
+         "at": [
+          366,
+          690
+         ],
+         "r": 5,
+         "c": "triml"
+        },
+        {
+         "k": "E",
+         "id": "button3",
+         "at": [
+          366,
+          770
+         ],
+         "r": 5,
+         "c": "triml"
+        },
+        {
+         "k": "E",
+         "id": "button4",
+         "at": [
+          366,
+          850
+         ],
+         "r": 5,
+         "c": "triml"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='tee'",
+     "then": [
+      {
+       "$authored": "garment_paint",
+       "items": [
+        {
+         "k": "S",
+         "id": "neck_cast",
+         "d": "M 262 494 C 278 540 308 584 358 594 C 408 584 438 540 454 494 C 436 530 402 566 358 572 C 314 566 280 530 262 494 Z",
+         "c": "skinshadow",
+         "o": 0.5
+        },
+        {
+         "k": "S",
+         "id": "tee_light",
+         "d": "M 188 684 C 192 720 192 820 188 900 L 244 900 C 240 830 238 760 244 690 C 228 668 206 668 188 684 Z",
+         "c": "gownlight",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "tee_shadow",
+         "d": "M 472 650 C 500 700 516 800 528 900 L 460 900 C 470 820 468 740 450 690 C 456 672 464 660 472 650 Z",
+         "c": "gownshadow",
+         "light": "left"
+        },
+        {
+         "k": "S",
+         "id": "tee_light_r",
+         "d": "M 528 684 C 524 720 524 820 528 900 L 472 900 C 476 830 478 760 472 690 C 488 668 510 668 528 684 Z",
+         "c": "gownlight",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "tee_shadow_r",
+         "d": "M 244 650 C 216 700 200 800 188 900 L 256 900 C 246 820 248 740 266 690 C 260 672 252 660 244 650 Z",
+         "c": "gownshadow",
+         "light": "right"
+        },
+        {
+         "k": "S",
+         "id": "sleeve_shade_l",
+         "d": "M 150 620 C 170 620 186 640 190 684 L 138 664 C 140 648 144 632 150 620 Z",
+         "c": "gownshadow",
+         "o": 0.7
+        },
+        {
+         "k": "S",
+         "id": "sleeve_shade_r",
+         "d": "M 566 620 C 546 620 530 640 526 684 L 578 664 C 576 648 572 632 566 620 Z",
+         "c": "gownshadow",
+         "o": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$authored": "face_paint",
+     "items": [
+      {
+       "k": "S",
+       "id": "face_shadow",
+       "d": "M 426 254 C 452 296 438 346 420 370 C 408 394 384 420 350 448 C 380 442 410 416 426 394 C 454 358 462 298 444 262 Z",
+       "c": "skinshadow",
+       "light": "left"
+      },
+      {
+       "k": "S",
+       "id": "cheek_light",
+       "d": "M 268 286 C 284 250 312 234 342 238 C 320 276 310 304 316 338 C 292 344 274 334 264 312 Z",
+       "c": "skinlight",
+       "o": 0.6,
+       "light": "left"
+      },
+      {
+       "k": "S",
+       "id": "face_shadow_r",
+       "d": "M 268 256 C 244 298 262 348 280 372 C 292 394 314 420 346 446 C 316 440 292 418 278 396 C 252 360 244 296 262 262 Z",
+       "c": "skinshadow",
+       "light": "right"
+      },
+      {
+       "k": "S",
+       "id": "cheek_light_r",
+       "d": "M 428 286 C 412 252 386 236 356 238 C 378 274 386 304 380 338 C 404 344 422 334 432 314 Z",
+       "c": "skinlight",
+       "o": 0.6,
+       "light": "right"
+      },
+      {
+       "k": "S",
+       "id": "face_shadow_s",
+       "d": "M 300 410 C 320 436 340 448 350 448 C 362 448 384 436 402 412 C 380 428 366 436 350 436 C 336 436 320 428 300 410 Z",
+       "c": "skinshadow",
+       "o": 0.8,
+       "light": "soft"
+      },
+      {
+       "k": "E",
+       "id": "blush_l0",
+       "at": [
+        288,
+        360
+       ],
+       "r": [
+        24,
+        9
+       ],
+       "c": "blush",
+       "o": 0.05
+      },
+      {
+       "k": "E",
+       "id": "blush_l1",
+       "at": [
+        288,
+        360
+       ],
+       "r": [
+        21,
+        8
+       ],
+       "c": "blush",
+       "o": 0.05
+      },
+      {
+       "k": "E",
+       "id": "blush_l2",
+       "at": [
+        288,
+        360
+       ],
+       "r": [
+        18,
+        7
+       ],
+       "c": "blush",
+       "o": 0.05
+      },
+      {
+       "k": "E",
+       "id": "blush_l3",
+       "at": [
+        288,
+        360
+       ],
+       "r": [
+        15,
+        6
+       ],
+       "c": "blush",
+       "o": 0.05
+      },
+      {
+       "k": "E",
+       "id": "blush_l4",
+       "at": [
+        288,
+        360
+       ],
+       "r": [
+        12,
+        5
+       ],
+       "c": "blush",
+       "o": 0.05
+      },
+      {
+       "k": "E",
+       "id": "blush_l5",
+       "at": [
+        288,
+        360
+       ],
+       "r": [
+        9,
+        4
+       ],
+       "c": "blush",
+       "o": 0.05
+      },
+      {
+       "k": "E",
+       "id": "blush_r0",
+       "at": [
+        414,
+        358
+       ],
+       "r": [
+        19.0,
+        7.0
+       ],
+       "c": "blush",
+       "o": 0.045
+      },
+      {
+       "k": "E",
+       "id": "blush_r1",
+       "at": [
+        414,
+        358
+       ],
+       "r": [
+        16.6,
+        6.2
+       ],
+       "c": "blush",
+       "o": 0.045
+      },
+      {
+       "k": "E",
+       "id": "blush_r2",
+       "at": [
+        414,
+        358
+       ],
+       "r": [
+        14.2,
+        5.4
+       ],
+       "c": "blush",
+       "o": 0.045
+      },
+      {
+       "k": "E",
+       "id": "blush_r3",
+       "at": [
+        414,
+        358
+       ],
+       "r": [
+        11.8,
+        4.6
+       ],
+       "c": "blush",
+       "o": 0.045
+      },
+      {
+       "k": "E",
+       "id": "blush_r4",
+       "at": [
+        414,
+        358
+       ],
+       "r": [
+        9.4,
+        3.8
+       ],
+       "c": "blush",
+       "o": 0.045
+      },
+      {
+       "k": "E",
+       "id": "blush_r5",
+       "at": [
+        414,
+        358
+       ],
+       "r": [
+        7.0,
+        3.0
+       ],
+       "c": "blush",
+       "o": 0.045
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "features",
+   "title": "Features: brows, eyes, nose, mouth, optional beard and age",
+   "check": "eye shapes bite the iris, one sparkle system, lip shapes small",
+   "ops": [
+    {
+     "$authored": "features",
+     "items": [
+      {
+       "$if": "beard",
+       "then": [
+        {
+         "k": "S",
+         "id": "beard",
+         "d": "M 262 358 C 266 390 290 430 318 448 C 334 458 346 462 352 462 C 362 460 376 456 392 444 C 420 426 438 392 442 356 C 436 374 424 386 410 392 C 402 382 392 376 380 380 C 370 372 358 372 350 376 C 342 372 330 374 322 382 C 310 378 298 384 290 392 C 278 386 268 374 262 358 Z",
+         "c": "hairshadow",
+         "line": "ink",
+         "w": 1.1
+        },
+        {
+         "k": "K",
+         "id": "beard_strand_a",
+         "d": "M 300 424 C 318 444 338 454 352 456",
+         "c": "hairmid",
+         "w": 1.0,
+         "o": 0.7
+        },
+        {
+         "k": "K",
+         "id": "beard_strand_b",
+         "d": "M 402 422 C 388 444 366 454 352 456",
+         "c": "hairmid",
+         "w": 1.0,
+         "o": 0.5
+        }
+       ]
+      },
+      {
+       "k": "S",
+       "id": "brow_l",
+       "d": "M 268 292 C 286 280 310 279 330 290 C 310 286 290 287 269 296 Z",
+       "c": "hairmid"
+      },
+      {
+       "k": "S",
+       "id": "brow_r",
+       "d": "M 376 290 C 394 278 418 281 432 294 C 410 286 392 286 376 294 Z",
+       "c": "hairmid"
+      },
+      {
+       "k": "S",
+       "id": "eye_l",
+       "d": "M 268 326 C 284 306 308 304 330 322 C 314 346 288 350 273 334 Z",
+       "c": "white"
+      },
+      {
+       "k": "I",
+       "id": "iris_l",
+       "at": [
+        300,
+        326
+       ],
+       "r": [
+        16,
+        22
+       ],
+       "ref": "eye_l",
+       "c": "jade"
+      },
+      {
+       "k": "I",
+       "id": "iris_top_l",
+       "at": [
+        300,
+        316
+       ],
+       "r": [
+        17,
+        15.84
+       ],
+       "ref": "eye_l",
+       "c": "jadedeep"
+      },
+      {
+       "k": "E",
+       "id": "iris_light_l",
+       "at": [
+        302,
+        337
+       ],
+       "r": [
+        9.92,
+        5
+       ],
+       "c": "jadelight"
+      },
+      {
+       "k": "E",
+       "id": "pupil_l",
+       "at": [
+        300,
+        325
+       ],
+       "r": [
+        5.2,
+        12.5
+       ],
+       "c": "ink"
+      },
+      {
+       "k": "E",
+       "id": "spark_l",
+       "at": [
+        295,
+        317
+       ],
+       "r": [
+        4.2,
+        5.2
+       ],
+       "c": "white"
+      },
+      {
+       "k": "E",
+       "id": "spark2_l",
+       "at": [
+        306,
+        333
+       ],
+       "r": [
+        1.8,
+        2.3
+       ],
+       "c": "white"
+      },
+      {
+       "k": "S",
+       "id": "eye_r",
+       "d": "M 376 321 C 392 305 416 307 432 324 C 416 343 395 344 380 333 Z",
+       "c": "white"
+      },
+      {
+       "k": "I",
+       "id": "iris_r",
+       "at": [
+        405,
+        324
+       ],
+       "r": [
+        14,
+        20
+       ],
+       "ref": "eye_r",
+       "c": "jade"
+      },
+      {
+       "k": "I",
+       "id": "iris_top_r",
+       "at": [
+        405,
+        314
+       ],
+       "r": [
+        15,
+        14.399999999999999
+       ],
+       "ref": "eye_r",
+       "c": "jadedeep"
+      },
+      {
+       "k": "E",
+       "id": "iris_light_r",
+       "at": [
+        407,
+        335
+       ],
+       "r": [
+        8.68,
+        5
+       ],
+       "c": "jadelight"
+      },
+      {
+       "k": "E",
+       "id": "pupil_r",
+       "at": [
+        405,
+        323
+       ],
+       "r": [
+        5.2,
+        12.5
+       ],
+       "c": "ink"
+      },
+      {
+       "k": "E",
+       "id": "spark_r",
+       "at": [
+        400,
+        315
+       ],
+       "r": [
+        4.2,
+        5.2
+       ],
+       "c": "white"
+      },
+      {
+       "k": "E",
+       "id": "spark2_r",
+       "at": [
+        411,
+        331
+       ],
+       "r": [
+        1.8,
+        2.3
+       ],
+       "c": "white"
+      },
+      {
+       "k": "S",
+       "id": "lash_l",
+       "d": "M 260 316 C 282 312 298 292 322 310 L 334 324 C 310 310 290 310 272 330 C 268 325 264 320 260 316 Z",
+       "c": "ink"
+      },
+      {
+       "k": "S",
+       "id": "lash_r",
+       "d": "M 373 322 C 388 304 408 300 430 312 L 441 308 L 435 320 L 430 327 C 412 310 394 312 373 326 Z",
+       "c": "ink"
+      },
+      {
+       "k": "K",
+       "id": "lower_l",
+       "d": "M 275 338 C 292 349 312 344 325 331",
+       "c": "skinshadow",
+       "w": 1.1
+      },
+      {
+       "k": "K",
+       "id": "lower_r",
+       "d": "M 382 334 C 397 343 416 341 427 332",
+       "c": "skinshadow",
+       "w": 1.1
+      },
+      {
+       "k": "K",
+       "id": "lid_l",
+       "d": "M 276 306 C 292 296 312 298 325 307",
+       "c": "skinshadow",
+       "w": 1.0
+      },
+      {
+       "k": "K",
+       "id": "lid_r",
+       "d": "M 382 306 C 396 298 415 300 427 308",
+       "c": "skinshadow",
+       "w": 1.0
+      },
+      {
+       "k": "K",
+       "id": "lash_tip_l",
+       "d": "M 268 322 L 261 307",
+       "c": "ink",
+       "w": 1.9
+      },
+      {
+       "k": "K",
+       "id": "lash_tip_r",
+       "d": "M 432 320 L 442 314",
+       "c": "ink",
+       "w": 1.6
+      },
+      {
+       "k": "S",
+       "id": "nose_shade",
+       "d": "M 352 338 C 350 354 352 362 360 368 C 352 372 345 369 345 365 C 350 356 349 346 352 338 Z",
+       "c": "skinshadow"
+      },
+      {
+       "k": "K",
+       "id": "nose_tip",
+       "d": "M 347 370 C 351 373 355 372 358 369",
+       "c": "lip",
+       "w": 0.9
+      },
+      {
+       "k": "S",
+       "id": "upper_lip",
+       "d": "M 328 397 C 338 392 344 389 350 392 C 356 389 366 391 376 391 C 362 399 344 402 328 397 Z",
+       "c": "lip",
+       "o": 0.85
+      },
+      {
+       "k": "S",
+       "id": "lower_lip",
+       "d": "M 333 399 C 348 404 360 399 372 394 C 364 408 344 410 333 399 Z",
+       "c": "blush"
+      },
+      {
+       "k": "K",
+       "id": "smile",
+       "d": "M 328 397 C 344 403 362 399 378 389",
+       "c": "ink",
+       "w": 1.05
+      },
+      {
+       "k": "K",
+       "id": "lip_light",
+       "d": "M 345 405 C 351 407 355 405 360 402",
+       "c": "skinlight",
+       "w": 1.4
+      }
+     ]
+    },
+    {
+     "$if": "age_lines",
+     "then": [
+      {
+       "$authored": "features",
+       "items": [
+        {
+         "k": "K",
+         "id": "naso_l",
+         "d": "M 318 366 C 312 380 310 392 316 402",
+         "c": "skinshadow",
+         "w": 1.3
+        },
+        {
+         "k": "K",
+         "id": "naso_r",
+         "d": "M 388 362 C 396 376 398 390 394 402",
+         "c": "skinshadow",
+         "w": 1.3
+        },
+        {
+         "k": "K",
+         "id": "eye_crease_l",
+         "d": "M 256 330 C 252 338 252 344 256 350",
+         "c": "skinshadow",
+         "w": 1.1
+        },
+        {
+         "k": "K",
+         "id": "eye_crease_r",
+         "d": "M 444 328 C 450 334 450 342 446 348",
+         "c": "skinshadow",
+         "w": 1.1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "jewelry",
+     "then": [
+      {
+       "$authored": "jewelry",
+       "items": [
+        {
+         "k": "K",
+         "id": "necklace",
+         "d": "M 308 474 C 316 502 330 530 352 546 C 380 530 402 506 410 480",
+         "c": "trim",
+         "w": 1.5
+        },
+        {
+         "k": "S",
+         "id": "pendant_frame",
+         "d": "M 352 540 C 359 546 363 552 361 558 C 358 566 348 568 344 560 C 341 553 347 546 352 540 Z",
+         "c": "trim"
+        },
+        {
+         "k": "S",
+         "id": "pendant",
+         "d": "M 352 544 C 357 549 358 554 356 558 C 353 563 348 561 347 557 C 346 553 350 547 352 544 Z",
+         "c": "jadelight"
+        },
+        {
+         "k": "E",
+         "id": "glint",
+         "at": [
+          350,
+          550
+         ],
+         "r": [
+          1.5,
+          2.3
+         ],
+         "c": "white"
+        },
+        {
+         "k": "E",
+         "id": "stud",
+         "at": [
+          456,
+          352
+         ],
+         "r": [
+          3.8,
+          3.8
+         ],
+         "c": "triml"
+        },
+        {
+         "k": "K",
+         "id": "earchain",
+         "d": "M 456 355 L 456 378",
+         "c": "trim",
+         "w": 1.3
+        },
+        {
+         "k": "S",
+         "id": "eargem",
+         "d": "M 456 376 L 464 389 L 456 402 L 448 389 Z",
+         "c": "jade",
+         "line": "trim",
+         "w": 1.4
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "thin_lines",
+   "title": "Thin deliberate lines: collar bones, seams, sheen, lock cuts",
+   "check": "each line is thin, tapered, placed once; none float off a form",
+   "ops": [
+    {
+     "$if": "hair_style=='long'",
+     "then": [
+      {
+       "$authored": "hair_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "sheen",
+         "d": "M 262 246 C 282 218 308 204 334 202",
+         "c": "hairshine",
+         "w": 3.2,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "sheen2",
+         "d": "M 344 202 C 354 201 362 202 372 204",
+         "c": "hairshine",
+         "w": 2.1,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "sheen_r",
+         "d": "M 452 248 C 432 218 406 204 380 202",
+         "c": "hairshine",
+         "w": 3.2,
+         "light": "right"
+        },
+        {
+         "k": "K",
+         "id": "strand_l",
+         "d": "M 344 214 C 328 248 304 270 286 292",
+         "c": "hairshadow",
+         "w": 1.1
+        },
+        {
+         "k": "K",
+         "id": "strand_r",
+         "d": "M 392 224 C 400 256 424 280 440 298",
+         "c": "hairshadow",
+         "w": 1.1
+        },
+        {
+         "k": "K",
+         "id": "lock_cut_a",
+         "d": "M 300 200 C 306 216 310 234 306 250",
+         "c": "hairshadow",
+         "w": 1.2,
+         "o": 0.8
+        },
+        {
+         "k": "K",
+         "id": "lock_cut_b",
+         "d": "M 416 200 C 426 216 430 236 426 254",
+         "c": "hairshadow",
+         "w": 1.2,
+         "o": 0.8
+        },
+        {
+         "k": "K",
+         "id": "side_sheen",
+         "d": "M 245 345 C 236 394 256 422 250 456",
+         "c": "hairlit",
+         "w": 3.0,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "right_sheen",
+         "d": "M 446 338 C 434 372 430 402 444 428",
+         "c": "hairmid",
+         "w": 2.8,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "side_sheen_r",
+         "d": "M 446 345 C 456 394 436 422 442 456",
+         "c": "hairlit",
+         "w": 3.0,
+         "light": "right"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='bob'",
+     "then": [
+      {
+       "$authored": "hair_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "sheen",
+         "d": "M 268 250 C 288 222 318 206 350 204",
+         "c": "hairshine",
+         "w": 3.2,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "sheen_r",
+         "d": "M 454 250 C 434 222 404 206 372 204",
+         "c": "hairshine",
+         "w": 3.2,
+         "light": "right"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='short'",
+     "then": [
+      {
+       "$authored": "hair_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "sheen",
+         "d": "M 272 244 C 292 220 320 206 352 204",
+         "c": "hairshine",
+         "w": 3.0,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "sheen_r",
+         "d": "M 448 244 C 428 220 400 206 368 204",
+         "c": "hairshine",
+         "w": 3.0,
+         "light": "right"
+        },
+        {
+         "k": "K",
+         "id": "lock_cut_a",
+         "d": "M 322 200 C 326 216 324 232 318 246",
+         "c": "hairshadow",
+         "w": 1.2,
+         "o": 0.8
+        },
+        {
+         "k": "K",
+         "id": "lock_cut_b",
+         "d": "M 402 204 C 410 222 410 238 404 252",
+         "c": "hairshadow",
+         "w": 1.2,
+         "o": 0.8
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "hair_style=='ponytail'",
+     "then": [
+      {
+       "$authored": "hair_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "sheen",
+         "d": "M 262 246 C 282 218 308 204 334 202",
+         "c": "hairshine",
+         "w": 3.0,
+         "light": "left"
+        },
+        {
+         "k": "K",
+         "id": "sheen_r",
+         "d": "M 452 248 C 432 218 406 204 380 202",
+         "c": "hairshine",
+         "w": 3.0,
+         "light": "right"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$authored": "figure_lines",
+     "items": [
+      {
+       "k": "K",
+       "id": "clavicle_l",
+       "d": "M 276 496 C 300 498 316 508 334 516",
+       "c": "skinshadow",
+       "w": 1.6
+      },
+      {
+       "k": "K",
+       "id": "clavicle_r",
+       "d": "M 366 516 C 392 498 420 500 448 512",
+       "c": "skinshadow",
+       "w": 1.4
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='one_shoulder'",
+     "then": [
+      {
+       "$authored": "garment_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "gown_trim",
+         "d": "M 186 668 C 226 628 274 632 318 654 C 346 668 368 664 396 640 C 440 600 482 552 516 524",
+         "c": "trim",
+         "w": 3.0
+        },
+        {
+         "k": "K",
+         "id": "gown_trim_l",
+         "d": "M 186 668 C 226 628 274 632 318 654 C 346 668 368 664 396 640 C 440 600 482 552 516 524",
+         "c": "triml",
+         "w": 1.0,
+         "o": 0.8
+        },
+        {
+         "k": "K",
+         "id": "bust_seam",
+         "d": "M 232 736 C 264 762 318 762 352 730",
+         "c": "gownshadow",
+         "w": 1.3,
+         "o": 0.7
+        },
+        {
+         "k": "K",
+         "id": "bust_seam2",
+         "d": "M 362 730 C 396 752 440 746 468 716",
+         "c": "gownlight",
+         "w": 1.1,
+         "o": 0.5
+        },
+        {
+         "k": "K",
+         "id": "waist_l",
+         "d": "M 250 860 C 290 874 330 876 372 866",
+         "c": "gownlight",
+         "w": 1.2,
+         "o": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='sweetheart'",
+     "then": [
+      {
+       "$authored": "garment_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "gown_trim",
+         "d": "M 176 664 C 214 612 276 610 322 648 C 340 662 350 676 356 690 C 362 676 374 662 392 648 C 436 610 498 612 536 664",
+         "c": "trim",
+         "w": 3.0
+        },
+        {
+         "k": "K",
+         "id": "gown_trim_l",
+         "d": "M 176 664 C 214 612 276 610 322 648 C 340 662 350 676 356 690 C 362 676 374 662 392 648 C 436 610 498 612 536 664",
+         "c": "triml",
+         "w": 1.0,
+         "o": 0.8
+        },
+        {
+         "k": "K",
+         "id": "cfront_seam",
+         "d": "M 356 700 C 354 760 356 830 356 900",
+         "c": "gownshadow",
+         "w": 1.2,
+         "o": 0.7
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='high_collar'",
+     "then": [
+      {
+       "$authored": "garment_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "coat_centre",
+         "d": "M 356 548 C 356 650 354 780 356 900",
+         "c": "ink",
+         "w": 1.4
+        },
+        {
+         "k": "K",
+         "id": "seam_l",
+         "d": "M 226 610 C 222 700 216 800 212 900",
+         "c": "gownshadow",
+         "w": 1.3,
+         "o": 0.7
+        },
+        {
+         "k": "K",
+         "id": "seam_r",
+         "d": "M 500 610 C 506 700 510 800 512 900",
+         "c": "gownlight",
+         "w": 1.3,
+         "o": 0.5
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "garment_style=='tee'",
+     "then": [
+      {
+       "$authored": "garment_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "tee_fold1",
+         "d": "M 226 760 C 264 780 300 782 340 772",
+         "c": "gownshadow",
+         "w": 1.3,
+         "o": 0.7
+        },
+        {
+         "k": "K",
+         "id": "tee_fold2",
+         "d": "M 380 790 C 420 806 460 800 490 780",
+         "c": "gownshadow",
+         "w": 1.1,
+         "o": 0.6
+        },
+        {
+         "k": "K",
+         "id": "tee_fold3",
+         "d": "M 240 860 C 300 876 360 878 410 862",
+         "c": "gownlight",
+         "w": 1.1,
+         "o": 0.45
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "$if": "wisps",
+     "then": [
+      {
+       "$authored": "hair_lines",
+       "items": [
+        {
+         "k": "K",
+         "id": "wisp_a",
+         "d": "M 466 402 C 498 462 536 464 580 450",
+         "c": "hairlit",
+         "w": 1.4
+        },
+        {
+         "k": "K",
+         "id": "wisp_b",
+         "d": "M 490 512 C 544 576 600 600 652 576",
+         "c": "hairlit",
+         "w": 1.8
+        },
+        {
+         "k": "K",
+         "id": "wisp_c",
+         "d": "M 232 500 C 206 572 170 628 112 672",
+         "c": "hairlit",
+         "w": 1.5
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crop",
+   "title": "Crop chosen for the drawing's strengths",
+   "check": "the crop hides the hands and hip construction this method does not solve; the canvas ends where the drawing stops being strong",
+   "ops": [
+    {
+     "$authored": "guides",
+     "items": [
+      {
+       "k": "G",
+       "op": "construct_head",
+       "name": "{{p}}bust_head",
+       "at": [
+        352,
+        312
+       ],
+       "h": "=262*scale",
+       "view": "3q",
+       "turn": "=(flip and 8 or -8)",
+       "style": "anime",
+       "type": "heroine",
+       "xy": [
+        "at"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "facing_left",
+   "params": {
+    "flip": false
+   }
+  },
+  {
+   "name": "facing_right",
+   "params": {
+    "flip": true
+   }
+  },
+  {
+   "name": "portrait_crop",
+   "params": {
+    "crop": "portrait"
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "light": "left"
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "light": "right"
+   }
+  },
+  {
+   "name": "soft",
+   "params": {
+    "light": "soft"
+   }
+  },
+  {
+   "name": "dusk_key",
+   "params": {
+    "light": "left",
+    "mood": "dusk"
+   }
+  },
+  {
+   "name": "day_key",
+   "params": {
+    "light": "left",
+    "mood": "day"
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "weights",
+   "plan",
+   "layer",
+   "shape",
+   "stroke",
+   "construct_head"
+  ],
+  "templates": [],
+  "recipes": [],
+  "anchors_used": []
+ },
+ "assumptions": [
+  "An adult bust, nearly frontal, head turned about 8 degrees toward image left of the viewer's right side (3/4 only in the face drawing, not a rotated head).",
+  "Character variety comes from palette, hair and garment sets and small landmark warps. The face drawing itself is not re-posed: flip is the only other view.",
+  "The crop never reaches the hands or hips: this method has not been shown to draw them.",
+  "The drawing is canvas-scale independent, but the composition assumes a portrait 720x840 frame."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Hand-authored Vesna portrait is the best drawing this engine has produced",
+    "source": "examples/vesna/vesna_authored_v1.png (noted by the lead on 2026-11-08)",
+    "kind": "observation"
+   },
+   {
+    "text": "Head-height estimate of authored Vesna at h=262 anchors construct_head",
+    "source": "examples/vesna/gen_authored.py",
+    "kind": "code"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "Warp ranges are only tested on the listed held-out characters",
+    "basis": "tested on 5 held-out characters at the recorded values; never tested outside"
+   },
+   {
+    "text": "Painted shapes for key_right are drawn by hand as near-mirrors of key_left",
+    "basis": "the original Vesna only had key_left; not derived from a measured light model"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Thin deliberate lines of 0.8-2px at 720 wide; tapered; each placed once",
+    "why": "Vesna's quality comes from restraint in line and painted planes, not from texture"
+   },
+   {
+    "text": "Hair volume is authored masses plus lock cuts, not many strands",
+    "why": "R04: strip-built hair reads as ribbons"
+   },
+   {
+    "text": "Crops end above the hands and hips",
+    "why": "the method's strengths are face, hair and shoulders; the crop keeps it there"
+   }
+  ]
+ },
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "From examples/vesna/gen_authored.py with hair and chest corrected (R04, R06, flat chest), multi-character parameters added."
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "vesna_like",
+    "params": {
+     "hair_style": "long",
+     "garment_style": "one_shoulder",
+     "mood": "dusk"
+    }
+   }
+  ],
+  "held_out": [
+   {
+    "name": "teo_short_coat",
+    "params": {
+     "hair_style": "short",
+     "garment_style": "high_collar",
+     "hair": "#3b3a48",
+     "iris": "#3a6b8c",
+     "skin": "#d9a98a",
+     "garment": "#3a4a46",
+     "trim": "#8a7a55",
+     "jaw_taper": -0.7,
+     "face_wide": 0.5,
+     "eye_open": -0.6,
+     "brow_low": 0.8,
+     "shoulder_wide": 1,
+     "beard": false,
+     "mood": "studio",
+     "jewelry": false
+    }
+   },
+   {
+    "name": "amara_bob_tee",
+    "params": {
+     "hair_style": "bob",
+     "garment_style": "tee",
+     "hair": "#1f1a2a",
+     "iris": "#5b3a20",
+     "skin": "#b47d5a",
+     "garment": "#c9553d",
+     "trim": "#d3b16a",
+     "face_wide": 0.3,
+     "eye_open": 0.4,
+     "mood": "day",
+     "light": "right",
+     "jewelry": true
+    }
+   },
+   {
+    "name": "lin_ponytail_gown",
+    "params": {
+     "hair_style": "ponytail",
+     "garment_style": "sweetheart",
+     "hair": "#20b0a8",
+     "iris": "#d0702a",
+     "skin": "#f7e2d6",
+     "garment": "#143a3a",
+     "trim": "#c9c9d2",
+     "mood": "night",
+     "flip": true,
+     "eye_open": 0.5,
+     "jaw_taper": 0.4,
+     "mouth_w": -0.4
+    }
+   },
+   {
+    "name": "gideon_older",
+    "params": {
+     "hair_style": "short",
+     "garment_style": "high_collar",
+     "hair": "#8a8680",
+     "iris": "#4a4a42",
+     "skin": "#c8a085",
+     "garment": "#4b3a2a",
+     "trim": "#6e5a3c",
+     "beard": true,
+     "age_lines": true,
+     "jaw_taper": -0.8,
+     "face_wide": 0.6,
+     "eye_open": -0.8,
+     "brow_low": 0.9,
+     "chin_long": 0.3,
+     "mood": "studio",
+     "light": "soft",
+     "jewelry": false
+    }
+   },
+   {
+    "name": "sunny_long_day",
+    "params": {
+     "hair_style": "long",
+     "garment_style": "tee",
+     "hair": "#d9a23a",
+     "iris": "#3f7a3f",
+     "skin": "#fbe3cf",
+     "garment": "#6a8cae",
+     "trim": "#e8e0cc",
+     "mood": "day",
+     "light": "left",
+     "crop": "portrait",
+     "face_wide": -0.3,
+     "eye_open": 0.2
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "benchmark",
+    "check": "hair_helmet",
+    "spec": {}
+   },
+   {
+    "kind": "benchmark",
+    "check": "hair_ribbon",
+    "spec": {
+     "count_warn": 3
+    }
+   },
+   {
+    "kind": "form_variety",
+    "box_src": [
+     230,
+     520,
+     250,
+     120
+    ],
+    "min_tones": 3,
+    "when": "garment_style != 'high_collar'"
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {
+    "hair_style": "long",
+    "garment_style": "one_shoulder",
+    "mood": "dusk"
+   }
+  }
+ ],
+ "failures": [
+  {
+   "id": "ribbon_hair",
+   "what": "Thin even-width hair strips floating over background and arm: they read as ribbons (the wisps on Vesna's first pass).",
+   "cause": "Loose strokes added for movement instead of tapering locks that root in the mass.",
+   "correction": "Remove the wisps; movement comes from tapered closed locks attached to the back mass (back_lock_a/b, crown_tuft, side locks).",
+   "evidence": [
+    "benchmark/evidence/R04_helmet_ribbon_hair/mira_corrected.png",
+    "examples/vesna/vesna_authored_v1.png"
+   ],
+   "benchmark": "R04",
+   "bad": {
+    "wisps": true
+   },
+   "good": {
+    "wisps": false
+   },
+   "detector": {
+    "kind": "benchmark",
+    "check": "hair_ribbon",
+    "spec": {
+     "count_warn": 1
+    }
+   },
+   "note": "count_warn 1 here: one long thin piece is the wisp defect in this recipe; the evaluation gate allows up to 3"
+  },
+  {
+   "id": "helmet_hair",
+   "what": "Crown as one smooth cap: the head wears a helmet.",
+   "cause": "A single crown shape with an unbroken silhouette.",
+   "correction": "Crown tufts and lock cuts break the silhouette and draw the flow out of the parting (crown_tuft1-3, fringe_mid).",
+   "evidence": [
+    "benchmark/evidence/R06_neckline_bodice/vesna_authored_v1.png"
+   ],
+   "benchmark": "R04",
+   "bad": {
+    "crown_detail": false,
+    "hair_style": "long"
+   },
+   "good": {
+    "crown_detail": true,
+    "hair_style": "long"
+   },
+   "detector": null,
+   "note": "hair_helmet reads roughness .75 vs .93 and passes both (it is calibrated on n=3 and its limits say so); judged by looking at the crown"
+  },
+  {
+   "id": "flat_chest_patch",
+   "what": "The chest above the garment is one flat skin plane.",
+   "cause": "The skin was blocked as a single flat colour with no plane changes (r5_final, Vesna first pass).",
+   "correction": "Paint the clavicle, sternal notch, chest planes and the garment cast shadow as shapes (chest_form plane).",
+   "evidence": [
+    "benchmark/evidence/R06_neckline_bodice/r5_final_full.png",
+    "examples/vesna/vesna_authored_v1.png"
+   ],
+   "benchmark": "R06 (R06 notes 'still rather flat')",
+   "bad": {
+    "chest_form": "flat",
+    "garment_style": "sweetheart"
+   },
+   "good": {
+    "chest_form": "plane",
+    "garment_style": "sweetheart"
+   },
+   "detector": {
+    "kind": "form_variety",
+    "box_src": [
+     230,
+     520,
+     250,
+     120
+    ],
+    "min_tones": 3
+   }
+  },
+  {
+   "id": "diagonal_neckline",
+   "what": "Neckline slides to one shoulder and leaves the chest bare; the dip misses the sternum.",
+   "cause": "Authored gown path with no symmetric centre; the design was never declared asymmetric.",
+   "correction": "Use the symmetric sweetheart path centred at the sternum (x 356) unless asymmetry is declared by the brief (one_shoulder).",
+   "evidence": [
+    "benchmark/evidence/R06_neckline_bodice/vesna_authored_v1.png"
+   ],
+   "benchmark": "R06",
+   "bad": {
+    "garment_style": "one_shoulder"
+   },
+   "good": {
+    "garment_style": "sweetheart"
+   },
+   "detector": {
+    "kind": "neckline_dip",
+    "stroke": "gown_trim",
+    "expect_src_x": 356,
+    "tol": 26
+   }
+  }
+ ]
+}

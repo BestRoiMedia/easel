@@ -1,0 +1,64 @@
+{
+ "updates": [
+  {
+   "section": 33,
+   "text": "Automatic face, hand, clothing, contact, and overlap crops.",
+   "status": "done",
+   "evidence": "inspection.candidates/plan: suspects, face, eyes, hands (clustered by position), contacts and overlaps from scene relations, clothing and hips from entities, names or figure anchors; re-rendered from vectors at 4-24 px/unit. Read on 2 portraits and Kai v7. tests/test_inspect.py"
+  },
+  {
+   "section": 33,
+   "text": "Actual-size and thumbnail views.",
+   "status": "partial",
+   "evidence": "look actual and package sizes page: 1:1 document pixels plus target_px, 64, 48, 32. Not tied to a brief output yet because brief.py (phase 16) does not exist"
+  },
+  {
+   "section": 33,
+   "text": "Construction and cross-section overlays.",
+   "status": "done",
+   "evidence": "package construction page and look cross: guide layers plus cross-sections derived from each form's outline; they show width and taper, not facing"
+  },
+  {
+   "section": 33,
+   "text": "Contour-only, fill-only, and lighting-only views.",
+   "status": "done",
+   "evidence": "look contour, fill, lighting and package passes page, from any doc; classes come from roles, else item kind and layer name. Read on Kai v7"
+  },
+  {
+   "section": 33,
+   "text": "Visible entity IDs on request.",
+   "status": "done",
+   "evidence": "look ids [--crop], package --ids; named regions on documents without entities. Read on a portrait face crop"
+  },
+  {
+   "section": 33,
+   "text": "Before-and-after comparisons.",
+   "status": "done",
+   "evidence": "look change --vs and package change page: full before/after plus magnified changed regions; exercised on a real CLI amend in tests/test_inspect.py"
+  },
+  {
+   "section": 33,
+   "text": "Change masks.",
+   "status": "done",
+   "evidence": "inspection.changes: pixel mask with new, edited and gone items, entities_changed, ops and per-region entities; a recolour of vesna_arm_near lists only vesna.arm_near"
+  },
+  {
+   "section": 33,
+   "text": "Transparent-edge inspection against several backgrounds.",
+   "status": "done",
+   "evidence": "look alpha and package alpha page: white, black, magenta, grey, checker at the worst fringe or silhouette extremes; planted halo found, clean edge quiet"
+  },
+  {
+   "section": 33,
+   "text": "Queries identifying which operations produced a suspicious edge or pixel.",
+   "status": "done",
+   "evidence": "inspection.trace and look why --crop x,y: stack, pixel, nearest edge with marks on both sides and which drew it; planted stroke named with its op"
+  },
+  {
+   "section": 33,
+   "text": "Compact inspection packages instead of unstructured image dumps.",
+   "status": "done",
+   "evidence": "look DOC inspect or inspection.py DOC --out: manifest.json plus budgeted pages, reading order, per-page why and look_for, dropped crops reported; built on 2 portraits and Kai v7"
+  }
+ ]
+}

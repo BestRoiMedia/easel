@@ -1,0 +1,410 @@
+{
+ "id": "expressions.sheet",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "8e367d4f618c1566",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "boy_bob_acting",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "HEAD_IDENTITY",
+           "LIGHT_CROSS_FORM",
+           "PORTRAIT_BROW_HIDDEN",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/boy_bob_acting.png",
+       "sha": "99e4f4ca81a46282",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "pixie_acting",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: HAIR_DETACHED_LOCK, LINE_NO_HIERARCHY, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "PORTRAIT_BROW_HIDDEN",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/pixie_acting.png",
+       "sha": "40030073df15f315",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "long_front_small",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, SILHOUETTE_LOCAL, TANGENT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "REPEAT",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/long_front_small.png",
+       "sha": "0597753d0d40c933",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:13:42"
+    },
+    {
+     "auto": "FAIL",
+     "body": "8e367d4f618c1566",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "boy_bob_acting",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "HEAD_IDENTITY",
+           "LIGHT_CROSS_FORM",
+           "PORTRAIT_BROW_HIDDEN",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/boy_bob_acting.png",
+       "sha": "99e4f4ca81a46282",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "pixie_acting",
+       "gates": [
+        {
+         "detail": "construction FAIL codes: HAIR_DETACHED_LOCK",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "PORTRAIT_BROW_HIDDEN",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/pixie_acting.png",
+       "sha": "40030073df15f315",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "long_front_small",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "REPEAT",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/long_front_small.png",
+       "sha": "0597753d0d40c933",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:16:23"
+    },
+    {
+     "auto": "FAIL",
+     "body": "5312fe8f445cb84e",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "boy_bob_acting",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "HEAD_IDENTITY",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "PORTRAIT_BROW_HIDDEN",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/boy_bob_acting.png",
+       "sha": "e0ea0d6dd749b05b",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "pixie_acting",
+       "gates": [
+        {
+         "detail": "construction FAIL codes: HAIR_DETACHED_LOCK",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "PORTRAIT_BROW_HIDDEN"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/pixie_acting.png",
+       "sha": "31060a4d5a5ec4a8",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "long_front_small",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "REPEAT",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/long_front_small.png",
+       "sha": "651739e33c72a240",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:19:40"
+    },
+    {
+     "auto": "FAIL",
+     "body": "5312fe8f445cb84e",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "boy_bob_acting",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FOCAL_COMPETE",
+           "HEAD_IDENTITY",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "PORTRAIT_BROW_HIDDEN",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/boy_bob_acting.png",
+       "sha": "e0ea0d6dd749b05b",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "pixie_acting",
+       "gates": [
+        {
+         "detail": "construction FAIL codes: HAIR_DETACHED_LOCK",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SEAM",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "PORTRAIT_BROW_HIDDEN"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/pixie_acting.png",
+       "sha": "31060a4d5a5ec4a8",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "long_front_small",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "SILHOUETTE_LOCAL",
+           "TANGENT"
+          ],
+          "warns": [
+           "LIGHT_CROSS_FORM",
+           "LINE_FAMILY_MONO",
+           "LINE_LIGHT_SIDE",
+           "REPEAT",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "expressions.sheet/eval/1.0.0/long_front_small.png",
+       "sha": "651739e33c72a240",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:23:38"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "hair_crosses_row",
+     "note": "seen on the first render of this recipe; judged by looking"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "5312fe8f445cb84e",
+     "name": "default",
+     "params": {
+      "columns": 2,
+      "expressions": [
+       "neutral",
+       "joy",
+       "anger",
+       "surprise"
+      ]
+     },
+     "png": "regress/1.0.0/default.png",
+     "sha": "28651111adffa371"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

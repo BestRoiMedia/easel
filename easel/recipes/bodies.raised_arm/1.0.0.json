@@ -1,0 +1,712 @@
+{
+ "id": "bodies.raised_arm",
+ "version": "1.0.0",
+ "domain": "bodies",
+ "title": "Raised arm re-solved from the rig (no torn sleeve, no ink peel)",
+ "summary": "An arm raised past the drawn range: re-pose the rig and redraw, never rotate finished art. The arm silhouette and its ink come from the same solve.",
+ "canvas": {
+  "w": "=w",
+  "h": "=h_c",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {
+  "h_c": "root_y+hu*4.6",
+  "stance_d": "{}",
+  "fig": {
+   "name": "{{p}}a",
+   "root": [
+    "=cx",
+    "=root_y"
+   ],
+   "hu": "=hu",
+   "build": "=build",
+   "style": "=style",
+   "rig": {
+    "yaw": "=yaw",
+    "arm_r": {
+     "abduct": "=abduct",
+     "elbow": "=elbow"
+    }
+   }
+  }
+ },
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "w": {
+   "type": "number",
+   "default": 420,
+   "min": 240,
+   "max": 900,
+   "source": "estimated",
+   "note": ""
+  },
+  "cx": {
+   "type": "number",
+   "default": 210,
+   "min": 60,
+   "max": 900,
+   "source": "estimated",
+   "note": ""
+  },
+  "root_y": {
+   "type": "number",
+   "default": 360,
+   "min": 120,
+   "max": 700,
+   "source": "estimated",
+   "note": ""
+  },
+  "hu": {
+   "type": "number",
+   "default": 70,
+   "min": 30,
+   "max": 140,
+   "source": "estimated",
+   "note": "head height; below 30 the marks stop reading"
+  },
+  "build": {
+   "type": "enum",
+   "default": "heroine_avg",
+   "source": "book",
+   "note": "",
+   "values": [
+    "heroine_avg",
+    "hero_avg"
+   ]
+  },
+  "style": {
+   "type": "enum",
+   "default": "anime",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "anime",
+    "hero",
+    "realistic"
+   ]
+  },
+  "yaw": {
+   "type": "number",
+   "default": 0,
+   "min": -70,
+   "max": 70,
+   "source": "estimated",
+   "note": ""
+  },
+  "skin": {
+   "type": "color",
+   "default": "#e9c8ae",
+   "source": "choice",
+   "note": ""
+  },
+  "key_x": {
+   "type": "number",
+   "default": -0.55,
+   "min": -1,
+   "max": 1,
+   "source": "choice",
+   "note": ""
+  },
+  "marks": {
+   "type": "bool",
+   "default": true,
+   "source": "choice",
+   "note": ""
+  },
+  "abduct": {
+   "type": "number",
+   "default": 130,
+   "min": 20,
+   "max": 170,
+   "source": "estimated",
+   "note": "shoulder abduction degrees; tested 20 to 165 in held-out renders"
+  },
+  "elbow": {
+   "type": "number",
+   "default": 15,
+   "min": 0,
+   "max": 120,
+   "source": "estimated",
+   "note": ""
+  },
+  "front_fix": {
+   "type": "bool",
+   "default": true,
+   "source": "choice",
+   "note": "false reproduces rear-hips"
+  },
+  "rotate_art": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": "true reproduces the torn-arm defect: rotates the finished sleeve shape instead of re-solving"
+  },
+  "ink_demo": {
+   "type": "bool",
+   "default": false,
+   "source": "choice",
+   "note": "draws the sample ink line used by the peel failure example"
+  },
+  "peel": {
+   "type": "number",
+   "default": 0,
+   "min": 0,
+   "max": 40,
+   "source": "estimated",
+   "note": "pushes the sample ink line off the paint (reproduces ink peeling)"
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette, layers, rig and the key light",
+   "check": "the rig matches the intended pose",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "skin": {
+       "base": "=skin",
+       "shadow": "=mix(skin,'#a8505a',.3)"
+      },
+      "cuff": "#3b5a7a"
+     }
+    },
+    {
+     "op": "layer",
+     "name": "body",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "corrections",
+     "kind": "vector"
+    },
+    {
+     "op": "light_guide",
+     "id": "key",
+     "as": "key",
+     "dir": [
+      "=key_x",
+      -0.75,
+      0.6
+     ]
+    },
+    {
+     "op": "figure",
+     "name": "{{p}}a",
+     "root": [
+      "=cx",
+      "=root_y"
+     ],
+     "hu": "=hu",
+     "build": "=build",
+     "style": "=style",
+     "layer": "pose",
+     "rig": {
+      "yaw": "=yaw",
+      "arm_r": {
+       "abduct": "=abduct",
+       "elbow": "=elbow"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Connected masses and limb order",
+   "check": "ribcage, waist and pelvis are separate masses; limbs taper; the head sits on a neck",
+   "ops": [
+    {
+     "op": "body",
+     "figure": "{{p}}a",
+     "marks": "=marks"
+    }
+   ]
+  },
+  {
+   "id": "rotate_art_demo",
+   "title": "Defect reproduction only: a loose strip of sleeve, as when finished art is rotated past its range",
+   "when": "rotate_art",
+   "check": "never used on real work",
+   "ops": [
+    {
+     "op": "layer",
+     "name": "torn",
+     "kind": "vector"
+    },
+    {
+     "op": "shape",
+     "layer": "torn",
+     "id": "{{p}}a_torn_sleeve",
+     "shape": {
+      "type": "poly",
+      "points": [
+       [
+        "=joint(fig,'sh_n',0)-hu*1.4",
+        "=joint(fig,'sh_n',1)+hu*.7"
+       ],
+       [
+        "=joint(fig,'sh_n',0)-hu*2.2",
+        "=joint(fig,'sh_n',1)+hu*.95"
+       ],
+       [
+        "=joint(fig,'sh_n',0)-hu*2.25",
+        "=joint(fig,'sh_n',1)+hu*1.12"
+       ],
+       [
+        "=joint(fig,'sh_n',0)-hu*1.45",
+        "=joint(fig,'sh_n',1)+hu*.88"
+       ]
+      ]
+     },
+     "fill": "skin"
+    }
+   ]
+  },
+  {
+   "id": "ink_peel_demo",
+   "title": "Defect reproduction only: ink pushed off the paint by peel units",
+   "when": "ink_demo",
+   "check": "never used on real work",
+   "ops": [
+    {
+     "op": "layer",
+     "name": "peel_ink",
+     "kind": "vector"
+    },
+    {
+     "op": "stroke",
+     "layer": "peel_ink",
+     "id": "{{p}}peel_line",
+     "gesture": {
+      "g": "points",
+      "points": [
+       [
+        "=joint(fig,'el_n',0)+peel*.65",
+        "=joint(fig,'el_n',1)-peel*.76"
+       ],
+       [
+        "=joint(fig,'wr_n',0)+peel*.65",
+        "=joint(fig,'wr_n',1)-peel*.76"
+       ]
+      ],
+      "smooth": false,
+      "tremor": 0,
+      "pressure": "even",
+      "speed": "even"
+     },
+     "color": "ink",
+     "weight": 2.0
+    }
+   ]
+  },
+  {
+   "id": "front_pelvis",
+   "title": "Front pelvis correction: no rear arc; creases to the centre, centre line, navel",
+   "when": "abs(yaw) <= 28 and front_fix",
+   "check": "nothing reads as a rear; creases meet at the centre; the belly continues into the hips",
+   "ops": [
+    {
+     "op": "shape",
+     "layer": "corrections",
+     "id": "{{p}}pelvis_cover",
+     "shape": {
+      "type": "poly",
+      "points": [
+       [
+        "=joint(fig,'pelvis',0)+hu*(-0.5)",
+        "=joint(fig,'pelvis',1)+hu*(-0.4)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(0.5)",
+        "=joint(fig,'pelvis',1)+hu*(-0.4)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(0.72)",
+        "=joint(fig,'pelvis',1)+hu*(-0.05)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(0.72)",
+        "=joint(fig,'pelvis',1)+hu*(0.3)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(0.66)",
+        "=joint(fig,'pelvis',1)+hu*(0.62)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(0.22)",
+        "=joint(fig,'pelvis',1)+hu*(0.74)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(0)",
+        "=joint(fig,'pelvis',1)+hu*(0.62)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(-0.22)",
+        "=joint(fig,'pelvis',1)+hu*(0.74)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(-0.66)",
+        "=joint(fig,'pelvis',1)+hu*(0.62)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(-0.72)",
+        "=joint(fig,'pelvis',1)+hu*(0.3)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*(-0.72)",
+        "=joint(fig,'pelvis',1)+hu*(-0.05)"
+       ]
+      ]
+     },
+     "fill": "skin",
+     "line": null
+    },
+    {
+     "op": "stroke",
+     "layer": "corrections",
+     "id": "{{p}}crease_l",
+     "gesture": {
+      "g": "points",
+      "points": [
+       [
+        "=joint(fig,'pelvis',0)-hu*.48",
+        "=joint(fig,'pelvis',1)+hu*.15"
+       ],
+       [
+        "=joint(fig,'pelvis',0)-hu*.26",
+        "=joint(fig,'pelvis',1)+hu*.36"
+       ],
+       [
+        "=joint(fig,'pelvis',0)-hu*.02",
+        "=joint(fig,'pelvis',1)+hu*.58"
+       ]
+      ],
+      "smooth": true,
+      "tremor": 0,
+      "pressure": "even",
+      "speed": "even"
+     },
+     "color": "ink",
+     "weight": "=hu*.03",
+     "taper": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "op": "stroke",
+     "layer": "corrections",
+     "id": "{{p}}crease_r",
+     "gesture": {
+      "g": "points",
+      "points": [
+       [
+        "=joint(fig,'pelvis',0)+hu*.48",
+        "=joint(fig,'pelvis',1)+hu*.15"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*.26",
+        "=joint(fig,'pelvis',1)+hu*.36"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*.02",
+        "=joint(fig,'pelvis',1)+hu*.58"
+       ]
+      ],
+      "smooth": true,
+      "tremor": 0,
+      "pressure": "even",
+      "speed": "even"
+     },
+     "color": "ink",
+     "weight": "=hu*.03",
+     "taper": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "op": "stroke",
+     "layer": "corrections",
+     "id": "{{p}}navel",
+     "gesture": {
+      "g": "points",
+      "points": [
+       [
+        "=joint(fig,'pelvis',0)-hu*.02",
+        "=joint(fig,'pelvis',1)-hu*.28"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+hu*.02",
+        "=joint(fig,'pelvis',1)-hu*.22"
+       ]
+      ],
+      "smooth": true,
+      "tremor": 0,
+      "pressure": "even",
+      "speed": "even"
+     },
+     "color": "skin.shadow",
+     "weight": "=hu*.03",
+     "taper": [
+      0.1,
+      0.1
+     ]
+    },
+    {
+     "op": "shape",
+     "layer": "corrections",
+     "id": "{{p}}hip_form_shade",
+     "shape": {
+      "type": "poly",
+      "points": [
+       [
+        "=joint(fig,'pelvis',0)+(1 if key_x<0 else -1)*hu*(0.71)",
+        "=joint(fig,'pelvis',1)+hu*(-0.08)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+(1 if key_x<0 else -1)*hu*(0.71)",
+        "=joint(fig,'pelvis',1)+hu*(0.3)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+(1 if key_x<0 else -1)*hu*(0.56)",
+        "=joint(fig,'pelvis',1)+hu*(0.52)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+(1 if key_x<0 else -1)*hu*(0.42)",
+        "=joint(fig,'pelvis',1)+hu*(0.32)"
+       ],
+       [
+        "=joint(fig,'pelvis',0)+(1 if key_x<0 else -1)*hu*(0.5)",
+        "=joint(fig,'pelvis',1)+hu*(0.05)"
+       ]
+      ]
+     },
+     "fill": "skin.shadow",
+     "line": null,
+     "opacity": 0.6
+    }
+   ]
+  },
+  {
+   "id": "lights",
+   "title": "Key light painted on the limb forms",
+   "check": "shade sides agree across limbs and the torso",
+   "ops": [
+    {
+     "op": "light_pass",
+     "id": "{{p}}body_lp",
+     "layers": [
+      "body"
+     ],
+     "treatment": "cel",
+     "cast": false,
+     "contact": false
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "front",
+   "params": {
+    "yaw": 0
+   }
+  },
+  {
+   "name": "three_quarter",
+   "params": {
+    "yaw": 30
+   }
+  },
+  {
+   "name": "back_turned",
+   "params": {
+    "yaw": -30
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "key_x": -0.55
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "key_x": 0.55
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "layer",
+   "light_guide",
+   "figure",
+   "body"
+  ],
+  "templates": [
+   "templates/body.json"
+  ],
+  "recipes": []
+ },
+ "assumptions": [
+  "An adult figure in a simple standing frame; garments are a separate recipe (clothing.fitted_dress).",
+  "The front hips stage is authored against this pose; do not reuse it on a twisted pelvis without checking."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Head counts, widths and landmark positions come from the measured body template",
+    "source": "templates/body.json; TEMPLATES/bodies.md",
+    "kind": "book"
+   },
+   {
+    "text": "The front pelvis has creases meeting at the centre and no bowed arc under it",
+    "source": "R01, examples/kai/rounds/F_hips_before_after.png, Mitch's verdict on Kai v3",
+    "kind": "observation"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "hu 30-140, yaw +-70",
+    "basis": "held-out renders"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Line weight comes from the body op defaults",
+    "why": "consistent with figure drawings"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "torn_arm",
+   "what": "Rotating the finished sleeve past its drawn range tears it from the shoulder and leaves loose strips.",
+   "cause": "Finished art treated as rigid and rotated past its coverage.",
+   "correction": "Re-pose the rig (rig.arm_r) and redraw the body and sleeve; a new key is drawn, not rotated.",
+   "evidence": [
+    "benchmark/evidence/R03_torn_arm_ink_peel/demo4_torn_arm_zoom.png",
+    "benchmark/evidence/R03_torn_arm_ink_peel/demo4_compare_strip.png"
+   ],
+   "benchmark": "R03",
+   "bad": {
+    "rotate_art": true
+   },
+   "good": {
+    "rotate_art": false
+   },
+   "detector": {
+    "kind": "benchmark",
+    "check": "orphan_fragments",
+    "spec": {}
+   }
+  },
+  {
+   "id": "ink_peel",
+   "what": "Ink lines drift off the paint: dark outline pieces hang below the cuff and the sleeve's colour pokes past its line.",
+   "cause": "Line and paint were transformed separately.",
+   "correction": "Line art comes from the same geometry as the paint (body_lines, ink_contour); never offset one without the other.",
+   "evidence": [
+    "benchmark/evidence/R03_torn_arm_ink_peel/demo5_ink_peel_arm_zoom.png"
+   ],
+   "benchmark": "R03",
+   "bad": {
+    "ink_demo": true,
+    "peel": 30
+   },
+   "good": {
+    "ink_demo": true,
+    "peel": 0
+   },
+   "detector": {
+    "kind": "ink_on_paint",
+    "ink": "peel_line$",
+    "paint": "a_arm_r$",
+    "tol": 4.0,
+    "share": 0.05
+   }
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "hailing_right",
+    "params": {
+     "abduct": 150,
+     "elbow": 30,
+     "skin": "#c8a085",
+     "yaw": 15
+    }
+   },
+   {
+    "name": "half_raised_dark",
+    "params": {
+     "abduct": 70,
+     "elbow": 60,
+     "skin": "#7c5238",
+     "hu": 80,
+     "cx": 260,
+     "w": 520
+    }
+   },
+   {
+    "name": "hero_build_high",
+    "params": {
+     "abduct": 165,
+     "elbow": 10,
+     "build": "hero_avg",
+     "style": "hero",
+     "yaw": -20
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes",
+    "ignore": [
+     "PROPORTION"
+    ]
+   },
+   {
+    "kind": "limb_connected",
+    "arm": "a_arm_r$",
+    "body": "a_torso$|a_neck$",
+    "gap": 3.0
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {}
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

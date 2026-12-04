@@ -1,0 +1,25 @@
+{"op": "palette", "colors": {"ink": "#1d1520", "brass": "#c8963c", "iron": "#625c72", "glass": "#f7bf55", "flame": "#ff9a3c", "wood": "#8a5a36", "glow": "#ffe2a0", "shine": "#fff8e6"}, "label": "palette"}
+{"op": "light", "dir": [-0.6, -0.8]}
+{"op": "weights", "outer": 4.2, "inner": 2.4, "detail": 1.3, "hair": 0.8}
+{"op": "ruler", "name": "persp", "kind": "perspective", "vps": [[120, 150]]}
+{"op": "ruler", "name": "sym", "kind": "symmetry", "x": 120}
+{"op": "layer", "name": "construction", "kind": "vector", "draft": true}
+{"op": "guide", "layer": "guides", "lines": [[[120, 60], [120, 275]], [[0, 150], [240, 150]], [[22, 212], [43.56, 198.36]], [[218, 212], [196.44, 198.36]], [[22, 226], [43.56, 209.28]], [[22, 280], [43.56, 251.4]]], "show_rulers": true, "label": "perspective_guides"}
+{"op": "layer", "name": "ink", "kind": "vector"}
+{"op": "stroke", "layer": "ink", "id": "cap", "gesture": {"g": "points", "points": [[103, 113], [101, 106], [107, 98], [133, 98], [139, 106], [137, 113]], "closed": true, "tension": 0.3}, "weight": "inner"}
+{"op": "stroke", "layer": "ink", "id": "dome", "gesture": {"g": "points", "points": [[109, 98.5], [111, 90], [120, 83.5], [129, 90], [131, 98.5]]}, "weight": "inner", "magnet": 3}
+{"op": "stroke", "layer": "ink", "id": "finial", "gesture": {"g": "ellipse", "c": [120, 80.2], "r": [3.6, 3.6]}, "weight": "detail"}
+{"op": "stroke", "layer": "ink", "id": "fount", "gesture": {"g": "points", "points": [[101, 180], [139, 180], [147, 186], [149, 195], [144, 205], [96, 205], [91, 195], [93, 186]], "closed": true, "tension": 0.4}, "weight": "inner"}
+{"op": "stroke", "layer": "ink", "id": "globe", "gesture": {"g": "points", "points": [[105, 112.5], [99, 124], [95.5, 145], [98, 166], [104.5, 179.5]]}, "weight": "inner", "symmetry": "sym", "magnet": 3}
+{"op": "stroke", "layer": "ink", "id": "collar", "gesture": {"g": "points", "points": [[110, 180], [110.5, 171], [129.5, 171], [130, 180]], "smooth": false}, "weight": "detail", "magnet": 2}
+{"op": "stroke", "layer": "ink", "id": "wick", "gesture": {"g": "line", "from": [120, 171], "to": [120, 165]}, "weight": "detail"}
+{"op": "stroke", "layer": "ink", "id": "lip", "gesture": {"g": "c_curve", "from": [95, 187], "to": [145, 187], "bulge": 0.06}, "weight": "detail", "magnet": 3}
+{"op": "stroke", "layer": "ink", "id": "knob_stem", "gesture": {"g": "line", "from": [144, 183], "to": [150, 183]}, "weight": "detail", "magnet": 2}
+{"op": "stroke", "layer": "ink", "id": "knob", "gesture": {"g": "ellipse", "c": [154.5, 183], "r": [5, 5.4]}, "weight": "detail"}
+{"op": "stroke", "layer": "ink", "id": "shelf_front_top", "gesture": {"g": "line", "from": [22, 212], "to": [218, 212], "bow": 0.003}, "weight": "inner"}
+{"op": "stroke", "layer": "ink", "id": "shelf_front_bottom", "gesture": {"g": "line", "from": [22, 226], "to": [218, 226], "bow": -0.002}, "weight": "inner", "magnet": 3}
+{"op": "stroke", "layer": "ink", "id": "shelf_end", "gesture": {"g": "line", "from": [22, 212], "to": [22.3, 226]}, "weight": "inner", "symmetry": "sym", "magnet": 3}
+{"op": "stroke", "layer": "ink", "id": "shelf_side", "gesture": {"g": "line", "from": [22, 212], "to": [43.56, 198.36], "snap": "persp"}, "weight": "inner", "symmetry": "sym", "magnet": 3}
+{"op": "stroke", "layer": "ink", "id": "shelf_back", "gesture": {"g": "line", "from": [43.56, 198.36], "to": [91.5, 198.36]}, "weight": "inner", "symmetry": "sym", "magnet": 4}
+{"op": "stroke", "layer": "ink", "id": "bracket", "gesture": {"g": "points", "points": [[50, 226.6], [66.96, 226.6], [66.96, 252.96], [63.959999999999994, 246.96], [56, 238], [51.5, 229.5]], "closed": true, "tension": 0.25}, "weight": "inner", "symmetry": "sym", "magnet": 2, "label": "brackets"}
+{"op": "flats", "layer": "flats", "lineart": ["ink", "construction"], "close_gap": 2.5, "min_region": 3, "grow": "darkest", "seeds": [[120, 80, "brass", "finial"], [106, 84, "none", "handle_hole"], [120, 93, "iron", "dome"], [120, 106, "iron", "cap"], [101, 145, "glass", "glass"], [120, 176, "brass", "collar"], [120, 183.5, "brass", "lip"], [120, 197, "brass", "tank"], [154.5, 183, "brass", "knob"], [60, 206, "wood", "top"], [60, 219, "wood", "front"], [63.959999999999994, 232, "wood", "bracket_l"], [176.04000000000002, 232, "wood", "bracket_r"]], "label": "flats"}

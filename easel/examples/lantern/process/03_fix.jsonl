@@ -1,0 +1,6 @@
+{"op":"recolor","layer":"flats","region":"bracket_l","color":"wood"}
+{"op":"recolor","layer":"flats","region":"bracket_r","color":"wood"}
+{"op":"recolor","layer":"flats","region":"arm_l","color":"wood"}
+{"op":"recolor","layer":"flats","region":"arm_r","color":"wood"}
+{"op":"edit","target":"glass_streak","set":{"weight":4.4,"opacity":1.0}}
+{"op":"edit","target":"glass_kick","set":{"opacity":0.4,"weight":1.5}}

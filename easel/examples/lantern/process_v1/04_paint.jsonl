@@ -1,0 +1,26 @@
+# --- heavy silhouette line from the flats (line-weight hierarchy: outer > inner > detail)
+{"op":"outline","layer":"ink","source":["flats"],"weight":"outer","lift":0.25,"label":"silhouette"}
+# --- form shading from the light (metal = two-tone cel; fount and cap+dome each shaded as ONE volume)
+{"op":"shade","source":"flats","mode":"two_tone","amount":0.32,"deep":0.13,"regions":["finial","dome","cap","collar","lip","tank","knob","bracket_l","bracket_r"],"forms":{"fount":["lip","tank"],"top":["cap","dome"]},"label":"cel"}
+{"op":"highlight","source":"flats","kind":"spec","size":0.2,"regions":["tank","finial","knob"],"forms":{"fount":["lip","tank"]}}
+{"op":"highlight","source":"flats","kind":"band","size":0.07,"regions":["cap","dome"],"forms":{"top":["cap","dome"]}}
+{"op":"rim","source":"flats","width":0.05,"regions":["lip","tank","cap","dome"],"forms":{"fount":["lip","tank"],"top":["cap","dome"]}}
+{"op":"ao","source":"flats","pairs":[["top_r","tank"],["glass","collar"],["glass","lip"],["glass","cap"],["dome","cap"]],"radius":4}
+# --- cast shadow on the shelf top (to the lower right, away from the light), clipped to the shelf in geometry
+{"op":"layer","name":"cast","kind":"vector","above":"shade","clip":true}
+{"op":"shape","layer":"cast","id":"cast_shadow","shape":{"type":"ellipse","c":[131,207],"r":[42,7]},"fill":"ink","opacity":0.32,"line":null,"clip":"top_r"}
+# --- textures: wood grain on the shelf, rust speckle on the iron, paper tooth over everything painted
+{"op":"texture","kind":"wood","source":"flats","regions":["top_r","front","bracket_l","bracket_r"],"angle":0,"spacing":5,"knots":2,"layer":"grain"}
+{"op":"texture","kind":"speckle","source":"flats","regions":["cap","dome"],"spacing":5,"density":0.45,"r":0.7,"layer":"grain"}
+{"op":"texture","kind":"paper","strength":0.22,"source":"flats","layer":"tooth","blend":"multiply"}
+# --- the light source: flame on its own layer (colour-held line), glow inside the glass and on the shelf
+{"op":"layer","name":"flame","kind":"vector","below":"ink"}
+{"op":"glow","layer":"flame","id":"glass_glow","at":[120,150],"r":34,"color":"glow","rings":7,"opacity":0.75,"squash":1.25,"clip":"glass"}
+{"op":"shape","layer":"flame","id":"flame","shape":{"type":"blob","points":[[120,127],[125,145],[124.5,157],[120,163],[115.5,157],[115,145]],"tension":0.5},"fill":"flame","line":"detail","line_color":"flame.deep"}
+{"op":"shape","layer":"flame","id":"flame_core","shape":{"type":"blob","points":[[120,143],[122.5,153],[120,160],[117.5,153]],"tension":0.5},"fill":"flame.highlight","line":null}
+{"op":"glow","layer":"flame","id":"shelf_light","at":[120,207],"r":70,"color":"glow","rings":6,"opacity":0.5,"squash":0.22,"clip":["top_r"]}
+# --- guard wires in front of the glass (own layer: they don't cut the flats)
+{"op":"layer","name":"wires","kind":"vector","below":"ink"}
+{"op":"stroke","layer":"wires","id":"wire_side","gesture":{"g":"follow","target":"globe","t0":0.03,"t1":0.97,"offset":-9},"weight":"detail","symmetry":"sym","snap_ends":3,"snap_layers":["ink"]}
+{"op":"stroke","layer":"wires","id":"wire_mid","gesture":{"g":"line","from":[120,113.5],"to":[120,170.5]},"weight":"detail","snap_ends":3,"snap_layers":["ink"]}
+{"op":"stroke","layer":"wires","id":"wire_ring","gesture":{"g":"c_curve","from":[96,148],"to":[144,148],"bulge":0.07},"weight":"detail","snap_ends":3,"snap_layers":["ink"]}

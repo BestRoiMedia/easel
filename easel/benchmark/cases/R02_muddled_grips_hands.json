@@ -1,0 +1,26 @@
+{
+ "id": "R02",
+ "kind": "regression",
+ "title": "Muddled grips and hands on a held staff",
+ "brief": "Kai holding a bo staff in both hands in a lunge, fingers wrapping around the shaft, no gloves.",
+ "failure": "Kai's hands kept coming out as boxes with a ruled grid of finger lines and a loop drawn on top, so you could not tell fingers from knuckles or how the hand met the staff. Through v4 the pack of fingers does not wrap the shaft; the thumb is a stray loop and the staff seems to pass over or through the hand. v5 and v6 improved the finger pack with refstudio-measured grips, but the hand-to-staff contact stayed a known defect.",
+ "source": {"caught_by": "Mitch", "version": "Kai v3 to v6", "where": "commit 1d3ee14 notes 'known defect noted for grip hands'; commits 51cfe00, ec10870; examples/kai/rounds"},
+ "evidence": [
+  {"path": "examples/kai/rounds/M_hands.png", "shows": "v3-era hands: square hand blocks, ruled finger grid, an unreadable thumb loop"},
+  {"path": "examples/kai/rounds/M_measured_before_after.png", "shows": "measured grip hands before and after"},
+  {"path": "examples/kai/rounds/V5_before_after.png", "shows": "v5 finger-level hands from refstudio"},
+  {"path": "examples/kai/rounds/V6_v4_v5_v6.png", "shows": "the same hands across v4, v5, v6"},
+  {"path": "examples/kai/rounds/V6_hands_zoom.png", "shows": "v6 grip close-up: finger pack around the shaft"}
+ ],
+ "replay": {"bad": {"ops": "examples/kai/kai_anime_v3.ops.jsonl", "canvas": [320, 420], "ppu": 2, "seed": 31}, "fixed": {"ops": "examples/kai/kai_anime_v6.ops.jsonl", "canvas": [320, 420], "ppu": 2, "seed": 31}, "note": "v6 is improved, not finished; do not record v6 as defect absent without looking."},
+ "expected": "Each hand wraps the shaft: four visible finger forms in order, curling around the near side of the shaft and disappearing behind it, the thumb opposing them, and the shaft clearly passing through the fist. The palm and wrist connect to the forearm without a box corner.",
+ "automatic": [
+  {"id": "hand_gates", "kind": "engine_codes", "codes": ["FINGER_ORDER", "HAND_SIZE", "GRIP_THROUGH", "GRIP_SEAT", "GRIP_DIAMETER", "GRIP_LENGTH", "PROP_MERGE"], "applies_if": "figure", "what": "engine grip and hand checks: finger order, hand size, whether the grip seats on the prop", "confidence": "medium", "calibration_n": null, "limits": "not calibrated against drawings in this benchmark; these work on the measured grip and prop geometry; they cannot see a tangled finger drawing laid over a correct measurement, which is what actually went wrong."}
+ ],
+ "requires_looking": ["whether the fingers read as fingers at viewing size", "whether the shaft reads as passing through the closed hand (occlusion order)", "whether the thumb is on the correct side and opposes the fingers", "wrist connection", "whether the same hand reads consistently left and right"],
+ "required_crops": [
+  {"name": "hand_near", "why": "the near hand wrapping the shaft", "anchors": ["fig.*.hd_n", "fig.*.wr_n"], "box_heads": [1.7, 1.7], "fallback_frac": [0.1, 0.25, 0.4, 0.35]},
+  {"name": "hand_far", "why": "the far hand wrapping the shaft", "anchors": ["fig.*.hd_f", "fig.*.wr_f"], "box_heads": [1.7, 1.7], "fallback_frac": [0.5, 0.2, 0.4, 0.35]},
+  {"name": "both_hands_and_prop", "why": "how the two hands relate along the shaft", "anchors": ["fig.*.waist"], "box_heads": [5.5, 3.2], "offset_heads": [0, -0.8], "fallback_frac": [0.05, 0.2, 0.9, 0.45]}
+ ]
+}

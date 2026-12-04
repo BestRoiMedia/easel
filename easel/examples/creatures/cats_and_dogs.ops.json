@@ -1,0 +1,59 @@
+{
+ "canvas": [
+  1500,
+  1000
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "cat",
+   "species": "cat",
+   "at": [
+    400,
+    440
+   ],
+   "scale": 300,
+   "gait": "stalk",
+   "expression": "alert"
+  },
+  {
+   "op": "creature",
+   "name": "cat34",
+   "species": "cat",
+   "at": [
+    1130,
+    440
+   ],
+   "scale": 300,
+   "gait": "sit",
+   "yaw": 32,
+   "pitch": 4,
+   "expression": "calm"
+  },
+  {
+   "op": "creature",
+   "name": "dog",
+   "species": "dog",
+   "at": [
+    400,
+    920
+   ],
+   "scale": 280,
+   "gait": "walk",
+   "expression": "happy"
+  },
+  {
+   "op": "creature",
+   "name": "dog34",
+   "species": "dog",
+   "at": [
+    1130,
+    920
+   ],
+   "scale": 280,
+   "gait": "gallop",
+   "yaw": -22,
+   "expression": "aggression"
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "canvas": [
+  1500,
+  960
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "dog_happy",
+   "species": "dog",
+   "at": [
+    260,
+    420
+   ],
+   "scale": 230,
+   "expression": "happy"
+  },
+  {
+   "op": "creature",
+   "name": "dog_aggr",
+   "species": "dog",
+   "at": [
+    760,
+    420
+   ],
+   "scale": 230,
+   "expression": "aggression"
+  },
+  {
+   "op": "creature",
+   "name": "dog_fear",
+   "species": "dog",
+   "at": [
+    1260,
+    420
+   ],
+   "scale": 230,
+   "expression": "fear",
+   "gait": "crouch"
+  },
+  {
+   "op": "creature",
+   "name": "horse_calm",
+   "species": "horse",
+   "at": [
+    280,
+    930
+   ],
+   "scale": 240,
+   "expression": "calm"
+  },
+  {
+   "op": "creature",
+   "name": "cat_aggr",
+   "species": "cat",
+   "at": [
+    800,
+    900
+   ],
+   "scale": 260,
+   "gait": "crouch",
+   "expression": "aggression"
+  },
+  {
+   "op": "creature",
+   "name": "horse_aggr",
+   "species": "horse",
+   "at": [
+    1280,
+    930
+   ],
+   "scale": 240,
+   "expression": "aggression"
+  }
+ ]
+}

@@ -1,0 +1,240 @@
+{
+ "id": "environments.room_interior",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "753446ecb3ab9531",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "narrow_tall",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": []
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/narrow_tall.png",
+       "sha": "396df86df398f052",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "wide_low_ceiling",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/wide_low_ceiling.png",
+       "sha": "7e7a11eb9cbae007",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "offset_view",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "LINE_LIGHT_SIDE"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/offset_view.png",
+       "sha": "2166736ba6baf32c",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:13:18"
+    },
+    {
+     "auto": "PASS",
+     "body": "753446ecb3ab9531",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "narrow_tall",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": []
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/narrow_tall.png",
+       "sha": "396df86df398f052",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "wide_low_ceiling",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/wide_low_ceiling.png",
+       "sha": "7e7a11eb9cbae007",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "offset_view",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "LINE_LIGHT_SIDE"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/offset_view.png",
+       "sha": "2166736ba6baf32c",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:15:59"
+    },
+    {
+     "auto": "PASS",
+     "body": "753446ecb3ab9531",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "narrow_tall",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": []
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/narrow_tall.png",
+       "sha": "396df86df398f052",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "wide_low_ceiling",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/wide_low_ceiling.png",
+       "sha": "7e7a11eb9cbae007",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "offset_view",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "LINE_LIGHT_SIDE"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "environments.room_interior/eval/1.0.0/offset_view.png",
+       "sha": "2166736ba6baf32c",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:23:13"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "bare_shell",
+     "note": "judged by eye"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "753446ecb3ab9531",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "b0eb83759bf779f2"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

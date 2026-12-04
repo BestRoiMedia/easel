@@ -1,0 +1,59 @@
+{
+ "canvas": [
+  1500,
+  1000
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "horse",
+   "species": "horse",
+   "at": [
+    420,
+    450
+   ],
+   "scale": 300,
+   "gait": "walk",
+   "expression": "alert"
+  },
+  {
+   "op": "creature",
+   "name": "horse34",
+   "species": "horse",
+   "at": [
+    1120,
+    440
+   ],
+   "scale": 290,
+   "gait": "trot",
+   "yaw": 32,
+   "pitch": 6
+  },
+  {
+   "op": "creature",
+   "name": "wolf",
+   "species": "wolf",
+   "at": [
+    410,
+    930
+   ],
+   "scale": 280,
+   "gait": "trot",
+   "expression": "alert"
+  },
+  {
+   "op": "creature",
+   "name": "wolf34",
+   "species": "wolf",
+   "at": [
+    1120,
+    930
+   ],
+   "scale": 280,
+   "gait": "stand",
+   "yaw": 34,
+   "pitch": 6,
+   "expression": "neutral"
+  }
+ ]
+}

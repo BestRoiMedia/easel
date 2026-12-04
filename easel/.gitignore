@@ -1,0 +1,5 @@
+_smoke_tmp_*/
+*.easel/cache/
+*.easel/previews/
+*.easel/looks/
+__pycache__/

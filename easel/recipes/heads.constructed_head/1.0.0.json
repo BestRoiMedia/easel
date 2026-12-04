@@ -1,0 +1,469 @@
+{
+ "id": "heads.constructed_head",
+ "version": "1.0.0",
+ "domain": "heads",
+ "title": "Constructed head from the 3D head op",
+ "summary": "A head built by the head op from a rotated skull with hair, expression and gaze. Good for acting and turnarounds where the authored bust cannot re-pose.",
+ "canvas": {
+  "w": "=w",
+  "h": "=h_c",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {
+  "h_c": "w*1.15",
+  "head_pal": {
+   "skin": "=skin",
+   "skin_shade": "=mix(skin,'#a8505a',.3)",
+   "skin_deep": "=mix(skin,'#7a3040',.42)",
+   "skin_line": "=mix(skin,'#3a1a24',.55)",
+   "blush": "=mix(skin,'#ee5a78',.42)",
+   "lip": "=mix(skin,'#c23a5c',.62)",
+   "iris": "=iris",
+   "iris_deep": "=mix(iris,'#07201e',.62)",
+   "iris_lit": "=mix(iris,'#ffffff',.6)",
+   "iris_rim": "=mix(iris,'#07201e',.75)",
+   "hair": "=hair",
+   "hair_dk": "=mix(hair,'#160a26',.2)",
+   "hair_deep": "=mix(hair,'#160a26',.42)",
+   "hair_mid": "=mix(hair,'#ffffff',.14)",
+   "hair_lit": "=mix(hair,'#ffffff',.42)",
+   "brow": "=mix(hair,'#160a26',.25)"
+  }
+ },
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "skin": {
+   "type": "color",
+   "default": "#e9c8ae",
+   "source": "choice",
+   "note": ""
+  },
+  "hair": {
+   "type": "color",
+   "default": "#7f2654",
+   "source": "choice",
+   "note": ""
+  },
+  "iris": {
+   "type": "color",
+   "default": "#2fa37a",
+   "source": "choice",
+   "note": ""
+  },
+  "collar": {
+   "type": "bool",
+   "default": true,
+   "source": "choice",
+   "note": "the head op's plain boat-neck band; set false when a garment recipe draws the body"
+  },
+  "w": {
+   "type": "number",
+   "default": 480,
+   "min": 240,
+   "max": 1200,
+   "source": "estimated",
+   "note": ""
+  },
+  "at_x": {
+   "type": "number",
+   "default": 240,
+   "min": 0,
+   "max": 1400,
+   "source": "estimated",
+   "note": ""
+  },
+  "at_y": {
+   "type": "number",
+   "default": 230,
+   "min": 0,
+   "max": 1400,
+   "source": "estimated",
+   "note": ""
+  },
+  "h": {
+   "type": "number",
+   "default": 200,
+   "min": 60,
+   "max": 500,
+   "source": "estimated",
+   "note": "head height in document units"
+  },
+  "yaw": {
+   "type": "number",
+   "default": -30,
+   "min": -75,
+   "max": 75,
+   "source": "book",
+   "note": "views: front, 3/4, profile (templates/head.json views)",
+   "range_note": "profiles beyond 75 deg lose the far eye; the ear sets are untested past 75"
+  },
+  "pitch": {
+   "type": "number",
+   "default": 0,
+   "min": -25,
+   "max": 25,
+   "source": "estimated",
+   "note": "estimated: tested on held-out cases"
+  },
+  "roll": {
+   "type": "number",
+   "default": 0,
+   "min": -20,
+   "max": 20,
+   "source": "estimated",
+   "note": ""
+  },
+  "style": {
+   "type": "enum",
+   "default": "anime_heroine",
+   "source": "book",
+   "note": "",
+   "values": [
+    "anime_heroine",
+    "anime_hero",
+    "child",
+    "elder",
+    "realistic",
+    "chibi",
+    "bishounen",
+    "exaggerated"
+   ]
+  },
+  "hair_style": {
+   "type": "enum",
+   "default": "long_swept",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "long_swept",
+    "curtain",
+    "bob",
+    "short",
+    "pixie",
+    "spiky",
+    "bun",
+    "ponytail",
+    "braids",
+    "curly",
+    "coily",
+    "locs"
+   ]
+  },
+  "expression": {
+   "type": "enum",
+   "default": "neutral",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "neutral",
+    "content",
+    "joy",
+    "laugh",
+    "sad",
+    "cry",
+    "anger",
+    "rage",
+    "surprise",
+    "fear",
+    "disgust",
+    "smug",
+    "shy",
+    "determined",
+    "tired"
+   ]
+  },
+  "light_x": {
+   "type": "number",
+   "default": -0.62,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "painted light direction x; portrait.py default upper left"
+  },
+  "light_y": {
+   "type": "number",
+   "default": -0.62,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette and character",
+   "check": "the palette names skin, hair, iris",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "skin": {
+       "base": "=skin",
+       "shadow": "=mix(skin,'#a8505a',.3)"
+      },
+      "hair": {
+       "base": "=hair",
+       "shadow": "=mix(hair,'#160a26',.38)"
+      },
+      "white": "#fffaf5",
+      "iris": {
+       "base": "=iris"
+      },
+      "lip": "=mix(skin,'#c23a5c',.6)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "construction",
+   "title": "Skull and axes as guide lines",
+   "check": "sphere, jaw, brow and eye lines rotate with the yaw before any feature is drawn",
+   "ops": [
+    {
+     "op": "construct_head",
+     "name": "{{p}}guide",
+     "at": [
+      "=at_x",
+      "=at_y"
+     ],
+     "h": "=h",
+     "view": "3q",
+     "turn": "=yaw",
+     "style": "anime",
+     "type": "heroine"
+    }
+   ]
+  },
+  {
+   "id": "head",
+   "title": "Head op: skull, face features, hair volume, expression",
+   "check": "identity holds across the yaw sweep; the hair sits on the skull",
+   "ops": [
+    {
+     "op": "head",
+     "name": "{{p}}h",
+     "at": [
+      "=at_x",
+      "=at_y"
+     ],
+     "h": "=h",
+     "yaw": "=yaw",
+     "pitch": "=pitch",
+     "roll": "=roll",
+     "style": "=style",
+     "expression": "=expression",
+     "light": [
+      "=light_x",
+      "=light_y"
+     ],
+     "collar": "=collar",
+     "palette": "=head_pal",
+     "hair": {
+      "engine": "volume",
+      "style": "=hair_style"
+     }
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "front",
+   "params": {
+    "yaw": 0
+   }
+  },
+  {
+   "name": "three_quarter",
+   "params": {
+    "yaw": -30
+   }
+  },
+  {
+   "name": "profile",
+   "params": {
+    "yaw": -70
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "light_x": -0.62
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "light_x": 0.62
+   }
+  },
+  {
+   "name": "top",
+   "params": {
+    "light_x": 0.0,
+    "light_y": -0.95
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "layer",
+   "construct_head",
+   "head"
+  ],
+  "templates": [
+   "templates/head.json"
+  ],
+  "recipes": []
+ },
+ "assumptions": [
+  "A human head; age and sex come from the style and character tables.",
+  "The head op draws its own neck and collar."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Yaw foreshortening and far-eye ratio come from the measured head template",
+    "source": "templates/head.json far_eye_ratio; TEMPLATES/heads.md T2.1",
+    "kind": "book"
+   },
+   {
+    "text": "Views front, 3/4, profile",
+    "source": "templates/head.json views",
+    "kind": "book"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "pitch range +-25",
+    "basis": "held-out renders only; templates give less"
+   },
+   {
+    "text": "yaw range 75",
+    "basis": "tested profile at 70 and 75"
+   }
+  ],
+  "choices": [
+   {
+    "text": "anime_heroine is the default style",
+    "why": "it matches Mitch's Vesna-era direction"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "boat_collar_block",
+   "what": "The head op's default collar is a flat dark band that reads as a slab under the neck.",
+   "cause": "collar defaults to a boat-neck placeholder so a head reads as a person.",
+   "correction": "Compose over a real garment and set collar false, or frame so the band is cut off.",
+   "evidence": [
+    "recipes/heads.constructed_head/failures/boat_collar_block_bad.png"
+   ],
+   "benchmark": null,
+   "bad": {
+    "collar": true
+   },
+   "good": {
+    "collar": false
+   },
+   "detector": null,
+   "note": "seen in today's renders; judged by looking"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "vesna_like",
+    "params": {
+     "hair_style": "long_swept"
+    }
+   }
+  ],
+  "held_out": [
+   {
+    "name": "teen_short_up",
+    "params": {
+     "style": "anime_hero",
+     "hair_style": "short",
+     "expression": "surprise",
+     "pitch": -15,
+     "yaw": 25,
+     "skin": "#d8ab86",
+     "hair": "#3a2a1e",
+     "iris": "#3a6b8c"
+    }
+   },
+   {
+    "name": "elder_profile",
+    "params": {
+     "style": "elder",
+     "hair_style": "pixie",
+     "expression": "content",
+     "yaw": -65,
+     "skin": "#c8a085",
+     "hair": "#9a9690",
+     "iris": "#4a4a42"
+    }
+   },
+   {
+    "name": "curly_front_joy",
+    "params": {
+     "style": "anime_heroine",
+     "hair_style": "curly",
+     "expression": "joy",
+     "yaw": 0,
+     "skin": "#9c6a4a",
+     "hair": "#2a1a12",
+     "iris": "#5b3a20"
+    }
+   },
+   {
+    "name": "bun_angry_threeq",
+    "params": {
+     "style": "anime_heroine",
+     "hair_style": "bun",
+     "expression": "anger",
+     "yaw": 30,
+     "pitch": 6,
+     "roll": -8,
+     "hair": "#c9c3b2",
+     "skin": "#f2d7c5",
+     "iris": "#7a3a2e"
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes",
+    "ignore": [
+     "PORTRAIT_NECKLINE_STERNUM",
+     "HAIR_NO_CLEARANCE"
+    ]
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {}
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

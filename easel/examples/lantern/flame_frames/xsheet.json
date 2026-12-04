@@ -1,0 +1,27 @@
+{
+ "xsheet": 1,
+ "name": "lantern_flame",
+ "fps": 24,
+ "loop": true,
+ "min_hold": 2,
+ "drawings": {
+  "a": "000",
+  "b": "001",
+  "c": "002",
+  "d": "003"
+ },
+ "timeline": [
+  {
+   "random": [
+    "a",
+    "b",
+    "c",
+    "d"
+   ],
+   "frames": 24,
+   "on": 3,
+   "seed": 5,
+   "note": "flame boil on threes"
+  }
+ ]
+}

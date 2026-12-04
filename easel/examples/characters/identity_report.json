@@ -1,0 +1,219 @@
+{
+ "vesna": {
+  "sheet": {
+   "results": {
+    "PASS": 19
+   },
+   "problems": []
+  },
+  "poses": {
+   "results": {
+    "PASS": 7
+   },
+   "problems": []
+  },
+  "worst_groups": {
+   "nh0": [
+    "face_shape",
+    0.7097
+   ],
+   "nh1": [
+    "eyes",
+    0.7201
+   ],
+   "nh2": [
+    "brows",
+    0.8208
+   ],
+   "nh3": [
+    "eyes",
+    0.6394
+   ],
+   "nf0_head": [
+    "face_shape",
+    0.6387
+   ],
+   "nf1_head": [
+    "brows",
+    0.7777
+   ],
+   "nf2_head": null
+  },
+  "planted": {
+   "correct": {
+    "result": "PASS",
+    "codes": []
+   },
+   "eye colour": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_COLOUR_DRIFT"
+    ]
+   },
+   "proportion drift": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_PROPORTION_DRIFT"
+    ]
+   },
+   "hairstyle loss": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_HAIRSTYLE_LOST"
+    ]
+   },
+   "feature removed": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_FEATURE_MISSING"
+    ]
+   }
+  }
+ },
+ "kai": {
+  "sheet": {
+   "results": {
+    "PASS": 19
+   },
+   "problems": []
+  },
+  "poses": {
+   "results": {
+    "PASS": 7
+   },
+   "problems": []
+  },
+  "worst_groups": {
+   "nh0": [
+    "brows",
+    0.781
+   ],
+   "nh1": [
+    "brows",
+    0.8178
+   ],
+   "nh2": [
+    "eyes",
+    0.5726
+   ],
+   "nh3": [
+    "face_shape",
+    0.6374
+   ],
+   "nf0_head": [
+    "eyes",
+    0.5341
+   ],
+   "nf1_head": [
+    "brows",
+    0.7824
+   ],
+   "nf2_head": [
+    "eyes",
+    0.2686
+   ]
+  },
+  "planted": {
+   "correct": {
+    "result": "PASS",
+    "codes": []
+   },
+   "eye colour": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_COLOUR_DRIFT"
+    ]
+   },
+   "proportion drift": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_PROPORTION_DRIFT"
+    ]
+   },
+   "hairstyle loss": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_HAIRSTYLE_LOST"
+    ]
+   },
+   "feature removed": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_CORRECTION_LOST",
+     "CHAR_FEATURE_MISSING"
+    ]
+   }
+  }
+ },
+ "orrin": {
+  "sheet": {
+   "results": {
+    "PASS": 18
+   },
+   "problems": []
+  },
+  "poses": {
+   "results": {
+    "PASS": 7
+   },
+   "problems": []
+  },
+  "worst_groups": {
+   "nh0": [
+    "face_shape",
+    0.5996
+   ],
+   "nh1": [
+    "face_shape",
+    0.7136
+   ],
+   "nh2": [
+    "brows",
+    0.6214
+   ],
+   "nh3": [
+    "face_shape",
+    0.6016
+   ],
+   "nf0_head": [
+    "brows",
+    0.6205
+   ],
+   "nf1_head": [
+    "brows",
+    0.3037
+   ],
+   "nf2_head": null
+  },
+  "planted": {
+   "correct": {
+    "result": "PASS",
+    "codes": []
+   },
+   "eye colour": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_COLOUR_DRIFT"
+    ]
+   },
+   "proportion drift": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_PROPORTION_DRIFT"
+    ]
+   },
+   "hairstyle loss": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_HAIRSTYLE_LOST"
+    ]
+   },
+   "feature removed": {
+    "result": "FAIL",
+    "codes": [
+     "CHAR_FEATURE_MISSING"
+    ]
+   }
+  }
+ }
+}

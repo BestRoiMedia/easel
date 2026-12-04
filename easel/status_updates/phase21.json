@@ -1,0 +1,76 @@
+{
+ "updates": [
+  {
+   "section": 28,
+   "text": "Named, linked palettes.",
+   "status": "done",
+   "evidence": "palette_set entries with `of` links recomputed through update; roles/materials; identity recolour; tested on a mixed raster/vector doc via update"
+  },
+  {
+   "section": 28,
+   "text": "Local, shadow, light, and accent color relationships.",
+   "status": "done",
+   "evidence": "colourmgmt.roles_report per entity/layer, accent tones (coat.accent), entries table; checks/colour_mgmt stats"
+  },
+  {
+   "section": 28,
+   "text": "Alternate color studies.",
+   "status": "done",
+   "evidence": "colourmgmt.studies: Kai example across emotion/world/manga_big book palettes on one sheet, value strip beneath, adopt via update"
+  },
+  {
+   "section": 28,
+   "text": "Warm\u2013cool balance.",
+   "status": "done",
+   "evidence": "warm_cool stat + COLOUR_TEMP_BALANCE; planted tie warned; measured on the Kai studies and sky scene"
+  },
+  {
+   "section": 28,
+   "text": "Controlled saturation hierarchy.",
+   "status": "done",
+   "evidence": "COLOUR_SAT_HIERARCHY (accent, background, focal point) and COLOUR_ROLE_PROPORTION with planted cases"
+  },
+  {
+   "section": 28,
+   "text": "Value grouping independent of hue.",
+   "status": "done",
+   "evidence": "studies hold lightness (corr >= 0.95 on Kai across 4 moods); value_groups/value_study/value_compare; COLOUR_VALUE_DRIFT"
+  },
+  {
+   "section": 28,
+   "text": "Separation of surface color and illumination.",
+   "status": "done",
+   "evidence": "illumination op: multiply clip layer from shading sources; update relights with surface buffer byte-identical (test)"
+  },
+  {
+   "section": 28,
+   "text": "Gradients without manual registration of hundreds of swatches.",
+   "status": "done",
+   "evidence": "gradient_fill: 2-4 keys, 0 palette entries added; palette refs at stops propagate under update; native gradient for raster, baked plain paths for SVG/lint. check.py needs one line to allow bake colours (see report)"
+  },
+  {
+   "section": 28,
+   "text": "Reliable transparency and light compositing.",
+   "status": "done",
+   "evidence": "level >= 2: clip runs composited as one group (fringe removed, alpha test), linear add/multiply/normal match expected values; level 1 unchanged, golden 25/25"
+  },
+  {
+   "section": 28,
+   "text": "Working and output color profiles.",
+   "status": "partial",
+   "evidence": "colour_space op, save_profiled writes tagged sRGB and generated Display P3 ICC, read back and matched against LCMS and the system profile; export.py deliver still writes sRGB only, integration left to the export owner"
+  },
+  {
+   "section": 28,
+   "text": "Gamut and export checks.",
+   "status": "partial",
+   "evidence": "COLOUR_OUT_OF_GAMUT at op/check/export_check, CMYK proof COLOUR_GAMUT_EXPORT, tested planted cases; export.py does not call export_check yet"
+  },
+  {
+   "section": 28,
+   "text": "Palette edits that preserve material distinctions.",
+   "status": "done",
+   "evidence": "palette_edit guard: protected skin, softened collisions, COLOUR_MATERIALS_MERGED, tested with skin vs cloth; edit_update_set routes through update for raster"
+  }
+ ]
+}

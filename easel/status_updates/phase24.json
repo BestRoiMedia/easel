@@ -1,0 +1,64 @@
+{
+ "updates": [
+  {
+   "section": 38,
+   "text": "Searchable capability descriptions.",
+   "status": "done",
+   "evidence": "schema.find over a generated index of every op, recipe, check code, command, gesture and view (schema.index rebuilds from OP_DOC, handler ASTs, problem-code constructors, the argparse tree; cached by source fingerprint). `easel.py find`; test_schema: 10 realistic questions, top-3 hits' examples run, planted op appears unaided."
+  },
+  {
+   "section": 38,
+   "text": "Small executable examples.",
+   "status": "done",
+   "evidence": "schema.EXAMPLES/GESTURE_EXAMPLES/COMMAND_EXAMPLES: every op and gesture applies on a throwaway document and every command runs as a subprocess (test_schema all_op_examples_run, every_command_example_runs; only selftest is not run). Coverage test fails on an op without a doc or example."
+  },
+  {
+   "section": 38,
+   "text": "Typed schemas.",
+   "status": "done",
+   "evidence": "schema.schema_for: JSON-Schema shape per op: types from docs and AST (float()/int()/defaults), required keys, documented enums, nested keys, evidence. test_schema misspelt field caught; garment/figure/stroke schema cases."
+  },
+  {
+   "section": 38,
+   "text": "Validation before committing.",
+   "status": "done",
+   "evidence": "validate_ops runs in apply_ops before doc.begin; FAIL (exit 2, nothing written) on unknown op, missing required key, non-numeric value in a numeric conversion; WARN on unknown/misspelt keys, wrong type, documented value miss; --strict makes warns fatal. Replay never validates, so old logs load (test old_log_with_unknown_key_still_replays). Calibrated on 7311 real logged ops: 0 FAILs, 6 unknown-key warnings (ghost shapes carrying an \"ink\" key nothing reads)."
+  },
+  {
+   "section": 38,
+   "text": "Semantic queries for landmarks, bounds, materials, and attachments.",
+   "status": "done",
+   "evidence": "`easel.py query DOC landmarks|bounds|materials|attachments [--entity|--item|--layer]` and easel_query; test_schema query_* cases."
+  },
+  {
+   "section": 38,
+   "text": "Clear error messages tied to entities and parameters.",
+   "status": "done",
+   "evidence": "explain_failure and validate_op name the op, entity and parameter on every failure; did-you-mean suggestions; test_schema failure_names_entity_and_param."
+  },
+  {
+   "section": 38,
+   "text": "Compact tool results.",
+   "status": "done",
+   "evidence": "schema.compact keeps a verdict under a limit, FAILs and the first of each code kept, the rest spilled to full_result; MCP applies it at 24000 chars, CLI with EASEL_COMPACT; test_schema compact_*."
+  },
+  {
+   "section": 38,
+   "text": "Relevant documentation returned with failures.",
+   "status": "done",
+   "evidence": "every FAIL from validate, op, batch and update carries the op's doc (<=900 chars) and an example; test_schema failure_carries_doc_and_example, update_failure_carries_doc."
+  },
+  {
+   "section": 38,
+   "text": "Identification of a suitable existing recipe before resorting to raw polygons.",
+   "status": "done",
+   "evidence": "RAW_POLY_BYPASSES_RECIPE WARN when a raw poly/path shape is named for a subject a recipe draws (hair, sleeve, thumb...) and has no entity/owner/depends/cause tie; names the recipe with an example, grouped per recipe. Keyed on the op's own names: anonymous polygons are not caught. `find` also returns recipes before primitives."
+  },
+  {
+   "section": 38,
+   "text": "Reproducible examples for unexpected behavior.",
+   "status": "done",
+   "evidence": "write_repro/run_repro: an unexpected handler error writes DOC/repro/*.json (canvas, effective ops, failing ops, error) and `easel.py repro --run` reports reproduced/fixed; `repro DOC --note` by hand. Planted crash test in a copy of the engine."
+  }
+ ]
+}

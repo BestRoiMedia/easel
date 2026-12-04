@@ -1,0 +1,65 @@
+{
+ "canvas": [
+  1500,
+  1000
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "lizard",
+   "species": "lizard",
+   "at": [
+    410,
+    300
+   ],
+   "scale": 300,
+   "gait": "walk",
+   "pitch": 26,
+   "yaw": -14
+  },
+  {
+   "op": "creature",
+   "name": "snake",
+   "species": "snake",
+   "at": [
+    1060,
+    300
+   ],
+   "scale": 240,
+   "pitch": 34
+  },
+  {
+   "op": "creature",
+   "name": "trout",
+   "species": "trout",
+   "at": [
+    430,
+    760
+   ],
+   "scale": 380
+  },
+  {
+   "op": "creature",
+   "name": "ant",
+   "species": "ant",
+   "at": [
+    1050,
+    690
+   ],
+   "scale": 420,
+   "pitch": 10
+  },
+  {
+   "op": "creature",
+   "name": "beetle",
+   "species": "beetle",
+   "at": [
+    1090,
+    950
+   ],
+   "scale": 380,
+   "pitch": 36,
+   "yaw": -30
+  }
+ ]
+}

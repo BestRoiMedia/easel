@@ -1,0 +1,273 @@
+{
+ "id": "props.still_life",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "9a83773817516e9e",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "two_mugs_vase",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "VALUE_MASSES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/two_mugs_vase.png",
+       "sha": "1d8de6b52f209987",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "lantern_high",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "FOCAL_COMPETE",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/lantern_high.png",
+       "sha": "9e3e7ea081d50911",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "vase_row_warm",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: PALETTE_OFF, VALUE_FLAT",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "FOCAL_COMPETE",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/vase_row_warm.png",
+       "sha": "8a8847725544a91e",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:14:43"
+    },
+    {
+     "auto": "PASS",
+     "body": "9a83773817516e9e",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "two_mugs_vase",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "VALUE_MASSES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/two_mugs_vase.png",
+       "sha": "1d8de6b52f209987",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "lantern_high",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "FOCAL_COMPETE",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/lantern_high.png",
+       "sha": "9e3e7ea081d50911",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "vase_row_warm",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "FOCAL_COMPETE",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/vase_row_warm.png",
+       "sha": "8a8847725544a91e",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:17:25"
+    },
+    {
+     "auto": "PASS",
+     "body": "9a83773817516e9e",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "two_mugs_vase",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF"
+          ],
+          "warns": [
+           "VALUE_MASSES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/two_mugs_vase.png",
+       "sha": "1d8de6b52f209987",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "lantern_high",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "FOCAL_COMPETE",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/lantern_high.png",
+       "sha": "9e3e7ea081d50911",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "vase_row_warm",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "PALETTE_OFF",
+           "VALUE_FLAT"
+          ],
+          "warns": [
+           "FOCAL_COMPETE",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "props.still_life/eval/1.0.0/vase_row_warm.png",
+       "sha": "8a8847725544a91e",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:25:22"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": {
+      "detail": "0.0% of the canvas holds the subject",
+      "gate": "not_blank",
+      "measured": {
+       "share": 0.0
+      },
+      "status": "FAIL"
+     },
+     "confirmed": true,
+     "good": {
+      "detail": "14.1% of the canvas holds the subject",
+      "gate": "not_blank",
+      "measured": {
+       "share": 0.1414
+      },
+      "status": "PASS"
+     },
+     "id": "camera_up_blank",
+     "note": "this is the blank render from the first draft of this recipe"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "9a83773817516e9e",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "452cfa2c1fe61dab"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

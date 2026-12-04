@@ -1,0 +1,800 @@
+{
+ "easel_artdirection": 1,
+ "revision": 0,
+ "title": "The ghost at the window",
+ "brief_revision": 0,
+ "idiom": "horror_ink",
+ "treatment": {
+  "realism": 0.4,
+  "exaggeration": 0.5,
+  "simplification": 0.65,
+  "stylisation": 0.58
+ },
+ "shape_language": {
+  "primary": "elongated",
+  "secondary": "round",
+  "share": {
+   "primary": 70,
+   "secondary": 20,
+   "accent": 10,
+   "src": "estimated, one family dominating (DATA/speed/rules.json SPD-R40, SPD-R48)"
+  },
+  "balance": "the richer the curves, the more severe the straights next to them (DATA/speed/rules.json SPD-R48)",
+  "pattern": {
+   "pattern": "vertical_lines",
+   "reads": "tension",
+   "src": "DATA/layout/layout_rules.json pattern_mood_map"
+  },
+  "silhouette": "must read as a dark shape at thumbnail size"
+ },
+ "subjects": {
+  "ghost": {
+   "entity": "ghost",
+   "shape": "elongated",
+   "proportions": {
+    "family": "wraith",
+    "max_w_over_h": {
+     "value": 0.224,
+     "range": [
+      0.19,
+      0.33
+     ],
+     "src": "DATA/ink_fx_horror/horror.json manual ghost_proportions_p50",
+     "prov": "measured",
+     "n": 6
+    },
+    "head": "small: do not enlarge",
+    "legs": "merged into one taper, tail narrow"
+   },
+   "eye": {
+    "type": "void_ovals",
+    "y_from_top_over_h": {
+     "value": 0.16,
+     "range": [
+      0.12,
+      0.2
+     ],
+     "src": "DATA/ink_fx_horror/horror.json manual ghost_proportions_p50 glistening_white_ghost eye_y_from_top_over_h",
+     "prov": "measured",
+     "n": 1
+    },
+    "gap_over_w": {
+     "value": 0.12,
+     "range": [
+      0.08,
+      0.18
+     ],
+     "src": "DATA/ink_fx_horror/horror.json manual ghost_proportions_p50 glistening_white_ghost eye_gap_over_w",
+     "prov": "measured",
+     "n": 1
+    },
+    "highlights": "none"
+   },
+   "mouth": {
+    "type": "open oval, dark, no lips",
+    "src": "estimated from examples/ghost and the same horror source"
+   },
+   "jaw": {
+    "shape": "none; the head merges into the shoulders"
+   },
+   "hand": {
+    "treatment": "none or fading stubs"
+   },
+   "hair": {
+    "treatment": "none"
+   }
+  },
+  "candle": {
+   "entity": "candle",
+   "shape": "elongated",
+   "proportions": {
+    "family": "non_figure",
+    "note": "no human proportion family applies"
+   }
+  }
+ },
+ "character_rules": [
+  {
+   "id": "silhouette",
+   "applies": "all",
+   "rule": "the pose must read in silhouette; use negative space, change the angle if unclear",
+   "src": "DATA/manga_big/pose_rules.json silhouette p153"
+  },
+  {
+   "id": "dither",
+   "applies": "all",
+   "rule": "slight, felt departures from accuracy give life; too much is caricature",
+   "src": "DATA/speed/rules.json SPD-R09"
+  },
+  {
+   "id": "ghost_taper",
+   "applies": "spirit",
+   "rule": "the head stays small; legs merge into one taper; width shrinks as the form gets more ghostly",
+   "src": "DATA/ink_fx_horror/horror.json manual ghost_proportions_p50 trend"
+  }
+ ],
+ "line": {
+  "ratio": {
+   "outer": 1.0,
+   "interior": 0.73,
+   "detail": 0.44,
+   "src": "DATA/ink_fx_horror/SUMMARY.md: finished figures"
+  },
+  "outer_permille_of_figure_h": {
+   "value": 3.0,
+   "range": [
+    1.67,
+    3.16
+   ],
+   "src": "DATA/ink_fx_horror/lines.json silhouette_side_and_height summary silhouette_mean_permille_H_full_figures",
+   "prov": "measured",
+   "n": 6
+  },
+  "shadow_side_over_lit": {
+   "value": 1.51,
+   "range": [
+    1.38,
+    1.64
+   ],
+   "src": "DATA/ink_fx_horror/lines.json silhouette_side_and_height summary shadow_over_lit_when_light_rule_applied",
+   "prov": "measured",
+   "n": 2
+  },
+  "near_over_far": {
+   "value": 1.59,
+   "range": [
+    1.0,
+    1.72
+   ],
+   "src": "DATA/ink_fx_horror/lines.json silhouette_side_and_height summary near_over_far 1.72 at full strength",
+   "prov": "measured",
+   "n": 1
+  },
+  "taper_share": {
+   "value": 0.38,
+   "range": [
+    0.3,
+    0.45
+   ],
+   "src": "DATA/ink_fx_horror/SUMMARY.md taper mix 30-45%",
+   "prov": "book"
+  },
+  "uniform_line_forbidden": true,
+  "colour": "the darkest accent of the local colour, not pure black (DATA/color_theory/rules.json dark_accent_lineart_highlight_sky p10)",
+  "hierarchy": [
+   "silhouette",
+   "overlaps",
+   "interior forms",
+   "detail"
+  ],
+  "contour": "broken, lost at the light, picked up again",
+  "src": "DATA/speed/rules.json SPD-R05, SPD-R06",
+  "outline_rule": "the figure's edge is a diffuse band; ink only where it passes in front of something solid"
+ },
+ "edges": {
+  "mix": {
+   "lost": {
+    "value": 0.357,
+    "range": [
+     0.113,
+     0.403
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_lost",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted +0.15 from the master-drawing median for the horror_ink idiom"
+   },
+   "soft": {
+    "value": 0.112,
+    "range": [
+     0.049,
+     0.112
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_soft",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted +0.04 from the master-drawing median for the horror_ink idiom"
+   },
+   "firm": {
+    "value": 0.375,
+    "range": [
+     0.328,
+     0.581
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_firm",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted -0.12 from the master-drawing median for the horror_ink idiom"
+   },
+   "hard": {
+    "value": 0.142,
+    "range": [
+     0.123,
+     0.401
+    ],
+    "src": "DATA/speed/plates_analysis.json aggregates drawing edge_hard",
+    "prov": "estimated",
+    "n": 27,
+    "note": "shifted -0.07 from the master-drawing median for the horror_ink idiom"
+   }
+  },
+  "hard_near_vs_far": {
+   "value": 1.02,
+   "range": [
+    0.446,
+    3.7
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing edge_hard_near_far_ratio; hard edges need not pile up at the focus (DATA/speed/rules.json SPD-R38)",
+   "prov": "measured",
+   "n": 27
+  },
+  "max_single_class": {
+   "value": 0.7,
+   "range": [
+    0.414,
+    0.7
+   ],
+   "src": "speed.py SPEED_CAL edge_mono",
+   "prov": "estimated"
+  },
+  "max_hard_run": {
+   "value": 0.35,
+   "range": [
+    0.0,
+    0.35
+   ],
+   "src": "speed.py SPEED_CAL edge_run",
+   "prov": "estimated"
+  }
+ },
+ "value": {
+  "key": "low",
+  "median_L": {
+   "value": 21.0,
+   "range": [
+    8,
+    34
+   ],
+   "src": "estimated band; only the contrast and dominance limits are calibrated (Speed plates, speed.py)",
+   "prov": "estimated"
+  },
+  "contrast_p5_p95": {
+   "value": 43.0,
+   "range": [
+    34,
+    52
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing raw_range_p5_p95_Lstar p10 33.88 median 52 p90 69.5; band by key estimated",
+   "prov": "estimated",
+   "n": 27
+  },
+  "dominant_family_share": {
+   "value": 0.586,
+   "range": [
+    0.35,
+    0.88
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing dominance (median), limits speed.py SPEED_CAL",
+   "prov": "measured",
+   "n": 27
+  },
+  "value_families": {
+   "value": 3,
+   "range": [
+    3,
+    3
+   ],
+   "src": "DATA/speed/rules.json SPD-R20: light, halftone, shadow",
+   "prov": "book"
+  },
+  "significant_masses": {
+   "value": 5,
+   "range": [
+    3,
+    8
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing sig_masses_ge1.5pct median",
+   "prov": "measured",
+   "n": 27
+  },
+  "black_share": {
+   "value": 0.0,
+   "range": [
+    0.0,
+    0.0277
+   ],
+   "src": "DATA/ink_fx_horror/blacks.json groups horror_book_ghost black_pct median, p90 0.0277",
+   "prov": "measured",
+   "n": 71
+  },
+  "pure_extreme_share_max": {
+   "value": 0.03,
+   "range": [
+    0.0,
+    0.03
+   ],
+   "src": "speed.py SPEED_CAL extreme_area; DATA/speed/rules.json SPD-R42",
+   "prov": "estimated"
+  },
+  "light_dark_rule": "chosen by mood, not by a fixed split (DATA/speed/rules.json SPD-R45)",
+  "contrast_hue_tradeoff": "do not stack strong colour contrast on strong tone contrast in adjacent regions (DATA/speed/rules.json SPD-R43)",
+  "group_rule": "big simple masses; the stronger the contrast, the simpler the masses (DATA/speed/rules.json SPD-R39)",
+  "spot_black": {
+   "rule": "at least one black mass over 1% of the area",
+   "min_mass_share": {
+    "value": 0.01,
+    "range": [
+     0.01,
+     0.01
+    ],
+    "src": "DATA/ink_fx_horror/SUMMARY.md SPOT_BLACKS rule",
+    "prov": "book"
+   },
+   "src": "DATA/ink_fx_horror/SUMMARY.md"
+  }
+ },
+ "colour": {
+  "hue_relation": "complementary",
+  "tone_relation": "contrast_brightness",
+  "harmony": "complex",
+  "harmony_rule": "hues near yellow darker, near blue lighter: stylish or mysterious",
+  "roles": {
+   "base": 70,
+   "subordinate": 25,
+   "accent": 5,
+   "src": "DATA/master_color/harmony.json role_proportions p100"
+  },
+  "loud_voices_max": {
+   "value": 1,
+   "range": [
+    0,
+    3
+   ],
+   "src": "DATA/color_theory/calibration.json loud_count (p90 2, max 3); DATA/color_theory/rules.json voices_rule",
+   "prov": "measured",
+   "n": 28
+  },
+  "main_hue_share": {
+   "value": 0.664,
+   "range": [
+    0.448,
+    0.919
+   ],
+   "src": "DATA/color_theory/calibration.json main_hue_share (median)",
+   "prov": "measured",
+   "n": 28
+  },
+  "saturation": "restrained",
+  "hierarchy": [
+   {
+    "role": "accent",
+    "chroma_max": 46,
+    "note": "the loud voice: small area"
+   },
+   {
+    "role": "subject_local",
+    "chroma_max": 32
+   },
+   {
+    "role": "midground",
+    "chroma_max": 15
+   },
+   {
+    "role": "background",
+    "chroma_max": 8,
+    "note": "quiet: at or under LOUD_C 32"
+   }
+  ],
+  "hierarchy_src": "harmony.py LOUD_C 32, ceilings estimated",
+  "subject_vs_background": "separate: main colour about 70%, contrast about 30% (DATA/master_color/rules.json character_background_separate p92)",
+  "light": {
+   "temperature": "warm",
+   "lit_side": "toward yellow",
+   "shadow_side": "toward blue and violet, opposite the light",
+   "rules": [
+    "value_requires_hue_shift",
+    "opposite_directions",
+    "shadow_not_black"
+   ],
+   "src": "DATA/color_theory/rules.json p10, p13; DATA/master_color/rules.json light_shadow_hue p95"
+  },
+  "hair_recipe": "similar_hue",
+  "hidden_colours": "mix pinks, purples and blues into shadows, never plain darkening",
+  "palette_seeds": [
+   {
+    "kind": "world",
+    "name": "night",
+    "colors": [
+     "#4b314b",
+     "#9db4cf",
+     "#4b4d8a",
+     "#2c65b0",
+     "#decfc6",
+     "#bbb8cb"
+    ],
+    "note": "neutral to cold and dark grayish"
+   },
+   {
+    "kind": "world",
+    "name": "winter",
+    "colors": [
+     "#c1a30a",
+     "#889298",
+     "#fafdff",
+     "#e60012",
+     "#1c6746",
+     "#3759a7"
+    ]
+   },
+   {
+    "kind": "emotion",
+    "name": "fear",
+    "key_rule": "many colours = chaos and irrationality; contrasting colours = conflicted anxiety; terror comes from brightness contrast rather than hue",
+    "base": [
+     "#546b7f",
+     "#605469",
+     "#6a6f56",
+     "#948c63"
+    ],
+    "accent": [
+     "#6895c4",
+     "#454e2c",
+     "#e7c8b0"
+    ]
+   }
+  ],
+  "key_colours": [
+   "cold slate blue",
+   "bone white",
+   "flame orange"
+  ],
+  "avoid": [
+   "green",
+   "any saturated colour other than the flame"
+  ]
+ },
+ "materials": {
+  "used": [
+   "ectoplasm",
+   "flame",
+   "glass",
+   "wax"
+  ],
+  "table": {
+   "ectoplasm": {
+    "steps": 3,
+    "shadow_shift": "toward the background hue: it lets the world through",
+    "highlight": "soft glow, centre lightest",
+    "edge": "diffuse band, 5-8% of height, stipple or blot; no closed outline",
+    "line": "broken or none",
+    "texture": 0.091,
+    "src": "DATA/ink_fx_horror/horror.json manual ghost_proportions_p50"
+   },
+   "flame": {
+    "steps": 2,
+    "shadow_shift": "none: a light source",
+    "highlight": "paler core; a glow must fall on nearby forms",
+    "edge": "firm core, soft glow",
+    "line": "none or warm red",
+    "texture": 0.0,
+    "src": "DATA/master_color/rules.json light_shadow_hue p95; CLAUDE.md lighting placement rule"
+   },
+   "glass": {
+    "steps": 1,
+    "shadow_shift": "shows what is behind it",
+    "highlight": "hard small window shape",
+    "edge": "hard",
+    "line": "lead lines only",
+    "texture": 0.0,
+    "src": "estimated"
+   },
+   "wax": {
+    "steps": 2,
+    "shadow_shift": "warm, glowing near the flame",
+    "highlight": "soft",
+    "edge": "soft",
+    "line": "dark warm, thin",
+    "texture": 0.0,
+    "src": "estimated"
+   }
+  },
+  "library": [
+   "cloth_matte",
+   "cloth_silk",
+   "ectoplasm",
+   "flame",
+   "glass",
+   "hair",
+   "leather",
+   "metal_gold",
+   "metal_polished",
+   "skin",
+   "stone",
+   "wax",
+   "wood",
+   "wrap_grip"
+  ],
+  "note": "any name in `library` can be asked for later: query(ad, 'material', name=...)"
+ },
+ "background": {
+  "detail_vs_subject": {
+   "value": 0.253,
+   "range": [
+    0.02,
+    1.0
+   ],
+   "src": "estimated: DATA/layout/layout_rules.json BG_LOW_DETAIL states the relation, no number",
+   "prov": "estimated"
+  },
+  "texture_density": {
+   "value": 0.101,
+   "range": [
+    0.0,
+    0.5
+   ],
+   "src": "estimated: 'texture only to the main item', DATA/layout/layout_rules.json BLOCK_SHAPES",
+   "prov": "estimated"
+  },
+  "atmospheric": "far things lighter, bluer and softer (DATA/master_color/rules.json atmospheric_perspective p121)",
+  "contrast_vs_subject": {
+   "value": 0.6,
+   "range": [
+    0.3,
+    0.8
+   ],
+   "src": "estimated: background may not outshout the figure, DATA/layout/layout_rules.json FOCAL_AND_FLOW",
+   "prov": "estimated"
+  },
+  "planes": "foreground partly cropped, midground is the stage, background only confirms the place (DATA/layout/layout_rules.json FG_PARTIAL, MIDGROUND_STAGE, BG_LOW_DETAIL)",
+  "rules": [
+   "ELEMENT_NOT_BLOCKING",
+   "TANGENT_GROWTH",
+   "BLOCK_SHAPES",
+   "GROUND_PLANE"
+  ],
+  "simplify": "group windows, leaves and bricks into shapes; no individual repeats outside the focus"
+ },
+ "focal": {
+  "targets": [
+   "ghost.eyes",
+   "candle.flame"
+  ],
+  "contrast_percentile_min": {
+   "value": 0.95,
+   "range": [
+    0.535,
+    1.0
+   ],
+   "src": "DATA/composition/measurements.json focal_contrast eyes rows (median of 8)",
+   "prov": "measured",
+   "n": 8
+  },
+  "placement": "off-centre, upper part, near but not on thirds or phi lines (DATA/speed/rules.json SPD-R53)",
+  "thirds_distance": {
+   "value": 0.143,
+   "range": [
+    0.05,
+    0.224
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing focal_d_thirds_point",
+   "prov": "measured",
+   "n": 27
+  },
+  "detail_budget": {
+   "focal": 1.0,
+   "secondary": 0.49,
+   "periphery": 0.09,
+   "src": "estimated: DATA/speed/rules.json SPD-R02, SPD-R08, relative detail"
+  },
+  "omit": [
+   "pores and skin texture",
+   "individual hair strands inside a mass",
+   "stitching outside the focus",
+   "fingernails away from the focus",
+   "fold lines that do not explain the form",
+   "second-order background forms",
+   "clothing detail",
+   "anything that closes the outline",
+   "eyelashes beyond the upper lid mass"
+  ],
+  "keep_always": [
+   "everything listed as a required detail in the brief"
+  ],
+  "counter_accent": "a small secondary accent elsewhere is allowed; hard edges need not pile up at the focus (DATA/speed/rules.json SPD-R38)",
+  "goal_resolution": {
+   "conflict": [
+    "detail",
+    "readability"
+   ],
+   "winner": "readability",
+   "loser": "detail",
+   "weights": {
+    "detail": 0.1111,
+    "readability": 0.3333
+   },
+   "how": "declared weights"
+  }
+ },
+ "staging": {
+  "shot": "LS",
+  "framing": {
+   "crown_y": {
+    "value": 0.2,
+    "range": [
+     0.2,
+     0.2
+    ],
+    "src": "DATA/camera/shot_types.json LS",
+    "prov": "estimated"
+   },
+   "feet_y": {
+    "value": 0.88,
+    "range": [
+     0.88,
+     0.88
+    ],
+    "src": "DATA/camera/shot_types.json LS",
+    "prov": "measured",
+    "n": 3
+   }
+  },
+  "angle": "eye_level",
+  "angle_reads": "neutral, stable",
+  "viewpoint": "frontal",
+  "horizon_y": {
+   "value": 0.591,
+   "range": [
+    0.591,
+    0.591
+   ],
+   "src": "DATA/camera/shot_types.json angles eye_level; DATA/layout/layout_rules.json horizon_fractions normal",
+   "prov": "measured",
+   "n": 1
+  },
+  "line_pattern": {
+   "pattern": "vertical_lines",
+   "reads": "tension",
+   "src": "DATA/layout/layout_rules.json pattern_mood_map"
+  },
+  "rules": [
+   "HL_NOT_CENTRE",
+   "CHARACTER_FIRST_LAYOUT",
+   "FOCAL_AND_FLOW"
+  ],
+  "lead_room": "more room in front of the face than behind it (DATA/camera/shot_types.json lead_room_measurements)",
+  "note": "avoid the dead centre; lower the horizon on purpose (DATA/layout/layout_rules.json HL_NOT_CENTRE)"
+ },
+ "references": [],
+ "locked": {},
+ "decisions": [
+  {
+   "at": "shape_language.primary",
+   "value": "elongated",
+   "because": [
+    "kind: spirit"
+   ],
+   "src": "DATA/manga_big/eyes_expressions.json book_eye_types; DATA/layout/layout_rules.json pattern_mood_map"
+  },
+  {
+   "at": "subjects.ghost.proportions.family",
+   "value": "wraith",
+   "because": [
+    "kind: spirit"
+   ],
+   "src": "DATA/ink_fx_horror/horror.json manual ghost_proportions_p50"
+  },
+  {
+   "at": "subjects.candle.proportions.family",
+   "value": "non_figure",
+   "because": [
+    "kind: object"
+   ],
+   "src": "no research applies"
+  },
+  {
+   "at": "line.ratio",
+   "value": "1.0:0.73:0.44",
+   "because": [
+    "idiom horror_ink"
+   ],
+   "src": "DATA/ink_fx_horror/SUMMARY.md: finished figures"
+  },
+  {
+   "at": "edges.mix",
+   "value": {
+    "lost": 0.357,
+    "soft": 0.112,
+    "firm": 0.375,
+    "hard": 0.142
+   },
+   "because": [
+    "idiom horror_ink",
+    "weather fog"
+   ],
+   "src": "DATA/speed/plates_analysis.json aggregates drawing"
+  },
+  {
+   "at": "value.key",
+   "value": "low",
+   "because": [
+    "time night",
+    "mood fear -1",
+    "horror -1",
+    "fog compresses contrast"
+   ],
+   "src": "see value.median_L"
+  },
+  {
+   "at": "colour.relations",
+   "value": "complementary/contrast_brightness/complex",
+   "because": [
+    "mood fear"
+   ],
+   "src": "DATA/master_color/harmony.json; DATA/master_color/emotion_palettes.json"
+  },
+  {
+   "at": "colour.roles",
+   "value": "70/25/5",
+   "because": [
+    "saturation restrained",
+    "idiom horror_ink"
+   ],
+   "src": "DATA/master_color/harmony.json role_proportions p100"
+  },
+  {
+   "at": "materials",
+   "value": [
+    "ectoplasm",
+    "flame",
+    "glass",
+    "wax"
+   ],
+   "because": [
+    "words in the brief: ectoplasm, flame, glass, wax",
+    "realism 0.4"
+   ],
+   "src": "DATA/weapons/weapon_parts.json material_rendering_rules"
+  },
+  {
+   "at": "background.detail_vs_subject",
+   "value": 0.253,
+   "because": [
+    "shot LS",
+    "simplification 0.65",
+    "readability outweighs detail",
+    "fog hides detail"
+   ],
+   "src": "DATA/layout/layout_rules.json BG_LOW_DETAIL"
+  },
+  {
+   "at": "focal.targets",
+   "value": [
+    "ghost.eyes",
+    "candle.flame"
+   ],
+   "because": [
+    "ghost: focal given",
+    "candle: focal given"
+   ],
+   "src": "DATA/composition/measurements.json focal_contrast"
+  },
+  {
+   "at": "focal.goal_resolution",
+   "value": "readability",
+   "because": [
+    "declared weights",
+    "{'detail': 0.1111, 'readability': 0.3333}"
+   ],
+   "src": "brief goals"
+  },
+  {
+   "at": "staging.line_pattern",
+   "value": "vertical_lines",
+   "because": [
+    "mood fear",
+    "still"
+   ],
+   "src": "DATA/layout/layout_rules.json pattern_mood_map"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+{"op":"palette","colors":{"bg1":"#59628c","bg2":"#b9c2e6","floor":"#3d4366"}}
+{"op":"layer","name":"bg","kind":"vector"}
+{"op":"layer_move","name":"bg","bottom":true}
+{"op":"shape","layer":"bg","id":"bg_rect","shape":{"type":"rect","xywh":[0,0,320,420]},"fill":"bg1","line":null,"ink":false}
+{"op":"glow","layer":"bg","id":"bg_glow","at":[150,190],"r":200,"color":"bg2","opacity":0.75,"rings":48,"squash":1.15}
+{"op":"glow","layer":"bg","id":"floor_shadow","at":[178,398],"r":110,"color":"floor","opacity":0.7,"rings":24,"squash":0.12}

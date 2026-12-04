@@ -1,0 +1,728 @@
+{
+ "id": "drills",
+ "kind": "drills",
+ "source_spec": "DATA/speed/exercises.json (Speed 1913, own words)",
+ "data": {
+  "conventions": {
+   "PY": "<TOOLS_DIR>/.venv/bin/python",
+   "E": "$PY <TOOLS_DIR>/easel/easel.py",
+   "M": "$PY <TOOLS_DIR>/measure/measure.py",
+   "units": "H = subject height; L* = CIE lightness; shares are fractions of the subject or picture area",
+   "plate_reference": "numbers measured from the plates in plates_analysis.json (see SUMMARY.md); targets without that field are estimates",
+   "status": "easel ops named here that do not exist yet (look walkback, look negative, LIGHT_TOUCHES_DARK, HATCH_UNITY, SCHEME_DRIFT, OP_NOISE, echo, vary) are proposals from NOTES_speed_fundamentals.md; run those steps with existing views (look squint, look diff, look sheet) until they land"
+  },
+  "exercises": [
+   {
+    "id": "SPD-EX-01",
+    "name": "Flat copy through the thread grid",
+    "speed_source": "ch VIII p84-86, Diagram III",
+    "purpose": "See the subject as a flat picture and use the grid squares as the measuring unit.",
+    "steps": [
+     "Pick a reference PNG (bible turnaround, prop photo, room painting crop).",
+     "$M grid REF --step <1/8 of the subject height> --out scratch/grid.png; Read it. This is Speed's cotton-thread frame; one eye = one fixed view.",
+     "Before drawing, write the grid cell of 8-12 salient points (crown, chin, shoulder tips, elbows, hands, knees, feet, prop corners).",
+     "$E new NAME --w W --h H; add a never-exported guide grid with the same cell count.",
+     "Place the salient points as dots on the guide layer, cell by cell, then join them with block-in strokes (SPD-EX-03).",
+     "$M mark both images with the same point names; $M compare MINE.json --template REF.json --align similarity."
+    ],
+    "scoring": {
+     "metric": "median landmark error in subject-height units (measure compare)",
+     "pass": "<= 0.02 H",
+     "warn": "0.02-0.04 H",
+     "fail": "> 0.04 H",
+     "secondary": "guess sheet: share of points whose pre-drawing cell guess was right (track over runs)"
+    },
+    "reference_plates": [
+     "diagram_III"
+    ]
+   },
+   {
+    "id": "SPD-EX-02",
+    "name": "Plumb, level and the half point",
+    "speed_source": "ch VIII p85-89, Diagram IV Fig Z, Plate XVIII",
+    "purpose": "Fix salient points by vertical and horizontal distances only, against a chosen unit; find where the half falls.",
+    "steps": [
+     "Choose one anchor point and one unit (a distance that does not change, e.g. head height or subject height).",
+     "Drop a plumb line and a level through the anchor ($M lines REF --orient v,h --out scratch/pl.png).",
+     "Write each salient point as (dx, dy) in units, measuring only horizontal and vertical distances, never slanted ones.",
+     "Write where the half of the total height falls and which landmark sits there (Plate XVIII: the half is at a landmark of the body).",
+     "Draw only the points, then check them with measure ratios against the reference."
+    ],
+    "scoring": {
+     "metric": "error of the half-point landmark and of each (dx,dy) in units",
+     "pass": "half-point within 0.02 H; 80% of points within 0.03 units",
+     "plate_reference": "standing figures in Plates XXII and XLV: pubis at 0.53 of crown-to-sole height (n=4 figures, 0.530-0.535)"
+    },
+    "reference_plates": [
+     "diagram_IV",
+     "plate_XVIII",
+     "plate_XXII",
+     "plate_XLV"
+    ]
+   },
+   {
+    "id": "SPD-EX-03",
+    "name": "Straight-line block-in, then kick the scaffold away",
+    "speed_source": "ch VIII p89-92, Diagram IV Fig X",
+    "purpose": "Hang an irregular shape on a few straight lines like a surveyor, then draw the real contour without keeping the flats.",
+    "steps": [
+     "Trace the reference silhouette's convex-ish outline with 8-14 straight segments on a guide layer (Douglas-Peucker; note each segment's length and angle).",
+     "Draw the real contour on the ink layer over the scaffold.",
+     "Hide the guide layer; $E look NAME sheet; Read it."
+    ],
+    "scoring": {
+     "metric": "silhouette IoU vs reference after the block-in (target >= 0.85 before any detail); share of the final contour lying within 0.5 unit of the scaffold",
+     "pass": "IoU >= 0.85 and scaffold-hugging share <= 0.30 (otherwise the curves were cut into flats)"
+    },
+    "reference_plates": [
+     "diagram_IV"
+    ]
+   },
+   {
+    "id": "SPD-EX-04",
+    "name": "Curves by chord, inflection and farthest point",
+    "speed_source": "ch VIII p89-91, Diagram IV Fig Y",
+    "purpose": "Get curves right by measuring their chord, inflection points, depth (sagitta) and where the depth peaks.",
+    "steps": [
+     "For each major curve of the reference: mark both ends and every inflection point; draw the chords.",
+     "For each chord measure the sagitta (max distance of the curve from the chord) as a fraction of the chord, and the position of that maximum along the chord (0..1).",
+     "Draw the curve from those three numbers; repeat the measurement on the drawing."
+    ],
+    "scoring": {
+     "metric": "per curve |sagitta ratio error| and |peak position error|",
+     "pass": "sagitta within 0.03 of chord length and peak position within 0.08",
+     "note": "Speed's best curves keep curvature changing (egg, not circle): CURVE_CIRCULAR must stay clean"
+    },
+    "reference_plates": [
+     "diagram_IV",
+     "diagram_VII"
+    ]
+   },
+   {
+    "id": "SPD-EX-05",
+    "name": "Background-shape drawing for foreshortening",
+    "speed_source": "ch VIII p92-93",
+    "purpose": "Draw the negative space around a foreshortened limb or prop instead of the object.",
+    "steps": [
+     "Crop the reference to the subject bbox + 10%; invert the subject mask (the background shape).",
+     "Draw the background shape as flat fills on a draft layer; the object appears as the hole.",
+     "Compare masks."
+    ],
+    "scoring": {
+     "metric": "IoU of negative-space masks",
+     "pass": ">= 0.85"
+    }
+   },
+   {
+    "id": "SPD-EX-06",
+    "name": "Both sides together, contours from overlaps",
+    "speed_source": "ch VIII p93, Plate XII",
+    "purpose": "Draw the two boundaries of a form in one pass and build contours from overlapping forms.",
+    "steps": [
+     "For a limb, place both contour strokes in one op (left and right edges at matched stations).",
+     "Where one form passes behind another, end the hidden contour at a T-junction rather than closing it.",
+     "Check variety in symmetry with SPD-EX-18."
+    ],
+    "scoring": {
+     "metric": "T-junction count at overlaps vs closed outlines; convex/concave oppositions per side",
+     "pass": ">= 1 opposition per 3 head-units of limb length"
+    },
+    "reference_plates": [
+     "plate_XII",
+     "diagram_IX"
+    ]
+   },
+   {
+    "id": "SPD-EX-07",
+    "name": "Squareness hunt",
+    "speed_source": "ch VIII p81-83, Diagram II, Plate XVI",
+    "purpose": "Find the flats hidden in rounded forms; they give strength.",
+    "steps": [
+     "On a reference contour, mark spans whose curvature is below a small threshold (near straight) longer than 4% of the subject height.",
+     "Draw the subject giving each found flat as a near-straight span.",
+     "Run check: CURVE_CIRCULAR must be clean."
+    ],
+    "scoring": {
+     "metric": "share of contour length that is near-straight (STRAIGHT_CURVE_MIX)",
+     "pass": "organic figures 8-60%; zero CURVE_CIRCULAR spans",
+     "plate_reference": "Diagram II marks about a dozen flats on one back"
+    },
+    "reference_plates": [
+     "diagram_II",
+     "plate_XVI"
+    ]
+   },
+   {
+    "id": "SPD-EX-08",
+    "name": "Cone light and shade",
+    "speed_source": "ch VIII p94-100, Diagram V",
+    "purpose": "Place light, halftone, core shadow, reflected light and cast shadow correctly on a simple form.",
+    "steps": [
+     "Draw a cone or cylinder with plan op focal and a light direction.",
+     "shade with core: true; add a spec highlight inside the light side; add a cast shadow.",
+     "check; look value."
+    ],
+    "scoring": {
+     "metric": "HIGHLIGHT_EDGE, SHADOW_MUD absent; halftone within 10-15 L* of the light; biggest step at the terminator (>= 20 L*); cast shadow not lighter than the core by > 8 L*",
+     "pass": "all four"
+    },
+    "reference_plates": [
+     "diagram_V"
+    ]
+   },
+   {
+    "id": "SPD-EX-09",
+    "name": "Direction of shading lines",
+    "speed_source": "ch VIII p100-102, Plates XVII, XIX, XX",
+    "purpose": "Same form hatched across (soft), around (full/foreshortened), along (hard), crossed (atmosphere); then one house direction.",
+    "steps": [
+     "Make four branches of one simple form; hatch each with one intent.",
+     "Make a fifth with all hatching at one house angle except where a strong form demands.",
+     "look sheet; Read side by side."
+    ],
+    "scoring": {
+     "metric": "HATCH_UNITY: share of untagged hatch strokes within +-15 deg of the house angle",
+     "pass": ">= 0.70 in the fifth branch; four intent branches read differently in look squint"
+    },
+    "reference_plates": [
+     "plate_XVII",
+     "plate_XIX",
+     "plate_XX"
+    ]
+   },
+   {
+    "id": "SPD-EX-10",
+    "name": "Hair in line",
+    "speed_source": "ch VIII p102-103, Plate XXI",
+    "purpose": "Swinging lines in the lights, a mystery of parallel lines in the darks, line thickness varying along each swing.",
+    "steps": [
+     "Block the hair as 2-3 masses first.",
+     "In the light mass draw few long swinging strokes with tapered width; in the dark mass parallel strokes.",
+     "check LINE_RUN_MONO and look masses."
+    ],
+    "scoring": {
+     "metric": "line width CV along each hair stroke; masses count in look masses",
+     "pass": "width CV >= 0.08 per stroke; hair reads as <= 3 masses"
+    },
+    "reference_plates": [
+     "plate_XXI"
+    ]
+   },
+   {
+    "id": "SPD-EX-11",
+    "name": "Eye checklist",
+    "speed_source": "ch VIII p104-108, Diagram VI",
+    "purpose": "Draw eyes with the points Speed lists: the eyeball is a sphere under the lids, the lids have thickness, the upper lid casts shadow, the eye is in perspective.",
+    "steps": [
+     "Draw one eye front, three-quarter and profile.",
+     "Check each against the checklist: lid thickness drawn, upper lid shadow on the ball, iris clipped by the upper lid, perspective narrowing in 3/4 and profile."
+    ],
+    "scoring": {
+     "metric": "checklist items present (4)",
+     "pass": "4/4 in all three views"
+    },
+    "reference_plates": [
+     "diagram_VI"
+    ]
+   },
+   {
+    "id": "SPD-EX-12",
+    "name": "Brush mass drawing from a relief cast",
+    "speed_source": "ch IX p110-112, Plates XXIII-XXIV",
+    "purpose": "Speed's own exercise: masses blocked in, halftone over all, lights with one value, shadows with one value, correct from a distance.",
+    "steps": [
+     "plan: values light/half/dark, focal; ground equal to the halftone.",
+     "Block in the shapes of light and shadow masses with straight lines on a guide layer (proportion only, no expression).",
+     "mass {tone: half, from: silhouette} over the whole subject.",
+     "mass {tone: light}: paint the lights with ONE value, noting where they meet the halftone sharply and where softly.",
+     "mass {tone: dark}: the shadows with ONE value, same edge noting.",
+     "edges: set lost/soft/firm/hard spans as observed.",
+     "Walk back: look squint at 1/4 and 1/8 size next to the reference; correct.",
+     "Limit: 20 ops, one sitting."
+    ],
+    "scoring": {
+     "metric": "look masses 3-group map IoU vs the reference; VALUE_MASSES; edge class shares vs reference",
+     "pass": "mass IoU >= 0.75; significant masses 4-7; dominance 0.48-0.62; edge class shares each within 0.10 of the reference",
+     "plate_reference": "Plates XXIII-XXIV stages measured: 4-7 significant masses, dominance 0.48-0.62, hard edges rise from 0.31-0.35 (block-in) to 0.42-0.43 (finished)"
+    },
+    "reference_plates": [
+     "plate_XXIII_1",
+     "plate_XXIII_2",
+     "plate_XXIV_3",
+     "plate_XXIV_4"
+    ]
+   },
+   {
+    "id": "SPD-EX-13",
+    "name": "Monochrome head in four stages",
+    "speed_source": "ch IX p120-125, Plates XXVI-XXIX and Plate I",
+    "purpose": "The same procedure from life: charcoal block-out, middle tone scumbled over, lights painted in, shadows added, completed.",
+    "steps": [
+     "Stage 1: guide block-out of the masses (Plate XXVI).",
+     "Stage 2: mass half over all, lights into it (Plate XXVII).",
+     "Stage 3: shadows (Plate XXVIII).",
+     "Stage 4: finish only by varying paint inside masses, not new values (Plate XXIX).",
+     "Keep each stage as a branch; look diff between stages."
+    ],
+    "scoring": {
+     "metric": "per stage: significant masses, dominance, edge shares; SCHEME_DRIFT between stage 2 and 4",
+     "pass": "stage 4 masses within +-2 of stage 2; mass-map IoU stage 2 vs 4 >= 0.75; hard-edge share rises by 0.05-0.15 from stage 1 to 4",
+     "plate_reference": "Plate I stages: masses 7/4/8/5, hard share 0.31/0.35/0.33/0.39; Plates XXVI-XXIX: dominance 0.72/0.72/0.51/0.62, hard 0.32/0.38/0.41/0.40"
+    },
+    "reference_plates": [
+     "plate_I_1",
+     "plate_I_2",
+     "plate_I_3",
+     "plate_I_4",
+     "plate_XXVI",
+     "plate_XXVII",
+     "plate_XXVIII",
+     "plate_XXIX"
+    ]
+   },
+   {
+    "id": "SPD-EX-14",
+    "name": "One-stroke planes",
+    "speed_source": "ch IX p113-117, Plate XXV",
+    "purpose": "Model a form in planes of tone, each placed with one stroke whose gradation comes from the loaded brush.",
+    "steps": [
+     "Model a head or a fold with flat plane fills only (largest planes first, then smaller).",
+     "Fuse a few edges with the edges op; no smooth gradients.",
+     "Count ops and edits per plane."
+    ],
+    "scoring": {
+     "metric": "ops per plane; SPHERE_SHADING absent; OP_NOISE (tiny edits) count",
+     "pass": "<= 1.5 ops per plane, no SPHERE_SHADING, OP_NOISE 0"
+    },
+    "reference_plates": [
+     "plate_XXV"
+    ]
+   },
+   {
+    "id": "SPD-EX-15",
+    "name": "Toned paper: paper as the halftone",
+    "speed_source": "ch IX p124-125, ch XX p281, Plates VIII, LIV",
+    "purpose": "Black and white chalk on mid-tone paper: lights and darks never touch; the paper is a buffer.",
+    "steps": [
+     "Background = halftone (mass paper: half).",
+     "Draw darks, then lights; keep a strip of paper between them.",
+     "Measure shared light/dark boundary length."
+    ],
+    "scoring": {
+     "metric": "LIGHT_TOUCHES_DARK: light/dark shared boundary as share of either perimeter",
+     "pass": "<= 10%",
+     "plate_reference": "Plate LIV 6 masses, largest group (dark) 0.47; Plate VIII 7 masses, mid group dominant 0.54"
+    },
+    "reference_plates": [
+     "plate_VIII",
+     "plate_LIV"
+    ]
+   },
+   {
+    "id": "SPD-EX-16",
+    "name": "Line and mass studied separately",
+    "speed_source": "ch VII p80-83",
+    "purpose": "Bare outline studies and tone-mass studies criticised for values only, kept apart until both are sound.",
+    "steps": [
+     "Branch A: outline only (no shading). Score proportion and line weight variety.",
+     "Branch B: masses only (no lines). Score values only.",
+     "Merge only after both pass."
+    ],
+    "scoring": {
+     "metric": "A: PROPORTION_POINTS + LINE_UNIFORM absent; B: mass IoU and VALUE_MASSES",
+     "pass": "both branches pass before merging"
+    }
+   },
+   {
+    "id": "SPD-EX-17",
+    "name": "Seeing aids: half-closed eyes, black glass, walk back, upside down",
+    "speed_source": "ch III p47 (upside down), ch IX p112, p120-121; ch XIV p202-205",
+    "purpose": "Look at the work in ways that remove detail and touch associations before calling it done.",
+    "steps": [
+     "$E look NAME squint (half-closed eyes); $E look NAME masses (black glass); look walkback at 1/4 and 1/8 (step back); look flip and a 180-degree rotation (the Japanese 'between the legs' view).",
+     "Compare each view with the same view of the reference (glass to glass, never glass to direct view).",
+     "Write one thing each view shows that the full view did not."
+    ],
+    "scoring": {
+     "metric": "number of new findings written; mass IoU at 1/8 size",
+     "pass": ">= 1 finding per view or an explicit 'none'; mass IoU at 1/8 >= 0.75 with a reference"
+    }
+   },
+   {
+    "id": "SPD-EX-18",
+    "name": "Variety in symmetry",
+    "speed_source": "ch XI p140-142, Diagrams VIII-IX",
+    "purpose": "Opposite contours of a limb oppose hollows to fullnesses; never mirror them.",
+    "steps": [
+     "Draw an arm and a leg.",
+     "At matched stations on the two contours compute the curvature sign.",
+     "Fix any span where both sides bulge (sausage) or both hollow."
+    ],
+    "scoring": {
+     "metric": "oppositions per side per head-unit; SYMMETRY_DEAD flip IoU",
+     "pass": ">= 1 opposition per 3 head-units; flip IoU <= 0.97 for organic subjects"
+    },
+    "reference_plates": [
+     "diagram_VIII",
+     "diagram_IX"
+    ]
+   },
+   {
+    "id": "SPD-EX-19",
+    "name": "Egg not circle",
+    "speed_source": "ch XI p137-139, Diagram VII",
+    "purpose": "Replace compass arcs with curves whose curvature changes (egg, conic).",
+    "steps": [
+     "Draw a set of 6 rounded forms (stones, fruit, heads) with arc bias 0.35 / flat 0.15.",
+     "check CURVE_CIRCULAR."
+    ],
+    "scoring": {
+     "metric": "CURVE_CIRCULAR spans",
+     "pass": "0 untagged spans"
+    },
+    "reference_plates": [
+     "diagram_VII"
+    ]
+   },
+   {
+    "id": "SPD-EX-20",
+    "name": "Mood from line families",
+    "speed_source": "ch XII p148-171, Diagrams X-XIV, Plates XXXIII-XLI",
+    "purpose": "Draw one simple scene (horizon, post, sun) as calm, exalted, energetic and horrific by changing only line families and value contrast.",
+    "steps": [
+     "Calm: long horizontals (Diagram X A). Exalted: verticals and rising flame lines (Diagram XI D, Plates XL-XLI). Energy: increasing curvature (Diagram XIV). Horror/drama: right angles and jagged clashes (Plates XXXV, XXXII).",
+     "look rhythm for each; record edge-orientation shares."
+    ],
+    "scoring": {
+     "metric": "orientation shares (h, v, diag) and curvature histogram per version",
+     "pass": "calm h-share >= 0.45; exalted v-share >= 0.40 with rising diagonals; energy diag+curve share >= 0.6; versions pairwise distinguishable",
+     "plate_reference": "Diagram X (calm horizontals) h-share 0.71; Diagram XI (verticals) v-share 0.55; Diagram XIV curves 0.67-0.79 mostly horizontal-swinging; Love and Death skeleton (XIII) v 0.39 / diag 0.43; master pictures overall median h 0.18, v 0.24-0.27, diag ~0.55"
+    },
+    "reference_plates": [
+     "diagram_X",
+     "diagram_XI",
+     "diagram_XII",
+     "diagram_XIV_1",
+     "diagram_XIV_2",
+     "plate_XL",
+     "plate_XLI"
+    ]
+   },
+   {
+    "id": "SPD-EX-21",
+    "name": "The line-harmony game",
+    "speed_source": "ch XII p171-176, Diagrams XVIII-XIX",
+    "purpose": "Bring 3-4 random lines into harmony: pick a dominant line, add lines in sympathy (radiating or parallel), cover harsh crossings with masses.",
+    "steps": [
+     "Seed 3-4 random strokes in a panel.",
+     "Choose the dominant line; add 3-6 sympathetic lines (radiating from a point off-canvas or parallel echoes).",
+     "Cover every right-angle crossing outside the focal point with a mass.",
+     "Repeat with another dominant line from the same seed."
+    ],
+    "scoring": {
+     "metric": "RHYTHM_CONTINUITY hand-off share; CROSS_HARSH count",
+     "pass": "hand-off up by >= 0.10 from the seed; CROSS_HARSH 0 outside the focal"
+    },
+    "reference_plates": [
+     "diagram_XVIII",
+     "diagram_XIX"
+    ]
+   },
+   {
+    "id": "SPD-EX-22",
+    "name": "Master line skeleton",
+    "speed_source": "ch XII p158-178, Diagrams XIII, XV, XVI, XVII, XX",
+    "purpose": "Extract the abstract line skeleton of a master composition the way Speed did, then design one for a room.",
+    "steps": [
+     "Pick a plate (XXXV, XXXVII, XXXVIII, XXXIX, XLII).",
+     "Draw its main lines (<= 25 strokes) over it on a guide layer.",
+     "Compare with Speed's diagram for that plate (pdf pages in index.json).",
+     "Design a skeleton for a game room before painting it."
+    ],
+    "scoring": {
+     "metric": "orientation-share distance to Speed's diagram; number of major lines",
+     "pass": "orientation shares within 0.10 of Speed's skeleton; 8-25 major lines"
+    },
+    "reference_plates": [
+     "diagram_XIII",
+     "diagram_XV",
+     "diagram_XVI",
+     "diagram_XVII",
+     "diagram_XX"
+    ]
+   },
+   {
+    "id": "SPD-EX-23",
+    "name": "Sympathetic lines that frame a feature",
+    "speed_source": "ch XII p176-182, Diagrams XX-XXII, Plate XLII",
+    "purpose": "Echo a feature with longer lines (mirror circle and necklace echoing the face; hair up sharpening a profile, hair low fattening it).",
+    "steps": [
+     "Draw a head twice: hair up (upward flow) and hair low (full curves).",
+     "Add one echo line around the focal feature (echo op idea)."
+    ],
+    "scoring": {
+     "metric": "orientation/curvature of hair lines near the profile; reader test in look sheet",
+     "pass": "version A rising lines share > version B; the echo line's curvature sign matches the feature it frames"
+    },
+    "reference_plates": [
+     "diagram_XXI",
+     "diagram_XXII",
+     "diagram_XX"
+    ]
+   },
+   {
+    "id": "SPD-EX-24",
+    "name": "Pet-forms drill",
+    "speed_source": "ch XIII p185-186, Diagram XXIII",
+    "purpose": "Draw 12 clouds or 8 trees from imagination; count the forms you keep repeating; then vary from nature.",
+    "steps": [
+     "Draw the set from imagination only.",
+     "check REPEAT (near-identical share, spacing CV, size CV).",
+     "Redraw with 3-4 variants taken from references and grouped spacing."
+    ],
+    "scoring": {
+     "metric": "REPEAT near-identical share; distinct shape clusters",
+     "pass": "near-identical <= 0.30; >= 3 clusters; spacing CV between 0.10 and 0.9"
+    },
+    "reference_plates": [
+     "diagram_XXIII"
+    ]
+   },
+   {
+    "id": "SPD-EX-25",
+    "name": "Mass rhythm design",
+    "speed_source": "ch XIV p200-216, Diagrams XXIV-XXVI, Plates XLV-XLVII",
+    "purpose": "Design a picture as a few flat light and dark masses that flow (Corot, Turner, Correggio's lit mass on dark).",
+    "steps": [
+     "thumb at 64-96 px: 3 values, masses only.",
+     "Choose the scheme: two-mass (lit mass on dark) or middle range.",
+     "Paint; compare the finished look masses with the thumb."
+    ],
+    "scoring": {
+     "metric": "significant masses; dominance; SCHEME_DRIFT IoU thumb vs final",
+     "pass": "two-mass scheme: dark dominance 0.50-0.65 with one lit mass; masses 4-7; drift IoU >= 0.75",
+     "plate_reference": "Correggio XLV: 5 masses, dark dominance 0.54; Olympia XLVI: 7 masses, 0.43; Corot Diagram XXVI 4 masses, dark 0.51"
+    },
+    "reference_plates": [
+     "diagram_XXIV",
+     "diagram_XXV",
+     "diagram_XXVI",
+     "plate_XLV",
+     "plate_XLVI",
+     "plate_XLVII"
+    ]
+   },
+   {
+    "id": "SPD-EX-26",
+    "name": "Interest balances mass",
+    "speed_source": "ch XV p224-225, Diagram XXVII",
+    "purpose": "Balance a heavy mass on one side with a small point of interest (a figure) on the other.",
+    "steps": [
+     "Draw a landscape with a big tree mass on one third.",
+     "look weight: note the offset.",
+     "Add one small figure (< 0.5% area) on the far side, tagged as interest; look weight again."
+    ],
+    "scoring": {
+     "metric": "weight-centroid offset with and without the interest weight",
+     "pass": "mass-only offset 0.12-0.20 (as Speed's panels: 0.16-0.18); with the figure weighted the offset <= 0.05",
+     "plate_reference": "Diagram XXVII: tree mass 38% of area at x 0.28; figure ~0.08% at x 0.73: interest weight about 0.37 of total (~470x its own area) to balance"
+    },
+    "reference_plates": [
+     "diagram_XXVII_A",
+     "diagram_XXVII_B"
+    ]
+   },
+   {
+    "id": "SPD-EX-27",
+    "name": "Proportion drill",
+    "speed_source": "ch XVI p227-235, Diagram XXVIII, Appendix",
+    "purpose": "Horizon, posts and spots placed at halves/thirds/quarters (dead) and then varied (alive).",
+    "steps": [
+     "Panel A: horizon 0.5, post 0.5, two symmetric spots. B: thirds. C: quarters. G: six equidistant posts.",
+     "Panels D-F, H-I: same elements, varied.",
+     "check DIVISION_EQUAL and REPEAT on each."
+    ],
+    "scoring": {
+     "metric": "DIVISION_EQUAL and REPEAT spacing CV per panel",
+     "pass": "A, B, C, G warn; D-F, H-I clean",
+     "plate_reference": "Speed's D: horizon 0.541, post 0.655 (only 0.012 from 2/3: accepted as alive); E: horizon 0.706, posts 0.227/0.696; F: horizon 0.806, posts 0.183/0.629/0.753; G spacing CV ~0"
+    },
+    "reference_plates": [
+     "diagram_XXVIII_1",
+     "diagram_XXVIII_2",
+     "diagram_XXVIII_3",
+     "appendix_phi"
+    ]
+   },
+   {
+    "id": "SPD-EX-28",
+    "name": "Daily memory drawing, graded (Lecoq de Boisbaudran)",
+    "speed_source": "ch XVIII p256-262",
+    "purpose": "Memorise in the terms of the medium (main lines, proportions, the 3 masses, lost edges), then draw without looking.",
+    "steps": [
+     "Level 1: one contour (a nose, a key). Level 2: a prop. Level 3: a figure silhouette. Level 4: a full room.",
+     "Read the reference once; write a description in medium terms: main lines with angles, the half point, 3 masses with shapes and shares, where edges are lost.",
+     "Close the reference; draw from the description only.",
+     "critique --ref; record IoU, landmark error, mass IoU; also record what the description missed.",
+     "Move up a level after 3 passing runs."
+    ],
+    "scoring": {
+     "metric": "silhouette IoU, landmark error, mass IoU",
+     "pass": "level 1-2: IoU >= 0.80; level 3: IoU >= 0.75 and landmarks within 0.04 H; level 4: mass IoU >= 0.65"
+    }
+   },
+   {
+    "id": "SPD-EX-29",
+    "name": "Rapid first sketch, then work to the scheme",
+    "speed_source": "ch XVIII p262-263",
+    "purpose": "Capture the main masses and lines while fresh; keep the finished work true to that scheme.",
+    "steps": [
+     "thumb branch in <= 12 ops (masses + 3-5 main lines).",
+     "Finish on main.",
+     "look diff thumb vs final masses."
+    ],
+    "scoring": {
+     "metric": "SCHEME_DRIFT (mass-map IoU) and major-line orientation correlation",
+     "pass": "IoU >= 0.75 and orientation histogram correlation >= 0.8"
+    }
+   },
+   {
+    "id": "SPD-EX-30",
+    "name": "Procedure: see it first, first strokes, back to the last right stage",
+    "speed_source": "ch XIX p265-268",
+    "purpose": "Plan before touching; judge the first strokes; on a wrong road go back rather than patch.",
+    "steps": [
+     "Write the plan op (intent, mood, focal, values, scheme, line family, divisions).",
+     "Place the 5-10 biggest lines/swings first; Read look sheet; if feeble, new branch from op 0.",
+     "When a check finds mass/proportion failure, branch from the last op that was right; never stack corrective ops.",
+     "Rest: look away (do another task) before the final review."
+    ],
+    "scoring": {
+     "metric": "corrective ops stacked after a failing check; OP_NOISE count",
+     "pass": "0 stacked corrections; OP_NOISE 0"
+    }
+   },
+   {
+    "id": "SPD-EX-31",
+    "name": "Portrait: differences first, likeness at the block-in",
+    "speed_source": "ch XVII p241-249, Plates L-LIII",
+    "purpose": "Seek how the sitter differs from the common type while the eye is fresh; check the likeness from the blocked-in masses.",
+    "steps": [
+     "Measure down a centre line: brows, base of nose, mouth, chin; block the face's enclosing shape in square lines; note the skull.",
+     "Compare those proportions with the template head; write the 3 largest differences.",
+     "Block in the masses; judge likeness at 1/8 size before any feature detail.",
+     "Keep deliberate asymmetries (Holbein: pupils of different size)."
+    ],
+    "scoring": {
+     "metric": "landmark error vs the reference; template-difference capture",
+     "pass": "centre-line landmarks within 0.02 head heights; the 3 written differences are present in the block-in"
+    },
+    "reference_plates": [
+     "plate_L",
+     "plate_LI",
+     "plate_LII",
+     "plate_LIII"
+    ]
+   },
+   {
+    "id": "SPD-EX-32",
+    "name": "Redraw over the first study",
+    "speed_source": "ch XX p284-285, Plate IV (tissue paper)",
+    "purpose": "Start a new drawing from where the last left off by tracing what was right through thin paper.",
+    "steps": [
+     "branch from the last good op; show the old composite as an onion layer at 30%.",
+     "Redraw only what was right; change the rest."
+    ],
+    "scoring": {
+     "metric": "IoU of kept parts vs the old drawing; improvement in the failing check",
+     "pass": "kept parts IoU >= 0.9; the failing check now passes"
+    },
+    "reference_plates": [
+     "plate_IV"
+    ]
+   },
+   {
+    "id": "SPD-EX-33",
+    "name": "Pen and ink: clear darks",
+    "speed_source": "ch XX p282-283, Plate LVI",
+    "purpose": "Pen forbids hugging halftones: reduce the subject to clear darks.",
+    "steps": [
+     "Draw a tree or room corner in ink only (no grey fills).",
+     "look masses."
+    ],
+    "scoring": {
+     "metric": "dark group share and number of dark masses",
+     "pass": "2-4 significant dark masses; mid group comes only from hatching density",
+     "plate_reference": "Rubens tree LVI: 3 significant masses, dominance 0.46"
+    },
+    "reference_plates": [
+     "plate_LVI"
+    ]
+   },
+   {
+    "id": "SPD-EX-34",
+    "name": "Silverpoint discipline: no rubbing out",
+    "speed_source": "ch XX p277-279, Plate LV",
+    "purpose": "Every stroke final: train eye and hand to exact statement.",
+    "steps": [
+     "Draw a head with undo disabled by rule (no undo/drop/amend).",
+     "Count strokes."
+    ],
+    "scoring": {
+     "metric": "strokes used, landmark error",
+     "pass": "landmarks within 0.03 H with no undo"
+    },
+    "reference_plates": [
+     "plate_LV"
+    ]
+   },
+   {
+    "id": "SPD-EX-35",
+    "name": "Academic accuracy study (the singer's scales)",
+    "speed_source": "ch II p34-37, ch VI, ch XXI",
+    "purpose": "A highly finished, coldly accurate study to build the habit of exact observation.",
+    "steps": [
+     "Pick a cast-like reference; draw it to finish with measure checks after each stage.",
+     "No stylisation."
+    ],
+    "scoring": {
+     "metric": "silhouette IoU, landmark error, mass IoU, edge shares vs reference",
+     "pass": "IoU >= 0.90, landmarks <= 0.015 H, mass IoU >= 0.80, edge shares within 0.08"
+    }
+   },
+   {
+    "id": "SPD-EX-36",
+    "name": "Study a master first",
+    "speed_source": "ch XIX p268",
+    "purpose": "Before drawing a subject, study a master's treatment of a similar subject.",
+    "steps": [
+     "Pick the nearest plate in index.json by subject.",
+     "Read its plates_analysis.json entry: masses, dominance, edge shares, focal placement.",
+     "Write 3 targets from it into the plan op."
+    ],
+    "scoring": {
+     "metric": "plan contains 3 numeric targets from a plate",
+     "pass": "yes"
+    }
+   },
+   {
+    "id": "SPD-EX-37",
+    "name": "Touch symbols vs visual appearance",
+    "speed_source": "ch III p43-44, Diagram I",
+    "purpose": "Draw a face as the simplest visual appearance (shadow masses under brows, nose, lips, chin, hair mass) instead of symbols.",
+    "steps": [
+     "Version A: outline symbols (circle eyes, L nose, teeth).",
+     "Version B: only the shadow masses, no outlines.",
+     "look squint both at 1/8 size."
+    ],
+    "scoring": {
+     "metric": "mass IoU of B vs a photo reference at 1/8 size",
+     "pass": "B reads as a face at 1/8 size (mass IoU >= 0.6 with a reference head)"
+    },
+    "reference_plates": [
+     "diagram_I"
+    ]
+   }
+  ]
+ }
+}

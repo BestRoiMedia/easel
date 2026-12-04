@@ -1,0 +1,32 @@
+{
+ "pen_brush": 1,
+ "name": "Dry ink",
+ "mode": "stamp",
+ "size": 6,
+ "size_effector": {
+  "min": 0.3,
+  "pressure": 0.2,
+  "random": 0.15
+ },
+ "interval": 0.18,
+ "tips": [
+  {
+   "type": "ellipse"
+  }
+ ],
+ "texture": {
+  "density": 0.5,
+  "scale": 1.0,
+  "stress": 0.7
+ },
+ "taper": {
+  "in": 8,
+  "out": 30,
+  "unit": "percent",
+  "targets": [
+   "size",
+   "opacity"
+  ]
+ },
+ "scatter": 0.05
+}

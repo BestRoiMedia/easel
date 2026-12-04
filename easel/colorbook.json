@@ -1,0 +1,1799 @@
+{
+"source": "DATA/master_color (numbers and own-words notes only; provenance and page numbers stay in DATA)",
+"emotions": [
+{
+"emotion": "love",
+"key_rule": "reds and pinks; high saturation = strong, low saturation = quiet; muddy colours hint betrayal",
+"cases": [
+{
+"title": "Passionate Love",
+"scheme": "flaming vivid red with flamboyant hues, very pale pink instead of white for unity",
+"base": [
+"#e5004c",
+"#eb6d94",
+"#db97c0",
+"#d56387"
+],
+"accent": [
+"#b14670",
+"#fad6db",
+"#fce5e4"
+]
+},
+{
+"title": "Quiet Love",
+"scheme": "gentle warm oranges at many brightnesses with coral, tightened by dark brown",
+"base": [
+"#ed7468",
+"#f7c8ce",
+"#f9c38b",
+"#f3a68c"
+],
+"accent": [
+"#a15e4a",
+"#c18c88",
+"#feecd2"
+]
+},
+{
+"title": "Love Bordering on Hatred",
+"scheme": "deep vivid red with muddy colours, dark gray, muddy throughout",
+"base": [
+"#c2002e",
+"#a55194",
+"#696670",
+"#9082a4"
+],
+"accent": [
+"#947f28",
+"#3f0668",
+"#eadab9"
+]
+}
+]
+},
+{
+"emotion": "affection",
+"key_rule": "centre on pale colours so accents carry it: yellows/greens for a bright prospect, dark muddy accents for a rival or worry",
+"cases": [
+{
+"title": "Unrequited Love (budding)",
+"scheme": "pastels together: pale vivid blue, pink, purple plus strong yellow-green",
+"base": [
+"#bce1df",
+"#e7d5e8",
+"#dfeaf8",
+"#f8cfe1"
+],
+"accent": [
+"#e4e865",
+"#e890ba",
+"#fce9ea"
+]
+},
+{
+"title": "The Night Before a Date",
+"scheme": "contrasting red and blue for nerves; dark and pale of both, gray and off-white as filler",
+"base": [
+"#e95471",
+"#e7a0b1",
+"#8d8ec5",
+"#bcacb4"
+],
+"accent": [
+"#929a9f",
+"#2d3770",
+"#f0dce5"
+]
+},
+{
+"title": "Heartbreak",
+"scheme": "light and dark grays with purples; shadows rather dark",
+"base": [
+"#c7b3be",
+"#959da6",
+"#bc97b8",
+"#dce2ef"
+],
+"accent": [
+"#8a6c8d",
+"#8cb5ca",
+"#edd0c9"
+]
+}
+]
+},
+{
+"emotion": "fun",
+"key_rule": "vivid or bright main tones; many hues read as overflowing activity, warm hues as heated excitement; use white consciously for variety",
+"cases": [
+{
+"title": "Grooving to the Music",
+"scheme": "bright traffic-light red, green, yellow; white for variety",
+"base": [
+"#ed7a9b",
+"#5fc1c7",
+"#fac034",
+"#e9537d"
+],
+"accent": [
+"#00a9b2",
+"#c66da8",
+"#fce3d2"
+]
+},
+{
+"title": "A Good Time (with friends)",
+"scheme": "reds and oranges, bright yellow accent; high-voltage warm",
+"base": [
+"#eb6112",
+"#f29100",
+"#d70051",
+"#f0908a"
+],
+"accent": [
+"#f0ea39",
+"#a2cb27",
+"#fcdeb8"
+]
+},
+{
+"title": "Making Everyone Laugh with a Joke",
+"scheme": "yellow and purple contrast hues, changeable",
+"base": [
+"#f3e200",
+"#9b72b0",
+"#54b983",
+"#d97a85"
+],
+"accent": [
+"#949495",
+"#dcdddd",
+"#f7c8ce"
+]
+}
+]
+},
+{
+"emotion": "joy",
+"key_rule": "clear bright colours with transparency; higher saturation = stronger emotion",
+"cases": [
+{
+"title": "On Top of the World",
+"scheme": "oranges and yellows for most of the image, vivid red sparingly",
+"base": [
+"#ffeb27",
+"#fff4c9",
+"#f8b625",
+"#ee7800"
+],
+"accent": [
+"#fef7ef",
+"#e72147",
+"#fbd9bf"
+]
+},
+{
+"title": "Meeting Up with a Best Friend",
+"scheme": "transparent sky blue centre, blue, blue-green and pink only",
+"base": [
+"#b3dff0",
+"#ef857d",
+"#65bfa1",
+"#006eba"
+],
+"accent": [
+"#e84572",
+"#00a19f",
+"#f7ba95"
+]
+},
+{
+"title": "The Small Joys of Everyday Life",
+"scheme": "warm pastels: beiges and coral pinks; stability and security",
+"base": [
+"#dec49d",
+"#ccd27c",
+"#f09082",
+"#fcd475"
+],
+"accent": [
+"#d3915a",
+"#afafb0",
+"#f9c37b"
+]
+}
+]
+},
+{
+"emotion": "surprise",
+"key_rule": "contrasting hue pairs (yellow/blue, green/red, red/blue); make one very dark or add white/black to raise brightness contrast",
+"cases": [
+{
+"title": "A Sudden Jolt",
+"scheme": "maximum brightness contrast: yellow against dark blue",
+"base": [
+"#fafdff",
+"#898989",
+"#eeda00",
+"#161573"
+],
+"accent": [
+"#bdcbd2",
+"#535154",
+"#fef3e7"
+]
+},
+{
+"title": "An Unexpected Pleasant Surprise",
+"scheme": "refreshing greens and yellows",
+"base": [
+"#fff100",
+"#d4dd00",
+"#7ec6a1",
+"#f2f7e3"
+],
+"accent": [
+"#f18e27",
+"#e73273",
+"#fce2c0"
+]
+},
+{
+"title": "Encountering a Shocking Scene",
+"scheme": "intense: red background with blue character; strong blacks and dark grays",
+"base": [
+"#00639a",
+"#231815",
+"#b00044",
+"#666464"
+],
+"accent": [
+"#fbfbfb",
+"#afafb0",
+"#f2d5af"
+]
+}
+]
+},
+{
+"emotion": "anger",
+"key_rule": "irritation in low-saturation muddy colours; explosive rage may use vivid red in a limited area against dark muddy reds",
+"cases": [
+{
+"title": "Irritation",
+"scheme": "dark blue-gray base against muddy pink beige; grayish contrast, anger pushed into the eyes",
+"base": [
+"#9c8282",
+"#8c8f9e",
+"#cb9983",
+"#476983"
+],
+"accent": [
+"#ab2328",
+"#3f3235",
+"#eac8ce"
+]
+},
+{
+"title": "Rising Anger",
+"scheme": "mid- to low-saturation reds with light gray; unexploded",
+"base": [
+"#a73e4a",
+"#7c5964",
+"#4f002b",
+"#ad93ae"
+],
+"accent": [
+"#666464",
+"#a6a6a7",
+"#e6b1b8"
+]
+},
+{
+"title": "Uncontrollable Fury",
+"scheme": "strong muddy red with vivid red and black; blue-gray hair and gold eyes make it red/blue/yellow",
+"base": [
+"#cc000d",
+"#2e0a00",
+"#76003a",
+"#633d76"
+],
+"accent": [
+"#c99000",
+"#3b5d7a",
+"#dcb7b9"
+]
+}
+]
+},
+{
+"emotion": "sadness",
+"key_rule": "gray and blue; darker = deeper sadness; for lethargy a colourless muddy skin colour is effective",
+"cases": [
+{
+"title": "Painful Melancholy",
+"scheme": "low-saturation blue-grays with dark blue-gray or navy",
+"base": [
+"#9dbfcc",
+"#e3ebf3",
+"#cde4f2",
+"#8a98b4"
+],
+"accent": [
+"#436390",
+"#546273",
+"#fdeef1"
+]
+},
+{
+"title": "Deep Shock and Sorrow",
+"scheme": "dark blues, with red as an accent for the incident",
+"base": [
+"#002c46",
+"#006a87",
+"#5e7986",
+"#15666d"
+],
+"accent": [
+"#a76087",
+"#9c3070",
+"#eaced7"
+]
+},
+{
+"title": "Disappointment and Lethargy",
+"scheme": "near-monochrome white and black with muted blue-grays",
+"base": [
+"#f1f9fe",
+"#98a3aa",
+"#30363a",
+"#a4bed5"
+],
+"accent": [
+"#007798",
+"#404e6a",
+"#f3e3d4"
+]
+}
+]
+},
+{
+"emotion": "fear",
+"key_rule": "many colours = chaos and irrationality; contrasting colours = conflicted anxiety; terror comes from brightness contrast rather than hue",
+"cases": [
+{
+"title": "Timid Due to Anxiety or Pressure",
+"scheme": "several dark grayish colours together",
+"base": [
+"#546b7f",
+"#605469",
+"#6a6f56",
+"#948c63"
+],
+"accent": [
+"#6895c4",
+"#454e2c",
+"#e7c8b0"
+]
+},
+{
+"title": "Terrifying and Spine Chilling",
+"scheme": "contrast the dark with pallid skin; dark violet also works",
+"base": [
+"#2d4355",
+"#416986",
+"#042c4a",
+"#9dc0d2"
+],
+"accent": [
+"#f0eef7",
+"#231815",
+"#e7d5dc"
+]
+},
+{
+"title": "Under Intense Pressure",
+"scheme": "contrasting hues for emotional swings (red and blue)",
+"base": [
+"#6f2025",
+"#6f5762",
+"#276a89",
+"#142d55"
+],
+"accent": [
+"#bdb3b9",
+"#8d9eb5",
+"#d4c3b7"
+]
+}
+]
+},
+{
+"emotion": "worry",
+"key_rule": "light gray over the whole image; serious worry lowers brightness and shifts blue or violet; lingering worry uses dull muddy tones",
+"cases": [
+{
+"title": "Worrying About Many Things",
+"scheme": "light grayish colours, uniform, tiny accents",
+"base": [
+"#cee1e1",
+"#e5e5c6",
+"#dcd8e1",
+"#b0bfc1"
+],
+"accent": [
+"#c97ba5",
+"#949495",
+"#fce5e4"
+]
+},
+{
+"title": "An Enduring Worry",
+"scheme": "dull muddy blues and yellows",
+"base": [
+"#a6a388",
+"#8aa4b0",
+"#6497af",
+"#9d8748"
+],
+"accent": [
+"#546b5a",
+"#165987",
+"#e6d1cd"
+]
+},
+{
+"title": "An Inexpressible Worry",
+"scheme": "dark colours gathered low in the image for a heavy spirit",
+"base": [
+"#004c5f",
+"#006f76",
+"#6b7d93",
+"#a3b4dc"
+],
+"accent": [
+"#4e2b6e",
+"#002429",
+"#f4eaf0"
+]
+}
+]
+},
+{
+"emotion": "fatigue",
+"key_rule": "lower brightness as fatigue deepens; vivid backgrounds drain the character; sports fatigue can use vivid colours",
+"cases": [
+{
+"title": "Listless",
+"scheme": "nuanced grays; lighter background, darker character",
+"base": [
+"#c3c2b0",
+"#a39c99",
+"#c5ccd0",
+"#adbbbb"
+],
+"accent": [
+"#626057",
+"#21221c",
+"#fdeef1"
+]
+},
+{
+"title": "Emotional Exhaustion",
+"scheme": "dark base; character and background the same brightness so they recede",
+"base": [
+"#a0a7a4",
+"#766a57",
+"#494f38",
+"#7d839a"
+],
+"accent": [
+"#b7cdda",
+"#3f4549",
+"#ecdadf"
+]
+},
+{
+"title": "After-Workout Fatigue",
+"scheme": "brighter lighter colours; vivid accents for activity and a temporary lull",
+"base": [
+"#bbd8dd",
+"#ced9cf",
+"#fafbed",
+"#655e5c"
+],
+"accent": [
+"#5381c2",
+"#00a472",
+"#fbd9c2"
+]
+}
+]
+}
+],
+"world": {
+"spring": {
+"note": "clear, pale, bright",
+"colors": [
+"#d0c979",
+"#7ac9cc",
+"#f29239",
+"#ffea00",
+"#ed7983",
+"#fad5ce",
+"#c3d94e",
+"#8fc31f"
+]
+},
+"summer": {
+"note": "clear and cool with vivid accents",
+"colors": [
+"#eb6ea5",
+"#bfc0c0",
+"#ffed00",
+"#e83f5f",
+"#44c0f0",
+"#0084cf",
+"#5db5a1",
+"#b2dab3"
+]
+},
+"autumn": {
+"note": "yellow-led earth and deep tones",
+"colors": [
+"#f7c600",
+"#cb5219",
+"#816435",
+"#f0eab0",
+"#5e6927",
+"#ddac67",
+"#d9913a",
+"#633f26"
+]
+},
+"winter": {
+"note": "cool and restrained with a pure accent",
+"colors": [
+"#c1a30a",
+"#889298",
+"#fafdff",
+"#e60012",
+"#1c6746",
+"#3759a7",
+"#9cb1db",
+"#d2d5ec"
+]
+},
+"early_morning": {
+"note": "pale colours",
+"colors": [
+"#dfeaf8",
+"#e3e5ef",
+"#f39a59",
+"#89a8d8",
+"#edae9d",
+"#cbcae5",
+"#cfa1c9",
+"#b5c1dc"
+]
+},
+"day": {
+"note": "vibrant",
+"colors": [
+"#9fa0a0",
+"#4b7093",
+"#00a4de",
+"#52a465",
+"#b6cf68",
+"#fed73f",
+"#de764a",
+"#f08327"
+]
+},
+"evening": {
+"note": "warm and deep",
+"colors": [
+"#d57400",
+"#687f7f",
+"#d2a587",
+"#d8896d",
+"#ec6620",
+"#398f96",
+"#8c4d32",
+"#9d4c8a"
+]
+},
+"night": {
+"note": "neutral to cold and dark grayish",
+"colors": [
+"#4b314b",
+"#9db4cf",
+"#4b4d8a",
+"#2c65b0",
+"#decfc6",
+"#bbb8cb",
+"#6a6265",
+"#812b40"
+]
+},
+"urban": {
+"note": "cold and grayish",
+"colors": [
+"#424649",
+"#707f87",
+"#bbaed4",
+"#00537f",
+"#bec8ce",
+"#bbd6e6",
+"#92a1a9",
+"#57a8b9"
+]
+},
+"small_town": {
+"note": "a little muddy and soft",
+"colors": [
+"#e5d4ac",
+"#845c4b",
+"#d67052",
+"#6d734b",
+"#b7c098",
+"#c9c94b",
+"#849b63",
+"#cfa57a"
+]
+},
+"japanese": {
+"note": "vermilion, matcha green, mouse gray used judiciously",
+"colors": [
+"#4f7540",
+"#6f9d39",
+"#d8ca00",
+"#9b7caf",
+"#455e95",
+"#595757",
+"#ffffff",
+"#e83820"
+]
+},
+"western": {
+"note": "(book gives no text, palette only)",
+"colors": [
+"#e0ecf3",
+"#9cb1db",
+"#2c51a2",
+"#ab558b",
+"#9dc814",
+"#00b1cd",
+"#f0d3e5",
+"#dd769d"
+]
+},
+"sweet": {
+"note": "pinks, whites, browns",
+"colors": [
+"#80464c",
+"#58401c",
+"#fafbed",
+"#ee86a1",
+"#fff7c5",
+"#f7b34e",
+"#f9d2d9",
+"#f19db1"
+]
+},
+"sour": {
+"note": "the yellow range",
+"colors": [
+"#b87d16",
+"#9cc453",
+"#f4f3a4",
+"#ffd900",
+"#cbda00",
+"#fbcb72",
+"#ffef00",
+"#eae600"
+]
+},
+"spicy": {
+"note": "reds with blacks",
+"colors": [
+"#c1651b",
+"#e8d000",
+"#f8c900",
+"#ea5504",
+"#2f2222",
+"#e96c12",
+"#d3000e",
+"#490200"
+]
+},
+"bitter": {
+"note": "greens and blues",
+"colors": [
+"#8187c2",
+"#0d57a7",
+"#7b882e",
+"#966c25",
+"#baa200",
+"#746552",
+"#48632d",
+"#879d6c"
+]
+}
+},
+"illustrations": [
+{
+"title": "Easter (Springtime)",
+"category": "spring",
+"note": "bright colourful scatter of hues; no dark colours; a soft brown accent gives movement",
+"colors": [
+"#b8dbad",
+"#dab5d4",
+"#afddec",
+"#ed7986",
+"#e4ea91",
+"#64c0ab",
+"#fcd475",
+"#f8cdc9",
+"#fffde5",
+"#fce4d3",
+"#d0977e",
+"#e1ba94"
+]
+},
+{
+"title": "Cherry Blossom Season",
+"category": "spring",
+"note": "pale pink; light reddish gray hair blends in blossoms, darker bluish gray eyes link to the sky",
+"colors": [
+"#fbe6ef",
+"#f9d3e3",
+"#e9b5c5",
+"#cceafb",
+"#e8dddd",
+"#c8c3c6",
+"#b49b7a",
+"#8b979e",
+"#fffef7",
+"#fce6eb",
+"#634a32",
+"#918182"
+]
+},
+{
+"title": "Staying Home on a Rainy Day",
+"category": "spring",
+"note": "mostly bright grayish colours, no strong light-dark contrast, little muddiness",
+"colors": [
+"#9d9cbf",
+"#5a7db6",
+"#98b8b6",
+"#e4cd8c",
+"#b4c7e7",
+"#c7a9bb",
+"#d2e1d4",
+"#e3e3f2",
+"#b8c2c8",
+"#848e94",
+"#f3e4db",
+"#eaf6fd"
+]
+},
+{
+"title": "An Afternoon After the Rain",
+"category": "spring",
+"note": "same hue spread as previous, bright clear tones, no muddy blues or greens, dark brown accent",
+"colors": [
+"#b0d9dc",
+"#c7e4f7",
+"#e2efce",
+"#ffffff",
+"#ba7fb5",
+"#b1a7d1",
+"#5b72b6",
+"#7896cd",
+"#d2d9ee",
+"#fbe0d4",
+"#fef7fa",
+"#514e4e"
+]
+},
+{
+"title": "Fishing for Water Balloons at a Summer Festival",
+"category": "summer",
+"note": "vivid-looking but background unified in blues, figures unified in reds and pinks; yellow and green as light accents",
+"colors": [
+"#187fc4",
+"#005b9a",
+"#002e53",
+"#fffef7",
+"#a1d8e6",
+"#38b58d",
+"#ffe05f",
+"#fdede8",
+"#e94c5b",
+"#eea7c8",
+"#d39081",
+"#4c423f"
+]
+},
+{
+"title": "The Beach Resort of One's Dreams",
+"category": "summer",
+"note": "greenish blues for water; blue in gray shadows; orange and yellow clothing contrasts and shows perspective",
+"colors": [
+"#aadbe6",
+"#93d1d3",
+"#a1ccee",
+"#6bc5cb",
+"#efc4c9",
+"#f49d00",
+"#00a4bc",
+"#ffdc00",
+"#fbe0d4",
+"#fdf0f6",
+"#43555f",
+"#b4aca5"
+]
+},
+{
+"title": "Shining Gingko Trees Lining a Road",
+"category": "autumn",
+"note": "darkened yellows read as gold; brown key colour; brightness contrast strong",
+"colors": [
+"#c1b001",
+"#c9c7b5",
+"#e8c761",
+"#f6e16e",
+"#5d4a45",
+"#5f6617",
+"#235924",
+"#efeddf",
+"#f1d0bf",
+"#fce9ea",
+"#89887f",
+"#514e4a"
+]
+},
+{
+"title": "Idol School Festival",
+"category": "autumn",
+"note": "quiet dark hues with grays; only skin is bright and clear; reds, blues, purple only",
+"colors": [
+"#004782",
+"#ab232e",
+"#e9dcc8",
+"#c9ad7e",
+"#95b2dd",
+"#d1878a",
+"#786e62",
+"#b38075",
+"#a687bd",
+"#fce4d3",
+"#f4d9cb",
+"#97ac94"
+]
+},
+{
+"title": "Halloween Night",
+"category": "autumn",
+"note": "violet-purple centre, then orange, green accent; mystical blue-greens and artificial yellow-greens for novelty",
+"colors": [
+"#e77629",
+"#6b4c8e",
+"#a35a81",
+"#2d2e53",
+"#9b7a68",
+"#a689b4",
+"#77b8ad",
+"#dbe6ed",
+"#211621",
+"#366144",
+"#f6faed",
+"#e7d5d4"
+]
+},
+{
+"title": "A Potluck Party",
+"category": "winter",
+"note": "warm tomato red, mustard yellow, pistachio green; can be applied partially for food scenes",
+"colors": [
+"#efb07c",
+"#a0c17d",
+"#e85149",
+"#8e6240",
+"#83665b",
+"#b6a78c",
+"#ecd200",
+"#d8e58d",
+"#fad4ce",
+"#fcdfc5",
+"#fffde8",
+"#484100"
+]
+},
+{
+"title": "A Snowy Quiet Forest",
+"category": "winter",
+"note": "white and grays with pale blues; vivid pink only as a small accent in eyes, hair, clothes",
+"colors": [
+"#c2cfea",
+"#e9ecee",
+"#e0f1f4",
+"#f5fbfe",
+"#d3edfb",
+"#d3d3d4",
+"#6c7fbe",
+"#ffffff",
+"#d46fa8",
+"#898989",
+"#aeafaf",
+"#fce9ea"
+]
+},
+{
+"title": "Traditional Festive Kimonos",
+"category": "winter",
+"note": "traditional akane red, konjiki gold, rokusho green-blue; subtle difference from p159",
+"colors": [
+"#a71e41",
+"#fde7d8",
+"#df8166",
+"#ddb9a9",
+"#fffef3",
+"#a3c3ba",
+"#ab9d36",
+"#51484a",
+"#d85d6e",
+"#5c9782",
+"#221815",
+"#fff5e0"
+]
+},
+{
+"title": "A Sacred Heaven",
+"category": "celestial",
+"note": "white and pale blue, careful light grays for shadow, cloudy yellow for lustrous support",
+"colors": [
+"#fdeef5",
+"#dff2fc",
+"#f1f8f2",
+"#ffffff",
+"#e6e6e7",
+"#c9caca",
+"#aaabab",
+"#898989",
+"#ecc0d4",
+"#aad0e4",
+"#c9c7b2",
+"#c9c386"
+]
+},
+{
+"title": "Hell and Demons",
+"category": "celestial",
+"note": "thick muddy hues; black, violets, purples; muddy reds with yellow as medium-distance hue pair",
+"colors": [
+"#8f3d2e",
+"#7d0015",
+"#36003c",
+"#775f72",
+"#c46759",
+"#a40000",
+"#403841",
+"#8d8da8",
+"#1b0913",
+"#c2cd00",
+"#c6d0c0",
+"#4c5a6a"
+]
+},
+{
+"title": "A Forest Inhabited by Fairies",
+"category": "fairy",
+"note": "blue-green to yellow-green, quiet pink and orange accents, pale yellow-green for dappled light, bright versus dark for light",
+"colors": [
+"#bce1e3",
+"#94d1c9",
+"#65bfa1",
+"#61a846",
+"#ecf4d9",
+"#deb36f",
+"#34747c",
+"#4b8053",
+"#cc8163",
+"#efc3bd",
+"#22585f",
+"#f3fafe"
+]
+},
+{
+"title": "The Mansion of a Medieval Witch",
+"category": "fairy",
+"note": "blue-green to blue grayish; very dark wardrobe and shelves draw the eye; deep blue potion for impact",
+"colors": [
+"#3a9a94",
+"#80b3b3",
+"#5374a1",
+"#afafd0",
+"#6d8f90",
+"#c9caca",
+"#1a1a7c",
+"#7b6374",
+"#174d4c",
+"#abb6a8",
+"#dbe6e2",
+"#0a0014"
+]
+},
+{
+"title": "A Training Center for Gladiators",
+"category": "ancient_future",
+"note": "metallic armour and skin tones, duller reds and blues as accents",
+"colors": [
+"#c0aa32",
+"#a3aeca",
+"#c8a06c",
+"#ddd072",
+"#476b9e",
+"#ba5553",
+"#6e3a1d",
+"#1e0001",
+"#707f87",
+"#d9baaa",
+"#c7a290",
+"#eee6da"
+]
+},
+{
+"title": "A Magic University City in the Near Future",
+"category": "ancient_future",
+"note": "browns as accents, blue-grays and blue-greens as base, restrained brightness contrast",
+"colors": [
+"#d3e1f3",
+"#7a8ec7",
+"#abbbc9",
+"#737e8c",
+"#b1d2bf",
+"#e7d4e8",
+"#c9caca",
+"#4a9aaa",
+"#055b7c",
+"#937062",
+"#d08288",
+"#fce5e4"
+]
+},
+{
+"title": "A Wasteland Battlefield",
+"category": "desolate_virtual",
+"note": "earthy browns, khaki, olive with big brightness differences",
+"colors": [
+"#431000",
+"#bdb9ae",
+"#a15e46",
+"#666355",
+"#3a4817",
+"#b0b0b8",
+"#4e6788",
+"#5d717b",
+"#0f0a00",
+"#686767",
+"#e9e5d8",
+"#eef3f7"
+]
+},
+{
+"title": "A Psychedelic World",
+"category": "desolate_virtual",
+"note": "vivid, fluorescent purples, garish yellow-greens, shocking pinks",
+"colors": [
+"#ca3c28",
+"#3787c8",
+"#4da173",
+"#a661a4",
+"#f8e600",
+"#00a0e9",
+"#9cca4d",
+"#b50065",
+"#e3cec2",
+"#e0bbcb",
+"#ffffff",
+"#221815"
+]
+},
+{
+"title": "A Dreamy Wonderland",
+"category": "dream",
+"note": "four perceptual primaries with bright hues; soft glow",
+"colors": [
+"#eb6ea0",
+"#6ac5d0",
+"#4bace2",
+"#b077b0",
+"#f3a9c9",
+"#fdd248",
+"#fee39c",
+"#00a2d0",
+"#fce9f2",
+"#fef7fa",
+"#675f80",
+"#b3a6ac"
+]
+},
+{
+"title": "A Romantic Space Trip",
+"category": "dream",
+"note": "simple clear unmixed red, blue, yellow plus achromatic",
+"colors": [
+"#707f87",
+"#28343b",
+"#ffffff",
+"#b8c2c8",
+"#a0b9c6",
+"#596f7b",
+"#224a8e",
+"#aad0e4",
+"#e5e647",
+"#0063ac",
+"#cf3907",
+"#e9dcc3"
+]
+},
+{
+"title": "An Ancient Crystal Palace",
+"category": "utopia",
+"note": "pale clear tones only, magenta and purple accents for spirituality",
+"colors": [
+"#f2e5f1",
+"#d9d8ec",
+"#cde9ef",
+"#dcdddd",
+"#f5fbfe",
+"#f4f0f7",
+"#c9caca",
+"#a5cdd9",
+"#b8adba",
+"#fdeeeb",
+"#ca609b",
+"#7a6692"
+]
+},
+{
+"title": "A Dystopia in the Near Future",
+"category": "dystopia",
+"note": "dark for a hopeless future (inverted usual rule), strong hue and brightness contrast, reds and blue-greens, strong black",
+"colors": [
+"#b7d0eb",
+"#839fbd",
+"#5d7288",
+"#910034",
+"#bdc5c9",
+"#b1acbd",
+"#789ca2",
+"#008399",
+"#95a2a9",
+"#616669",
+"#eedcdc",
+"#231815"
+]
+},
+{
+"title": "An Ancient Japanese Picture Scroll",
+"category": "heian",
+"note": "light to dark purples and reds with muted yellow and green accents",
+"colors": [
+"#b9a8c7",
+"#dd6773",
+"#a4d6c0",
+"#b8c8d1",
+"#9b76ab",
+"#71b1af",
+"#e8c648",
+"#ce341e",
+"#81558d",
+"#f7c6c3",
+"#514a42",
+"#fceaeb"
+]
+},
+{
+"title": "Early Modern Japanese Retro",
+"category": "retro",
+"note": "warm yellow-based low saturation",
+"colors": [
+"#7e4f75",
+"#7ea8a5",
+"#bc8373",
+"#d15e47",
+"#d87e32",
+"#90c9c2",
+"#0e7583",
+"#666242",
+"#c6aa5e",
+"#3b6257",
+"#f6ebe0",
+"#421414"
+]
+}
+],
+"hair_eye": [
+{
+"group": "red",
+"keyword": "passion",
+"pairs": [
+{
+"hair_hex": "#e60044",
+"eye_hex": "#3c0000",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "strong willed, aggressive; confident roughness"
+},
+{
+"hair_hex": "#e18889",
+"eye_hex": "#cf0057",
+"relationship": "same",
+"hue_steps": 1,
+"personality": "cute but stubborn, open with feelings"
+},
+{
+"hair_hex": "#ad1731",
+"eye_hex": "#915b61",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "spirited, reliable, responsible, sometimes coldly unemotional"
+},
+{
+"hair_hex": "#ec6d65",
+"eye_hex": "#00837a",
+"relationship": "contrast",
+"hue_steps": 12,
+"personality": "seems easy-going, actually mature; protective and wise"
+},
+{
+"hair_hex": "#b70868",
+"eye_hex": "#006083",
+"relationship": "contrast",
+"hue_steps": 8,
+"personality": "charismatic, strength with intelligence; sticks to intentions"
+},
+{
+"hair_hex": "#690002",
+"eye_hex": "#7ebf47",
+"relationship": "contrast",
+"hue_steps": 9,
+"personality": "hidden passion for research, flashes of wildness"
+}
+]
+},
+{
+"group": "orange",
+"keyword": "energy",
+"pairs": [
+{
+"hair_hex": "#ea5504",
+"eye_hex": "#e49472",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "mental and physical health and power; loud, eats anything"
+},
+{
+"hair_hex": "#f18f60",
+"eye_hex": "#c86a59",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "optimistic positive, uncomplaining, not an overthinker"
+},
+{
+"hair_hex": "#f8c5ac",
+"eye_hex": "#b5441f",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "free aura unbound by convention"
+},
+{
+"hair_hex": "#e8382f",
+"eye_hex": "#4d7dae",
+"relationship": "contrast",
+"hue_steps": 9,
+"personality": "looks strong but sensitive, internal conflict, dark side"
+},
+{
+"hair_hex": "#ef7d00",
+"eye_hex": "#1d50a2",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "high ideals, active, multi-talented, won't rely on others"
+},
+{
+"hair_hex": "#c86a59",
+"eye_hex": "#85cbbf",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "complex-harmony stylish older-sister type, capable"
+}
+]
+},
+{
+"group": "yellow",
+"keyword": "cheerful",
+"pairs": [
+{
+"hair_hex": "#ffe100",
+"eye_hex": "#7e6b00",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "innocent, goofy, careless planner loved by everyone"
+},
+{
+"hair_hex": "#bd9c00",
+"eye_hex": "#fbc300",
+"relationship": "adjacent",
+"hue_steps": 1,
+"personality": "laughs big, leads, inspires"
+},
+{
+"hair_hex": "#eec700",
+"eye_hex": "#e0c959",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "always optimistic, unbeaten, head in the clouds"
+},
+{
+"hair_hex": "#fbc300",
+"eye_hex": "#9c5ea3",
+"relationship": "contrast",
+"hue_steps": 9,
+"personality": "popular, self-expressive, unpredictable, stylish"
+},
+{
+"hair_hex": "#fff096",
+"eye_hex": "#52657a",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "sad-fate impression, smile hiding a difficult past"
+},
+{
+"hair_hex": "#efa951",
+"eye_hex": "#0073b6",
+"relationship": "contrast",
+"hue_steps": 11,
+"personality": "noble, resilient, humorous, princely"
+}
+]
+},
+{
+"group": "green",
+"keyword": "gentle",
+"pairs": [
+{
+"hair_hex": "#72ba90",
+"eye_hex": "#67816a",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "quiet and stable; calm mature reliable presence"
+},
+{
+"hair_hex": "#007d36",
+"eye_hex": "#7ebf47",
+"relationship": "adjacent",
+"hue_steps": 1,
+"personality": "big-hearted; can suit other-world residents"
+},
+{
+"hair_hex": "#015139",
+"eye_hex": "#002604",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "patient, modest, polite; thinker and adviser"
+},
+{
+"hair_hex": "#c4d700",
+"eye_hex": "#cb8c9c",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "soft, bright, otherworldly, childish"
+},
+{
+"hair_hex": "#61926c",
+"eye_hex": "#594f74",
+"relationship": "contrast",
+"hue_steps": 8,
+"personality": "calm and tolerant with quiet strength"
+},
+{
+"hair_hex": "#afc4b2",
+"eye_hex": "#6c526b",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "low saturation contrast: fragility and coolness, detached"
+}
+]
+},
+{
+"group": "blue_green",
+"keyword": "intelligence",
+"pairs": [
+{
+"hair_hex": "#00837a",
+"eye_hex": "#004844",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "sharp cool intellect, doesn't show emotions"
+},
+{
+"hair_hex": "#90c2bf",
+"eye_hex": "#008899",
+"relationship": "adjacent",
+"hue_steps": 1,
+"personality": "pale hair, vivid eyes: proud, solitary, hard worker"
+},
+{
+"hair_hex": "#004844",
+"eye_hex": "#00908e",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "right decisions, rational, trusted right hand"
+},
+{
+"hair_hex": "#0081a2",
+"eye_hex": "#3c0000",
+"relationship": "contrast",
+"hue_steps": 12,
+"personality": "complementary + complex harmony: special presence at the top of a field"
+},
+{
+"hair_hex": "#00b1a9",
+"eye_hex": "#cb8c9c",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "contrast of impressions: clever but absent-minded"
+},
+{
+"hair_hex": "#008899",
+"eye_hex": "#bf5c58",
+"relationship": "contrast",
+"hue_steps": 11,
+"personality": "curious, large-scale, free; aristocrat or high-born"
+}
+]
+},
+{
+"group": "blue",
+"keyword": "justice",
+"pairs": [
+{
+"hair_hex": "#1d50a2",
+"eye_hex": "#002c5a",
+"relationship": "same",
+"hue_steps": 1,
+"personality": "pure heart, simple acts, devoted"
+},
+{
+"hair_hex": "#87b2d9",
+"eye_hex": "#004385",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "serious, follows rules, upstanding"
+},
+{
+"hair_hex": "#4d7dae",
+"eye_hex": "#9db2c6",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "romantic protects inner world, routine, detail"
+},
+{
+"hair_hex": "#52657a",
+"eye_hex": "#3f3100",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "low saturation contrast: honesty that cannot forgive, justice gone too far"
+},
+{
+"hair_hex": "#0086c9",
+"eye_hex": "#e5de00",
+"relationship": "contrast",
+"hue_steps": 9,
+"personality": "artificial high-saturation; humanoid robots or future beings"
+},
+{
+"hair_hex": "#0073b6",
+"eye_hex": "#8e5f5a",
+"relationship": "contrast",
+"hue_steps": 11,
+"personality": "stable, fulfils duty, composed"
+}
+]
+},
+{
+"group": "violet",
+"keyword": "sensitive",
+"pairs": [
+{
+"hair_hex": "#a4abd6",
+"eye_hex": "#6a71b4",
+"relationship": "same",
+"hue_steps": 0,
+"personality": "artistic, confident in own style, eccentric fashions"
+},
+{
+"hair_hex": "#261e6f",
+"eye_hex": "#683b93",
+"relationship": "same",
+"hue_steps": 1,
+"personality": "doesn't listen, intuitive, aesthetic, narcissistic"
+},
+{
+"hair_hex": "#4d4398",
+"eye_hex": "#9d247c",
+"relationship": "same",
+"hue_steps": 3,
+"personality": "unconventional, intense, between genius and insanity"
+},
+{
+"hair_hex": "#9c5ea3",
+"eye_hex": "#bfdfb8",
+"relationship": "contrast",
+"hue_steps": 10,
+"personality": "elusive, bewitching, mysterious"
+},
+{
+"hair_hex": "#683b93",
+"eye_hex": "#3f3100",
+"relationship": "contrast",
+"hue_steps": 11,
+"personality": "pursues beauty stoically; old-fashioned, graceful"
+},
+{
+"hair_hex": "#bab4c0",
+"eye_hex": "#eff3c7",
+"relationship": "contrast",
+"hue_steps": 12,
+"personality": "high brightness low saturation: limpid otherworldly transcendence"
+}
+]
+},
+{
+"group": "pink",
+"keyword": "pretty",
+"pairs": [
+{
+"hair_hex": "#f4b3c2",
+"eye_hex": "#f09199",
+"relationship": "same",
+"hue_steps": null,
+"personality": "childish lovable, pure, relaxing"
+},
+{
+"hair_hex": "#da8d93",
+"eye_hex": "#e95887",
+"relationship": "same",
+"hue_steps": null,
+"personality": "elegant European flair, charming"
+},
+{
+"hair_hex": "#fef4f4",
+"eye_hex": "#e95295",
+"relationship": "same",
+"hue_steps": null,
+"personality": "strong saturation contrast: tenacious yet soft, open minded"
+},
+{
+"hair_hex": "#e95887",
+"eye_hex": "#259f94",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "two high saturation; positive, popular, driven"
+},
+{
+"hair_hex": "#fef4f4",
+"eye_hex": "#31673f",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "kind, quiet, vulnerable introvert"
+},
+{
+"hair_hex": "#da8d93",
+"eye_hex": "#518230",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "stable personality, quiet love, strong will"
+}
+]
+},
+{
+"group": "brown",
+"keyword": "stable",
+"pairs": [
+{
+"hair_hex": "#6f4e27",
+"eye_hex": "#916f24",
+"relationship": "same",
+"hue_steps": null,
+"personality": "trustworthy, honest, diligent; yellow-tinted eye gives optimism"
+},
+{
+"hair_hex": "#611f1c",
+"eye_hex": "#6a1816",
+"relationship": "same",
+"hue_steps": null,
+"personality": "stable, accepting, safe harbour"
+},
+{
+"hair_hex": "#c49a69",
+"eye_hex": "#cfab72",
+"relationship": "same",
+"hue_steps": null,
+"personality": "always themselves, genuine, well-liked"
+},
+{
+"hair_hex": "#6f4e27",
+"eye_hex": "#3a8daa",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "taciturn experienced professional acts on convictions"
+},
+{
+"hair_hex": "#916f24",
+"eye_hex": "#005635",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "calm intellectual, equal to all, hides true self"
+},
+{
+"hair_hex": "#611f1c",
+"eye_hex": "#154577",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "low saturation: grounded, strong spirit and professional pride"
+}
+]
+},
+{
+"group": "white",
+"keyword": "pure",
+"pairs": [
+{
+"hair_hex": "#f8f5e3",
+"eye_hex": "#e1dfd2",
+"relationship": "same",
+"hue_steps": null,
+"personality": "off-whites, virtuous and pure, gullible"
+},
+{
+"hair_hex": "#fafdff",
+"eye_hex": "#ced8d8",
+"relationship": "same",
+"hue_steps": null,
+"personality": "blue-tinted off-whites: stoic perfectionist, keeps others away"
+},
+{
+"hair_hex": "#fce4e1",
+"eye_hex": "#fbfaf3",
+"relationship": "same",
+"hue_steps": null,
+"personality": "artless and sincere, innocent airhead"
+},
+{
+"hair_hex": "#fafdff",
+"eye_hex": "#98ce97",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "pure heart, blind loyalty"
+},
+{
+"hair_hex": "#e1dfd2",
+"eye_hex": "#f39800",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "experienced, results-oriented, forward positive"
+},
+{
+"hair_hex": "#fbfaf3",
+"eye_hex": "#4e67b0",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "not of this world: witch-in-training, superhuman"
+}
+]
+},
+{
+"group": "gray",
+"keyword": "neutral",
+"pairs": [
+{
+"hair_hex": "#c9c9c4",
+"eye_hex": "#9f9f9d",
+"relationship": "same",
+"hue_steps": null,
+"personality": "always calm, logic over feeling"
+},
+{
+"hair_hex": "#9e9384",
+"eye_hex": "#736d71",
+"relationship": "same",
+"hue_steps": null,
+"personality": "warm gray hair + cold dark eyes: secret darkness behind capability"
+},
+{
+"hair_hex": "#7b8174",
+"eye_hex": "#a99e93",
+"relationship": "same",
+"hue_steps": null,
+"personality": "traditional artisan; eyes lighter than hair = delicate, darker = strength"
+},
+{
+"hair_hex": "#c9c9c4",
+"eye_hex": "#e4007f",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "gray hair amplifies the eyes; glamorous, determined"
+},
+{
+"hair_hex": "#736d71",
+"eye_hex": "#006788",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "cool collected decisive leader"
+},
+{
+"hair_hex": "#9e9384",
+"eye_hex": "#8d0063",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "superhuman strong personality; reddish gray balances eyes"
+}
+]
+},
+{
+"group": "black",
+"keyword": "will",
+"pairs": [
+{
+"hair_hex": "#4e4449",
+"eye_hex": "#24130d",
+"relationship": "same",
+"hue_steps": null,
+"personality": "firm conviction, self-affirming, stubborn to a fault"
+},
+{
+"hair_hex": "#4b2d16",
+"eye_hex": "#6b5146",
+"relationship": "same",
+"hue_steps": null,
+"personality": "dark brown instead of black: lone, not heavy, Western nuance"
+},
+{
+"hair_hex": "#000000",
+"eye_hex": "#2f2725",
+"relationship": "same",
+"hue_steps": null,
+"personality": "eyes slightly lighter than hair give softness, quiet serious"
+},
+{
+"hair_hex": "#4b2d16",
+"eye_hex": "#e95464",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "burning conviction, strong justice, protective"
+},
+{
+"hair_hex": "#24130d",
+"eye_hex": "#4052a2",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "cold, ruthless, frightening"
+},
+{
+"hair_hex": "#4e4449",
+"eye_hex": "#c0b3d3",
+"relationship": "contrast",
+"hue_steps": null,
+"personality": "stoic self-improvement, elegant, stylish"
+}
+]
+}
+]
+}

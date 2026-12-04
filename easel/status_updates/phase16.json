@@ -1,0 +1,124 @@
+{
+ "updates": [
+  {
+   "section": 2,
+   "text": "Subject descriptions and identifying features.",
+   "status": "partial",
+   "evidence": "brief.py subject fields; tests round-trip two characters in a real .easel folder and bind them to live entity ids (storage cases); three real briefs in examples/briefs. Not yet read by a builder."
+  },
+  {
+   "section": 2,
+   "text": "Character age, proportions, build, costume, and personality.",
+   "status": "partial",
+   "evidence": "artdirection derives family, heads, widths, head and eye shape from age/build/personality; test figure_op_reaches_the_target_head_count runs figure_spec through the real figure op: child 4.0 vs elder 7.2 heads from the brief alone. Builders do not consume it automatically yet."
+  },
+  {
+   "section": 2,
+   "text": "Action, expression, gaze, and story moment.",
+   "status": "partial",
+   "evidence": "stored per subject and scene, including story_template fields; gaze flows into art direction eye treatment. The head-rebuild half of the demo needs phase 13/25 wiring."
+  },
+  {
+   "section": 2,
+   "text": "Environment, time of day, atmosphere, and weather.",
+   "status": "partial",
+   "evidence": "time and weather change the plan for one fixed scene (value key, contrast limits, saturation ceiling, background detail, world palette), test direction_follows_the_brief. Scene construction does not read it yet."
+  },
+  {
+   "section": 2,
+   "text": "Camera height, viewpoint, framing, and output dimensions.",
+   "status": "partial",
+   "evidence": "brief.output_spec gives canvas, target_px, thumbnail, formats, shot and framing in one call; art direction staging carries measured shot fractions and horizon. Thumbnails, target_px and export do not read it until wired."
+  },
+  {
+   "section": 2,
+   "text": "Lighting and color intentions.",
+   "status": "partial",
+   "evidence": "stored fields drive colour.light, palette seeds and limits; artdirection.check_picture measures a picture against them, run on the ghost and Vesna PNGs. Not yet checked inside check.py."
+  },
+  {
+   "section": 2,
+   "text": "Desired degree of realism, exaggeration, and simplification.",
+   "status": "partial",
+   "evidence": "three treatment levels on one subject give monotonic, measured changes in iris, head shape, lock count and background detail (treatment_levels cases). Applied in plan data only."
+  },
+  {
+   "section": 2,
+   "text": "Required details and prohibited changes.",
+   "status": "partial",
+   "evidence": "check_change refuses a prohibited edit and names its source; removal of a required detail refused; missing_requirements catches a lost feature after a redesign; 18 planted brief defects caught. Not yet enforced when an op is applied."
+  },
+  {
+   "section": 2,
+   "text": "Relative importance of competing goals.",
+   "status": "partial",
+   "evidence": "resolve_goals decides detail vs readability by declared weights and art direction records it in focal.goal_resolution; flipping the weights flips the winner and the measured detail allocation. Only the art direction consumes it so far."
+  },
+  {
+   "section": 2,
+   "text": "All subsequent user corrections attached to the relevant entities.",
+   "status": "partial",
+   "evidence": "add_correction, corrections_for (parts via the parent chain), rebind on regeneration and supersede are tested, including across reload. Nothing re-applies them to ops until phases 13 to 17 call it."
+  },
+  {
+   "section": 3,
+   "text": "Shape language and proportion families.",
+   "status": "partial",
+   "evidence": "shape_language plus 9 proportion families with measured ranges; comic vs chibi directions on one brief produce measurably different silhouettes through the figure op. Torso tables in figure.py still limit leg fraction (figure_fit reports the gap)."
+  },
+  {
+   "section": 3,
+   "text": "Character design rules.",
+   "status": "partial",
+   "evidence": "12 relationship rules stored once and applied to every figure in a picture, tested on a second character; spirit rules replace figure rules."
+  },
+  {
+   "section": 3,
+   "text": "Eye, mouth, jaw, hand, and hair treatment.",
+   "status": "partial",
+   "evidence": "declarative per-subject treatment with DATA-sourced numbers and book eye types. Face, hand and hair builders do not read it yet, so the demo on an actual head and figure remains."
+  },
+  {
+   "section": 3,
+   "text": "Line-weight and edge conventions.",
+   "status": "partial",
+   "evidence": "line ratios, near/far, shadow/lit, taper and edge mix per direction from DATA, weights_op emits an ordinary weights op. LINE_* codes not yet parameterised by it."
+  },
+  {
+   "section": 3,
+   "text": "Value grouping and contrast limits.",
+   "status": "partial",
+   "evidence": "declared per direction; check_picture verdicts differ between a low-key and a high-key direction on the same real picture (ghost PNG)."
+  },
+  {
+   "section": 3,
+   "text": "Color relationships and saturation hierarchy.",
+   "status": "partial",
+   "evidence": "hue/tone relations, role shares and chroma ceilings per role; hierarchy checked with role masks and a planted loud background caught. Checked on synthetic masks, not yet on a scene and a portrait with real role masks."
+  },
+  {
+   "section": 3,
+   "text": "Material treatments.",
+   "status": "partial",
+   "evidence": "14-material table queried for any prop; the same table answers for staff, blade and grip. Shaders do not read it yet."
+  },
+  {
+   "section": 3,
+   "text": "Background simplification and texture density.",
+   "status": "partial",
+   "evidence": "detail_vs_subject and texture_density derived from shot, simplification, goals and weather; needs a render pass to measure on a scene."
+  },
+  {
+   "section": 3,
+   "text": "Rules for focal detail and omitted detail.",
+   "status": "partial",
+   "evidence": "focal targets, detail budget by zone and an omit list per brief. Omission is not applied to a drawing yet."
+  },
+  {
+   "section": 3,
+   "text": "Reference examples annotated by the AI with their specific purpose.",
+   "status": "partial",
+   "evidence": "annotate_reference requires purpose and what to take; queried by purpose; survives re-derive. Not yet connected to the reference op."
+  }
+ ]
+}

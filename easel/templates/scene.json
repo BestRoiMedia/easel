@@ -1,0 +1,261 @@
+{
+ "id": "scene",
+ "kind": "scene",
+ "source_spec": "TEMPLATES/costumes_props_effects_scenes.md (+ templates_measure/props marks)",
+ "provenance_rule": "a value is MEASURED when its dict carries mean/sd/n with provenance 'measured...'; bare numbers and [lo, hi] ranges are book/estimated (cites in 'source'/'provenance')",
+ "data": {
+  "template": "scene",
+  "perspective": {
+   "one_point": {
+    "vp_x_frac": [
+     0.38,
+     0.62
+    ],
+    "avoid": 0.5
+   },
+   "two_point": {
+    "vp_gap_min_W": 1.5
+   },
+   "one_point_measured": {
+    "horizon_frac": 0.4,
+    "vp_x_frac": 0.41,
+    "provenance": "measured(n=1) [FX] p25 interior; teaching diagrams 0.50 (n=2) [FX] p24"
+   },
+   "two_point_vp_gap_W": {
+    "value": 1.18,
+    "provenance": "measured(n=1) [FX] p26"
+   },
+   "three_point": {
+    "vp3_dist_min_H": 2.0
+   },
+   "cone_deg": 60,
+   "horizon_is_eye_level": true,
+   "source": "book [FX] p23-27; numbers estimated"
+  },
+  "camera": {
+   "low": {
+    "horizon_frac": [
+     0.7,
+     1.2
+    ],
+    "measured": [
+     0.85,
+     0.75
+    ],
+    "n": 2
+   },
+   "eye": {
+    "horizon_frac": [
+     0.38,
+     0.62
+    ],
+    "default": 0.4,
+    "avoid": 0.5,
+    "measured": [
+     0.5,
+     0.5,
+     0.4
+    ],
+    "n": 3
+   },
+   "high": {
+    "horizon_frac": [
+     -0.2,
+     0.3
+    ],
+    "measured": [
+     0.14
+    ],
+    "n": 1
+   },
+   "dread_interior": {
+    "horizon_frac": [
+     0.55,
+     0.65
+    ],
+    "alt_high": [
+     0.1,
+     0.2
+    ]
+   },
+   "provenance": "measured-weak per class (n<=3) [FX] p24-26, [HR] p8; bands estimated",
+   "check": {
+    "low_gt": 0.667,
+    "high_lt": 0.333
+   },
+   "source": "book [FX] p28-31; fractions estimated (ruler pending)",
+   "normal": {
+    "horizon_frac": [
+     0.5,
+     0.68
+    ],
+    "default": 0.59,
+    "source": "Fowler layout SUMMARY; construct_scene camera='normal' for new work"
+   }
+  },
+  "room": {
+   "back_wall_w_frac": [
+    0.55,
+    0.75
+   ],
+   "focal_feature_h_frac": [
+    0.25,
+    0.45
+   ],
+   "secondary": [
+    2,
+    4
+   ],
+   "spacing_cv": [
+    0.15,
+    0.6
+   ],
+   "anchored_fx_visible_min": 0.7,
+   "division_avoid": {
+    "0.5": 0.03,
+    "0.333": 0.015,
+    "0.25": 0.015
+   },
+   "source": "book [S] p229-237; CLAUDE.md; numbers estimated"
+  },
+  "values": {
+   "three": {
+    "light": [
+     0.75,
+     0.85
+    ],
+    "half": [
+     0.45,
+     0.55
+    ],
+    "dark": [
+     0.18,
+     0.28
+    ]
+   },
+   "five_extra": {
+    "accent_light": 0.92,
+    "accent_dark": 0.08,
+    "accent_max_area": 0.03
+   },
+   "largest_group": [
+    0.4,
+    0.65
+   ],
+   "horror_largest_max": 0.88,
+   "sig_mass_min": 0.015,
+   "n_max_by_range": [
+    [
+     35,
+     9
+    ],
+    [
+     55,
+     7
+    ],
+    [
+     999,
+     5
+    ]
+   ],
+   "source": "book [S] p110-125,p187-223; numbers estimated"
+  },
+  "focal": {
+   "points": [
+    0.382,
+    0.618
+   ],
+   "corner_zone": 0.08,
+   "source": "book [S] p159-160,p237"
+  },
+  "rhythm": {
+   "major_len_frac": 0.15,
+   "handoff_min": 0.25,
+   "cross_harsh_deg": [
+    70,
+    110
+   ],
+   "calm_hv_share": 0.5,
+   "source": "book [S] p144-176"
+  },
+  "balance": {
+   "centroid_max_W": 0.18,
+   "counterweight_min": 0.15,
+   "source": "book [S] p219-226"
+  },
+  "workflow": [
+   "thumb",
+   "mass_half",
+   "mass_light",
+   "mass_dark",
+   "check_masses",
+   "edges",
+   "line_persp",
+   "line_arch",
+   "props_anchors",
+   "colour_light",
+   "fx",
+   "verify_in_game"
+  ],
+  "checks": [
+   "CAMERA_HORIZON",
+   "DIVISION_EQUAL",
+   "VALUE_MASSES",
+   "VALUE_EXTREMES",
+   "EDGE_FOCUS",
+   "RHYTHM_CONTINUITY",
+   "CROSS_HARSH",
+   "CORNER_LEAD",
+   "BALANCE_WEIGHT",
+   "FOCAL_MISPLACED",
+   "FOCAL_COMPETE"
+  ],
+  "camera3d": {
+   "presets": {
+    "normal": {
+     "horizon_frac": 0.59,
+     "height_m": 1.6,
+     "provenance": "measured Fowler (layout SUMMARY: horizon normal 0.59; DATA/layout rule HL_NOT_CENTRE, pdf p13); height_m estimated standing eye"
+    },
+    "low": {
+     "horizon_frac": 0.82,
+     "height_m": 0.45,
+     "provenance": "measured Fowler (layout SUMMARY: low 0.82); height_m estimated"
+    },
+    "high": {
+     "horizon_frac": 0.17,
+     "height_m": 5.0,
+     "provenance": "measured Fowler (layout SUMMARY: high 0.17); height_m estimated"
+    },
+    "eye_legacy": {
+     "horizon_frac": 0.4,
+     "height_m": 1.6,
+     "provenance": "[FX] p25 interior, measured n=1: the older easel default; kept for documents that already use it"
+    }
+   },
+   "default_preset": "normal",
+   "note_conflict": "easel's old eye-level default 0.40 ([FX] p25, n=1) disagrees with Fowler's normal horizon 0.59 and his advice to place it lower on purpose. New work (camera3d) defaults to normal 0.59; the `construct_scene` op keeps 0.40 under camera='eye' so existing documents replay unchanged, and accepts camera='normal' for the new value.",
+   "fov_default": 50,
+   "fov_source": "estimated: stays inside the 60-degree cone [FX] p23-27 / TEMPLATES S1",
+   "wide_angle_fov": 100,
+   "cone_deg": 60,
+   "two_point_vp_gap_min_W": 1.2,
+   "vp_gap_source": "Fowler TWO_POINT_SPREAD: warn below 1.2 W (estimated threshold); measured VP gaps 0.82 W and 1.45 W on p63",
+   "horizon_centre_band": 0.03,
+   "horizon_centre_source": "Fowler HL_NOT_CENTRE: abs(horizon-0.5)>0.03",
+   "convergence_rms_tol_W": 0.008,
+   "vp_on_horizon_tol_H": 0.02,
+   "vp_agree_tol_W": 0.03,
+   "tolerances_source": "estimated, calibrated on planted fixtures in tests/test_perspective.py",
+   "contact_tol_m": 0.015,
+   "scale_ratio_tol": 0.25,
+   "figure_height_m": 1.7,
+   "figure_height_source": "estimated adult standing height",
+   "lod_px": [
+    90,
+    36
+   ],
+   "lod_source": "estimated; small-size simplification thresholds in output pixels (poker 64 px card and PROP_READ fixtures read cleanly at these cuts)"
+  }
+ }
+}

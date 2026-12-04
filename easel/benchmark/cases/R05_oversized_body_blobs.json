@@ -1,0 +1,25 @@
+{
+ "id": "R05",
+ "kind": "regression",
+ "title": "Oversized body blobs instead of constructed forms",
+ "brief": "Vesna, an adult anime heroine, standing front on, hands on hips, in a crop top, shorts and thigh boots, with readable torso and limb forms.",
+ "failure": "The body is built from big undifferentiated shapes. In Vesna v1 the torso is one black block and the shorts a hard-edged block wider than the ribcage, the head floats above a collar with no neck, and the limbs are straight even tubes. The forms read as stacked blobs, not a body with a ribcage, waist, pelvis and thigh tops.",
+ "source": {"caught_by": "Mitch, in the Kai/Vesna/Mira comparison", "version": "Vesna v1 (commit a7494ea)", "where": "WORKSPACE_ROADMAP.md ('oversized body blobs'); examples/vesna/gen_vesna.py has only that one commit", "uncertainty": "the roadmap does not say which body area Mitch meant; the failure text describes what the v1 render shows."},
+ "evidence": [
+  {"path": "examples/vesna/vesna_v1@2x.png", "shows": "the v1 render at commit a7494ea"}
+ ],
+ "replay": {"bad": {"ops": "examples/vesna/vesna_v1.ops.jsonl", "canvas": [320, 520], "ppu": 2, "seed": 7}, "note": "canvas inferred from the render size. The real seed is not recorded; 7 is a placeholder."},
+ "expected": "A body with readable construction: ribcage and pelvis as separate tilted masses joined at a waist, a neck between head and collar, thigh tops meeting at the pelvis, and limbs that taper with muscle or fabric planes. Garments follow those forms instead of replacing them.",
+ "engine_construction": true,
+ "automatic": [
+  {"id": "proportion", "kind": "engine_codes", "codes": ["PROPORTION", "LANDMARK", "LIMB_SYMMETRIC"], "applies_if": "figure", "what": "construction landmarks and proportions against the measured template", "confidence": "medium", "calibration_n": null, "limits": "not calibrated against drawings in this benchmark; measures positions on the armature; Vesna v1 was built on the template and looks wrong anyway, so this usually passes on the real defect."},
+  {"id": "mass_area", "kind": "region_mass", "max_heads2": 2.0, "what": "largest single flat-colour body or garment region, in head areas", "confidence": "low", "calibration_n": 3, "limits": "does NOT catch the real Vesna v1 defect: measured 0.58 head areas there (Kai v4 0.90, Vesna authored 0.87), all below the limit of 2.0. It only catches a drastically oversized region, so a planted test passes while the real one still needs looking."},
+  {"id": "floating_pieces", "kind": "orphan_fragments", "min_area_heads2": 0.002, "what": "pieces separated from the figure (a neck gap shows up as a detached head)", "confidence": "low", "calibration_n": 3, "limits": "the v1 neck gap is bridged by hair, so it may still show as one connected figure."}
+ ],
+ "requires_looking": ["whether the torso reads as ribcage, waist and pelvis", "neck connection", "whether limbs have form or are tubes", "whether garments follow the body", "overall silhouette at viewing size"],
+ "required_crops": [
+  {"name": "torso", "why": "ribcage to pelvis construction", "anchors": ["fig.*.waist", "body.*.waist_c"], "box_heads": [3.4, 3.4], "fallback_frac": [0.2, 0.25, 0.6, 0.4]},
+  {"name": "neck_collar", "why": "the head-to-body connection", "anchors": ["fig.*.neck", "head.*.chin"], "box_heads": [1.8, 1.4], "fallback_frac": [0.3, 0.15, 0.4, 0.2]},
+  {"name": "hips_thighs", "why": "pelvis and thigh tops", "anchors": ["fig.*.pelvis"], "box_heads": [3.4, 2.8], "offset_heads": [0, 0.5], "fallback_frac": [0.2, 0.45, 0.6, 0.35]}
+ ]
+}

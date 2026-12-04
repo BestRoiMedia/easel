@@ -1,0 +1,57 @@
+{
+ "canvas": [
+  1500,
+  1000
+ ],
+ "ops": [
+  {
+   "op": "creature",
+   "name": "eagle_perch",
+   "species": "eagle",
+   "at": [
+    300,
+    500
+   ],
+   "scale": 300,
+   "pose": "perch",
+   "expression": "alert"
+  },
+  {
+   "op": "creature",
+   "name": "eagle_flight",
+   "species": "eagle",
+   "at": [
+    960,
+    340
+   ],
+   "scale": 260,
+   "pose": "flight",
+   "yaw": 30,
+   "pitch": 14
+  },
+  {
+   "op": "creature",
+   "name": "pigeon_perch",
+   "species": "pigeon",
+   "at": [
+    320,
+    950
+   ],
+   "scale": 270,
+   "pose": "perch"
+  },
+  {
+   "op": "creature",
+   "name": "pigeon_down",
+   "species": "pigeon",
+   "at": [
+    1000,
+    790
+   ],
+   "scale": 260,
+   "pose": "downstroke",
+   "yaw": -20,
+   "pitch": 8
+  }
+ ]
+}

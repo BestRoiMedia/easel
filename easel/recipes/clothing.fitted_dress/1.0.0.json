@@ -1,0 +1,479 @@
+{
+ "id": "clothing.fitted_dress",
+ "version": "1.0.0",
+ "domain": "clothing",
+ "title": "Fitted garment built from the body surface, with drapery",
+ "summary": "A garment from the garment op over a rigged body, folds from the drapery op. The neckline dips at the sternum and shading follows the garment's folds (R06).",
+ "canvas": {
+  "w": "=w",
+  "h": "=root_y+hu*4.6",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {},
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "w": {
+   "type": "number",
+   "default": 420,
+   "min": 240,
+   "max": 900,
+   "source": "estimated",
+   "note": ""
+  },
+  "cx": {
+   "type": "number",
+   "default": 210,
+   "min": 60,
+   "max": 900,
+   "source": "estimated",
+   "note": ""
+  },
+  "root_y": {
+   "type": "number",
+   "default": 320,
+   "min": 120,
+   "max": 700,
+   "source": "estimated",
+   "note": ""
+  },
+  "hu": {
+   "type": "number",
+   "default": 70,
+   "min": 30,
+   "max": 140,
+   "source": "estimated",
+   "note": ""
+  },
+  "build": {
+   "type": "enum",
+   "default": "heroine_avg",
+   "source": "book",
+   "note": "",
+   "values": [
+    "heroine_avg",
+    "hero_avg"
+   ]
+  },
+  "style": {
+   "type": "enum",
+   "default": "anime",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "anime",
+    "hero"
+   ]
+  },
+  "yaw": {
+   "type": "number",
+   "default": 15,
+   "min": -60,
+   "max": 60,
+   "source": "estimated",
+   "note": "R06 dip follows the sternum only in the rig's near front range"
+  },
+  "garment": {
+   "type": "enum",
+   "default": "dress",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "dress",
+    "blouse",
+    "tee",
+    "robe",
+    "coat"
+   ]
+  },
+  "bottom": {
+   "type": "enum",
+   "default": "skirt",
+   "source": "choice",
+   "note": "for tops: a top alone leaves the hips uncovered, which reads as the unfinished underlayer. Dress, robe, coat ignore it",
+   "values": [
+    "none",
+    "skirt",
+    "trousers"
+   ]
+  },
+  "neck_shape": {
+   "type": "enum",
+   "default": "scoop",
+   "source": "choice",
+   "note": "",
+   "values": [
+    "scoop",
+    "v",
+    "square",
+    "sweetheart"
+   ]
+  },
+  "neck_depth": {
+   "type": "number",
+   "default": 0.35,
+   "min": 0.1,
+   "max": 0.7,
+   "source": "estimated",
+   "note": "fraction of the chest"
+  },
+  "skin": {
+   "type": "color",
+   "default": "#e9c8ae",
+   "source": "choice",
+   "note": ""
+  },
+  "cloth": {
+   "type": "color",
+   "default": "#4a669c",
+   "source": "choice",
+   "note": ""
+  },
+  "trim": {
+   "type": "color",
+   "default": "#b98b5a",
+   "source": "choice",
+   "note": ""
+  },
+  "key_x": {
+   "type": "number",
+   "default": -0.55,
+   "min": -1,
+   "max": 1,
+   "source": "choice",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette, layers (body under costume), rig, key",
+   "check": "costume layer is above body",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "skin": {
+       "base": "=skin",
+       "shadow": "=mix(skin,'#a8505a',.3)"
+      },
+      "cloth": {
+       "base": "=cloth",
+       "shadow": "=mix(cloth,'#000000',.32)",
+       "deep": "=mix(cloth,'#000000',.5)",
+       "lining": "=trim",
+       "line": "=mix(cloth,'#000000',.55)"
+      },
+      "cloth2": {
+       "base": "=trim",
+       "shadow": "=mix(trim,'#000000',.3)"
+      }
+     }
+    },
+    {
+     "op": "layer",
+     "name": "body",
+     "kind": "vector"
+    },
+    {
+     "op": "layer",
+     "name": "costume",
+     "kind": "vector"
+    },
+    {
+     "op": "light_guide",
+     "id": "key",
+     "as": "key",
+     "dir": [
+      "=key_x",
+      -0.75,
+      0.6
+     ]
+    },
+    {
+     "op": "figure",
+     "name": "{{p}}a",
+     "root": [
+      "=cx",
+      "=root_y"
+     ],
+     "hu": "=hu",
+     "build": "=build",
+     "style": "=style",
+     "layer": "pose",
+     "rig": {
+      "yaw": "=yaw"
+     }
+    }
+   ]
+  },
+  {
+   "id": "body",
+   "title": "Body under the garment",
+   "check": "anatomy is right before cloth covers it",
+   "ops": [
+    {
+     "op": "body",
+     "figure": "{{p}}a",
+     "marks": false
+    }
+   ]
+  },
+  {
+   "id": "garment",
+   "title": "Garment panels, neckline, seams",
+   "check": "neckline dips at the sternum; no exposed torso; sleeves connect at the armhole",
+   "ops": [
+    {
+     "op": "garment",
+     "figure": "{{p}}a",
+     "id": "{{p}}g",
+     "type": "=garment",
+     "layer": "costume",
+     "fill": "cloth",
+     "line": "ink",
+     "fit": "fitted",
+     "drape": true,
+     "neckline": {
+      "shape": "=neck_shape",
+      "depth": "=neck_depth"
+     }
+    },
+    {
+     "$if": "garment in ['blouse','tee'] and bottom != 'none'",
+     "then": [
+      {
+       "op": "garment",
+       "figure": "{{p}}a",
+       "id": "{{p}}gb",
+       "type": "=bottom",
+       "layer": "costume",
+       "fill": "cloth2",
+       "line": "ink",
+       "fit": "fitted",
+       "drape": true,
+       "over": [
+        "{{p}}g"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drapery",
+   "title": "Folds with causes, lit from the same key",
+   "check": "folds radiate from tension points; the hem is not ruled",
+   "ops": [
+    {
+     "op": "drapery",
+     "garment": "{{p}}g",
+     "highlight": true
+    }
+   ]
+  },
+  {
+   "id": "lights",
+   "title": "Key on the body shapes",
+   "check": "light direction agrees between skin and cloth",
+   "ops": [
+    {
+     "op": "light_pass",
+     "id": "{{p}}body_lp",
+     "layers": [
+      "body"
+     ],
+     "treatment": "cel",
+     "cast": false,
+     "contact": false
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "front_quarter",
+   "params": {
+    "yaw": 15
+   }
+  },
+  {
+   "name": "turned",
+   "params": {
+    "yaw": 35
+   }
+  },
+  {
+   "name": "other_way",
+   "params": {
+    "yaw": -25
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "key_x": -0.55
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "key_x": 0.55
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "figure",
+   "body",
+   "garment",
+   "drapery",
+   "light_guide",
+   "light_pass"
+  ],
+  "templates": [
+   "templates/garments.json",
+   "templates/folds.json"
+  ],
+  "recipes": [
+   "bodies.standing_figure"
+  ]
+ },
+ "assumptions": [
+  "Mid-weight woven cloth; for armour or knits set the garment material in a later version.",
+  "Head is the mannequin: compose a head recipe on top."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Garment panels and coverage are computed from the body surface; neckline checks GARMENT_NECKLINE_STERNUM",
+    "source": "garment.py, checks/garment.py",
+    "kind": "code"
+   },
+   {
+    "text": "Fold families and hem behaviour",
+    "source": "DATA/costumes; NOTES_costumes_weapons.md",
+    "kind": "book"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "neck depth .1-.7",
+    "basis": "held-out renders"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Cloth is two tone with a deep shadow",
+    "why": "reads like painted cloth, matches the anime line"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "off_sternum_neckline",
+   "what": "The neckline does not sit on the sternum: it slides toward one shoulder.",
+   "cause": "Neckline placed by hand or offset off the centre line.",
+   "correction": "Keep the neckline on the sternum (neck_off 0); the garment op checks GARMENT_NECKLINE_STERNUM.",
+   "evidence": [
+    "benchmark/evidence/R06_neckline_bodice/vesna_authored_v1.png"
+   ],
+   "benchmark": "R06",
+   "reproducible": false,
+   "detector": {
+    "kind": "engine_codes",
+    "absent": [
+     "GARMENT_NECKLINE_STERNUM"
+    ]
+   },
+   "note": "the garment op's neckline always sits on the sternum, so this recipe cannot render the defect; engine test test_garment plants it; the paired authored example is heads.authored_bust diagonal_neckline"
+  },
+  {
+   "id": "flat_shading",
+   "what": "The bodice shading shows forms the garment does not have.",
+   "cause": "Painted over the garment without following the folds.",
+   "correction": "Drapery drives the shade; do not hand-paint on top of it.",
+   "evidence": [
+    "benchmark/evidence/R04_helmet_ribbon_hair/mira_corrected.png"
+   ],
+   "benchmark": "R06",
+   "reproducible": false,
+   "detector": null,
+   "note": "prevented by construction in this recipe (drapery drives the shade)"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "coat_man",
+    "params": {
+     "garment": "coat",
+     "build": "hero_avg",
+     "style": "hero",
+     "cloth": "#3a4a46",
+     "trim": "#8a7a55",
+     "skin": "#c8a085",
+     "yaw": 25
+    }
+   },
+   {
+    "name": "robe_turned",
+    "params": {
+     "garment": "robe",
+     "yaw": -30,
+     "cloth": "#7a2f3c",
+     "trim": "#d8b35a",
+     "skin": "#7c5238"
+    }
+   },
+   {
+    "name": "blouse_v",
+    "params": {
+     "garment": "blouse",
+     "neck_shape": "v",
+     "neck_depth": 0.5,
+     "yaw": 35,
+     "cloth": "#e0d8c8",
+     "trim": "#2c3e5c",
+     "skin": "#f2d7c5"
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes",
+    "ignore": [
+     "PROPORTION"
+    ]
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {}
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

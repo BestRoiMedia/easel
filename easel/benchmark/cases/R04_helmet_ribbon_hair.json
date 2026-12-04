@@ -1,0 +1,25 @@
+{
+ "id": "R04",
+ "kind": "regression",
+ "title": "Helmet hair and ribbon hair",
+ "brief": "A woman with long hair falling past her shoulders, three-quarter view: visible locks from a real hairline, volume at the crown, overlapping front locks.",
+ "failure": "Two opposite hair mistakes. Helmet: the crown is one flat cap with a smooth, unbroken outline and at most a few notches, as if the head wore a helmet, with hair hanging in two curtains beside it (Vesna v1, and the roadmap's 'flat helmet hair'). Ribbon: the hair is built from separate thin, even-width strips that sit on top of the figure, cross the arm or background without coming from the hair mass, and read like ribbons rather than hair (visible in Mira's corrected scene and the thin curves on Vesna's authored portrait).",
+ "source": {"caught_by": "Mitch, in the Kai/Vesna/Mira comparison; GPT's review notes", "version": "Vesna v1; Mira corrected", "where": "WORKSPACE_ROADMAP.md ('flat helmet hair'; review of AI drawing sessions); SPEC_AUTONOMOUS.md section 19 ('Detection of detached ribbons, repeated spikes, and helmet-like masses')", "uncertainty": "the review notes name the defects but do not say exactly which image each referred to; the images below are the clearest examples found, chosen by the agent that built this benchmark."},
+ "evidence": [
+  {"path": "examples/vesna/vesna_v1@2x.png", "shows": "helmet crown with a smooth cap and a small jagged fringe, hair in two flat curtains"},
+  {"path": "benchmark/evidence/R04_helmet_ribbon_hair/mira_corrected.png", "shows": "copied from Mira's files: thin strands crossing the arm and shoulder that look stuck on, despite the improved overall hair shape"},
+  {"path": "examples/vesna/vesna_authored_v1.png", "shows": "smooth skull cap and two thin wisps floating over the background"},
+  {"path": "benchmark/evidence/R06_neckline_bodice/r5_final_full.png", "shows": "the later Vesna round for comparison: locks at the fringe, fuller mass"}
+ ],
+ "expected": "Hair is built as volume: a mass that sits on the skull with a real crown, a hairline with locks that rise from a parting, front locks overlapping the face edge, and thin strands that clearly root in the mass and taper. No smooth cap and no loose strips.",
+ "automatic": [
+  {"id": "helmet", "kind": "hair_helmet", "what": "smooth crown outline with few lock divisions above the eye line", "confidence": "low", "calibration_n": 3, "limits": "n=3, thresholds picked on those: Vesna v1 WARN (roughness 0.37, divisions 11.2), Kai v4 PASS (0.87, 22.5), Vesna authored PASS only narrowly (0.50, 18.0) although its cap is also smooth. Needs a palette colour named hair and a head anchor. Roughness alone cannot tell a designed smooth bob from a helmet."},
+  {"id": "ribbons", "kind": "hair_ribbon", "count_warn": 3, "what": "long thin hair-coloured pieces", "confidence": "low", "calibration_n": 3, "limits": "weak: measured counts on real drawings are 0 (Vesna v1), 1 (Kai v4), 1 (Vesna authored, despite its visible thin wisps), all below the count of 3, so it does not fire on the real examples and catches only drastic strip-built hair (planted test). Long thin hair can be correct; this shows where to look."}
+ ],
+ "requires_looking": ["crown volume and whether the head reads as having a skull under the hair", "hairline and parting logic", "whether strands attach to the mass and taper", "whether locks follow a flow rather than a pattern", "silhouette at viewing size"],
+ "required_crops": [
+  {"name": "crown", "why": "helmet is read here", "anchors": ["head.*.crown", "fig.*.crown"], "box_heads": [2.0, 1.2], "offset_heads": [0, 0.25], "fallback_frac": [0.25, 0.1, 0.5, 0.3]},
+  {"name": "hairline_fringe", "why": "where locks should rise from a parting", "anchors": ["head.*.hairline", "face.*.brow_c"], "box_heads": [1.8, 1.1], "fallback_frac": [0.3, 0.2, 0.4, 0.2]},
+  {"name": "hair_and_shoulder", "why": "ribbon strands cross the shoulder and arm here", "anchors": ["fig.*.neck", "head.*.chin"], "box_heads": [3.2, 2.4], "offset_heads": [0, 0.3], "fallback_frac": [0.1, 0.4, 0.8, 0.45]}
+ ]
+}

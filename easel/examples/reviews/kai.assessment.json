@@ -1,0 +1,106 @@
+{
+ "schema": "easel.benchmark.assessment/1",
+ "case": "kai_v7",
+ "status": "reviewed",
+ "reviewer": {
+  "kind": "ai",
+  "name": "claude-opus-5.5 (easel phase 23 agent, read every page)"
+ },
+ "looked_at": [
+  "p01_full.png",
+  "p02_00_overview.png",
+  "p03_01_face.png",
+  "p04_02_hand_1.png",
+  "p05_03_hand_2.png",
+  "p06_04_grip_1.png",
+  "p07_05_hips.png",
+  "p08_06_neck_shoulders.png",
+  "p09_07_overlap_pants_all_sash.png",
+  "p10_08_clothing_pants_all.png",
+  "p11_09_sizes.png",
+  "p12_10_values.png",
+  "p13_11_passes.png",
+  "p14_12_construction.png",
+  "p15_13_alpha.png",
+  "p16_exports.png",
+  "p17_corrections_1.png"
+ ],
+ "dimensions": {
+  "construction": {
+   "judgement": "flawed",
+   "evidence": "Pelvis notch and legs on the hips page do not describe a body under the trousers, and neither hand has a thumb.",
+   "confidence": "high"
+  },
+  "readability": {
+   "judgement": "mostly_sound",
+   "evidence": "Silhouette and 64 px views read as a staff fighter; the oversized hair competes.",
+   "confidence": "high"
+  },
+  "appeal": {
+   "judgement": "mostly_sound",
+   "evidence": "The face has charm and the staff diagonal is energetic; the stiff legs and hair banner weaken it.",
+   "confidence": "medium"
+  },
+  "finish": {
+   "judgement": "flawed",
+   "evidence": "Stray ink strokes and knotted line joins at the hips, and the framing cuts off the feet and the hair.",
+   "confidence": "high"
+  }
+ },
+ "regression": null,
+ "section44": {
+  "Does it satisfy the request?": {
+   "answer": "no",
+   "note": "The brief asks for a full figure braced low with the ponytail whipping behind her. The boots are cut off by the bottom edge and the ponytail and staff are cut by the right edge, and the stance is wide but the hips sit high rather than low."
+  },
+  "Does the character read clearly?": {
+   "answer": "yes",
+   "note": "Silhouette and value pages show a fighter with a staff at a glance; the pose reads in black even at 64 px, although the hair is an oversized mass."
+  },
+  "Are the pose and expression convincing?": {
+   "answer": "partly",
+   "note": "The face carries a focused, determined look and the eyes agree, but the body is stiff and the wide stance has no bend to show weight going low."
+  },
+  "Are anatomy and perspective coherent?": {
+   "answer": "partly",
+   "note": "Arms and shoulders hold together, but the legs are very long against the torso and the trouser notch below the sash does not describe a pelvis; the pelvis construction sits well above it."
+  },
+  "Are clothing fit and coverage correct?": {
+   "answer": "partly",
+   "note": "The vest and cuffs fit, but the trouser crotch is a pointed flap below the sash and the red pouch rides on the thigh with no strap or weight."
+  },
+  "Are hands and contacts believable?": {
+   "answer": "no",
+   "note": "Neither hand has a readable thumb; the fingers are identical capsules, and the lower hand has a second row of fingertips that makes no anatomical sense even though the staff itself is gripped."
+  },
+  "Do hair and fabric describe volume?": {
+   "answer": "partly",
+   "note": "Hair has highlight and shadow shapes near the head, but the ponytail becomes a flat oversized banner that loses volume as it runs off the canvas; the trousers barely describe the legs."
+  },
+  "Are light, shadow, and materials consistent?": {
+   "answer": "yes",
+   "note": "The lighting pass puts shadow on the same side of the head, torso and legs, and the cel values stay consistent across materials."
+  },
+  "Does the scene have a clear hierarchy?": {
+   "answer": "partly",
+   "note": "The face and staff lead the eye, but the cropped hair mass at the right edge is the largest dark shape and pulls attention off the figure."
+  },
+  "Are unintended gaps, tangencies, or clipping errors visible?": {
+   "answer": "yes",
+   "note": "Yes, they are visible: ink knots and a pale sliver where trousers, sash and pouch meet, a stray diagonal stroke in the thigh, and the canvas edge clipping the feet."
+  },
+  "Does it work at the intended viewing size?": {
+   "answer": "yes",
+   "note": "At the 512 px target from the brief, the character and staff are clear; at 48 and below the staff breaks up, but that is smaller than the target."
+  },
+  "Do the exports match the working document?": {
+   "answer": "yes",
+   "note": "The difference panel is black for the PNG, and the readback column shows a match for each raster and layered format."
+  },
+  "Have later edits preserved earlier corrections?": {
+   "answer": "no",
+   "note": "The ponytail leaves the back of the head at about brow height with no tie, not at a crown tie point, and the thumb requested in round three cannot be found on either hand."
+  }
+ },
+ "limits": "One static view. The two corrections have no entities in this document, so the corrections page could only show the whole figure and c1/c2 were judged from the hand and overview pages. Likeness to the bible was not checked. Appeal is one reader's response. The hair pose in motion cannot be judged from a still."
+}

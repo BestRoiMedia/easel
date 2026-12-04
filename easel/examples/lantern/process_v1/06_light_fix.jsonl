@@ -1,0 +1,12 @@
+{"op":"palette","colors":{"iron":"#625c72"},"label":"lighter_iron"}
+{"op":"highlight","source":"flats","kind":"band","size":0.1,"regions":["cap"],"light":[0,1],"color":"glow","opacity":0.85,"id":"cap_bounce","label":"bounce_from_glass"}
+{"op":"edit","target":"handle","set":{"color":"iron.light","weight":2.2}}
+{"op":"edit","target":"knob","set":{"gesture":{"r":[3.8,4.1],"c":[153,183]}}}
+{"op":"recolor","layer":"flats","region":"front","color":"wood"}
+{"op":"recolor","layer":"flats","region":"bracket_l","color":"wood"}
+{"op":"recolor","layer":"flats","region":"bracket_r","color":"wood"}
+{"op":"shade","source":"flats","mode":"two_tone","amount":0.42,"deep":0.14,"regions":["front"],"id":"front_shade"}
+{"op":"glow","layer":"flame","id":"front_light","at":[120,213],"r":78,"color":"glow","rings":6,"opacity":0.38,"squash":0.24,"clip":["front"]}
+{"op":"recolor","layer":"flats","region":"glass","color":"glass.shadow"}
+{"op":"edit","target":"flame","set":{"shape":{"points":[[120,124],[126.5,143],[126,156],[120,163.5],[114,156],[113.5,143]]}}}
+{"op":"edit","target":"flame_core","set":{"shape":{"points":[[120,139],[123.5,151],[120,160],[116.5,151]]}}}

@@ -1,0 +1,11 @@
+# easel ops squashed from /private/tmp/claude-501/poker/poker.easel @ 6efa0ec45e: easel.py new DOC --w 100.0 --h 210.0 --ppu 3.0 --seed 4; easel.py batch DOC THIS_FILE
+{"op":"palette","colors":{"ink":"#1a1418","iron":{"base":"#67626f","shadow":"#3b3744"},"brass":"#c3913a","leather":{"base":"#86532f","shadow":"#64402a"},"rust":"#9a4a26","steel":"#9aa3ad"},"label":"palette"}
+{"op":"light","dir":[-0.6,-0.8]}
+{"op":"weights","outer":3.0,"inner":1.8,"detail":1.0,"hair":0.6}
+{"op":"weapon","layer":"poker","id":"poker","axis":[[40,14],[52,196]],"band_color":"brass","edge_color":"iron.light","parts":[{"part":"pommel","id":"ring","len":0.09,"width":0.045,"shape":"ring","material":"brass","color":"brass"},{"part":"grip","len":0.2,"width":0.034,"material":"leather_wrap","color":"leather","wrap":"spiral"},{"part":"shaft","len":0.57,"width":[0.03,0.026],"material":"blackened","color":"iron"},{"part":"head","len":0.15,"width":0.03,"shape":"hook","material":"blackened","color":"iron"}],"label":"poker"}
+{"op":"forms_to_flats","layer":"flats","sources":["poker"]}
+{"op":"layer","name":"weapon_detail","clip":true,"above":"flats"}
+{"op":"texture","kind":"speckle","source":"flats","regions":["poker_shaft","poker_head"],"spacing":3,"density":0.55,"r":0.8,"color":"rust","layer":"rust"}
+{"op":"rim","source":"flats","width":0.12,"color":"steel","regions":["poker_shaft","poker_head","poker_grip","poker_ring"],"silhouette_only":true,"id":"rim_edge","opacity":0.9}
+{"op":"rim","source":"flats","width":0.1,"color":"steel","light":[0.6,0.8],"regions":["poker_shaft","poker_head","poker_ring"],"silhouette_only":true,"id":"rim_bounce","opacity":0.55}
+{"op":"ink_forms","layer":"ink","sources":["poker"],"kick":0.4,"outer":2.0,"inner":1.2}

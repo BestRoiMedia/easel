@@ -1,0 +1,273 @@
+{
+ "canvas": [
+  1300,
+  900
+ ],
+ "ops": [
+  {
+   "op": "camera3d",
+   "name": "cam",
+   "eye": [
+    30,
+    22,
+    -70
+   ],
+   "height": 22,
+   "yaw": -24,
+   "pitch": -3,
+   "fov": 72,
+   "horizon_frac": 0.46,
+   "horizon_locked": true
+  },
+  {
+   "op": "land_env",
+   "camera": "cam",
+   "time": "night",
+   "season": "winter",
+   "haze_m": 900
+  },
+  {
+   "op": "sky3d",
+   "camera": "cam",
+   "seed": 3
+  },
+  {
+   "op": "cloud3d",
+   "camera": "cam",
+   "name": "drift",
+   "kind": "stratus",
+   "alt": 2200,
+   "at": [
+    -2000,
+    6000
+   ],
+   "size": [
+    2600,
+    400
+   ],
+   "count": 3,
+   "spread": [
+    7000,
+    2500
+   ],
+   "seed": 5
+  },
+  {
+   "op": "terrain3d",
+   "camera": "cam",
+   "name": "land",
+   "seed": 31,
+   "base": 6,
+   "hills": [
+    {
+     "at": [
+      -40,
+      60
+     ],
+     "h": -24,
+     "r": [
+      95,
+      62
+     ],
+     "rot": -20
+    },
+    {
+     "at": [
+      120,
+      30
+     ],
+     "h": 22,
+     "r": [
+      70,
+      110
+     ]
+    },
+    {
+     "at": [
+      -180,
+      80
+     ],
+     "h": 26,
+     "r": [
+      60,
+      110
+     ]
+    }
+   ],
+   "ridges": [
+    {
+     "line": [
+      [
+       -1400,
+       540
+      ],
+      [
+       -500,
+       760
+      ],
+      [
+       200,
+       620
+      ],
+      [
+       1100,
+       720
+      ]
+     ],
+     "h": 230,
+     "r": 320,
+     "rough": 0.6,
+     "wl": 320
+    },
+    {
+     "line": [
+      [
+       -900,
+       560
+      ],
+      [
+       -200,
+       640
+      ],
+      [
+       600,
+       580
+      ]
+     ],
+     "h": 70,
+     "r": 130,
+     "rough": 0.5
+    }
+   ],
+   "noise": [
+    {
+     "amp": 0.8,
+     "wl": 20
+    },
+    {
+     "amp": 0.3,
+     "wl": 6
+    }
+   ],
+   "water": {
+    "level": 0
+   },
+   "beach_m": 0.5,
+   "snowline": 3,
+   "tuft_spacing": 44
+  },
+  {
+   "op": "scatter3d",
+   "camera": "cam",
+   "name": "pines",
+   "kind": "tree",
+   "species": {
+    "pine": 1
+   },
+   "region": [
+    [
+     -280,
+     -40
+    ],
+    [
+     220,
+     -60
+    ],
+    [
+     280,
+     340
+    ],
+    [
+     -360,
+     380
+    ]
+   ],
+   "count": 90,
+   "spacing": 12,
+   "h": [
+    10,
+    22
+   ],
+   "seed": 8
+  },
+  {
+   "op": "rock3d",
+   "camera": "cam",
+   "name": "shorerock",
+   "at": [
+    -30,
+    3
+   ],
+   "size": [
+    9,
+    4,
+    6
+   ],
+   "seed": 2,
+   "fracture": 2,
+   "moss": 0
+  },
+  {
+   "op": "tree3d",
+   "camera": "cam",
+   "name": "bare1",
+   "species": "oak",
+   "at": [
+    34,
+    2
+   ],
+   "h": 12,
+   "seed": 8
+  },
+  {
+   "op": "site3d",
+   "camera": "cam",
+   "name": "cabin",
+   "at": [
+    -6,
+    -36
+   ],
+   "rot": -24,
+   "w": 7,
+   "d": 5.5,
+   "h": 2.6,
+   "bays": {
+    "n": 3,
+    "door": 1
+   },
+   "roof": {
+    "pitch": 45
+   },
+   "chimney": {
+    "x": 1.8,
+    "z": 2.1
+   },
+   "wall_material": "wood",
+   "materials": {
+    "wood": "#8a6a48",
+    "shingle": "#6f6a78"
+   }
+  },
+  {
+   "op": "story3d",
+   "camera": "cam",
+   "name": "details",
+   "brief": "a warm home to come back to, safe shelter",
+   "site": "cabin"
+  },
+  {
+   "op": "water3d",
+   "camera": "cam",
+   "name": "lake",
+   "terrain": "land",
+   "level": 0,
+   "chop": 0.12,
+   "foam": 0.1,
+   "swell": [
+    0.3,
+    1.0
+   ],
+   "seed": 2
+  }
+ ]
+}

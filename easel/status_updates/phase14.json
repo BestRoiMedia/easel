@@ -1,0 +1,76 @@
+{
+ "updates": [
+  {
+   "section": 19,
+   "text": "Skull clearance, hairline, parting, roots, and growth direction.",
+   "status": "done",
+   "evidence": "hair.Scalp: bald skull + clearance shell per style (T11.1 vol_top/side/back), hairline_fn per style, part in deg, per-lock root on the scalp and growth flow lines on the crown (cap_flow). test_hair t_construction, clearance check HAIR_NO_CLEARANCE; reviewed in front/3-4/profile across yaws"
+  },
+  {
+   "section": 19,
+   "text": "Overall mass and silhouette before strands.",
+   "status": "done",
+   "evidence": "each mass is one fitted contour built from its locks (ring_path) and painted once with one outline; model.silhouette reported; locks are cuts in the mass. Reviewed on 12 styles"
+  },
+  {
+   "section": 19,
+   "text": "Large masses, secondary clumps, and selective accents.",
+   "status": "done",
+   "evidence": "model tiers {primary, secondary, accent} reported per style; divisions (hd_ items) for secondary clumps, capped per mass (max_div); sheens/ring/flyaways as accents; test tier_counts_reported_each_style"
+  },
+  {
+   "section": 19,
+   "text": "Locks with controllable thickness, cross-section, bend, curl, and taper.",
+   "status": "done",
+   "evidence": "lock params w, thick (cross-section: visible width sqrt(flat^2+section^2), never below thick), twist, bend, curl, wave, root/belly/tip/end_w, bias; each lock is a named curves PATH (lock_path). Sweep test t_locks"
+  },
+  {
+   "section": 19,
+   "text": "Explicit overlap relationships.",
+   "status": "done",
+   "evidence": "model.overlaps (lock and mass upper/lower), hair_query op answers a_over_b, hair.overlap edits z order; test t_overlap"
+  },
+  {
+   "section": 19,
+   "text": "Gravity, wind, and contact.",
+   "status": "done",
+   "evidence": "Scalp.fall integrates in world space: world-down gravity under head roll, wind vector, skull collision, shoulder contact points reported; tests wind_three_directions, gravity_is_world_down_under_roll, shoulder_contact_reported; reviewed under 3 wind directions"
+  },
+  {
+   "section": 19,
+   "text": "Bangs wrapping around the forehead.",
+   "status": "done",
+   "evidence": "fringe locks on the shell with soft limb clamp, far half dropped past 54 deg; tips follow yaw and pitch; bang cast on face; test fringe_tips_follow_yaw"
+  },
+  {
+   "section": 19,
+   "text": "Curls, braids, buns, ponytails, short cuts, and varied textures.",
+   "status": "done",
+   "evidence": "12 styles: long_swept, curtain, bob, short, pixie, spiky, bun, ponytail (twin, jagged), braids, curly, coily, locs; test eleven_styles_build_across_five_yaws, reviewed front/3-4/profile"
+  },
+  {
+   "section": 19,
+   "text": "Surface-following highlights.",
+   "status": "done",
+   "evidence": "sheen_for picks the stretch of each lock whose shell normal meets the half vector; angel ring on the shell broken at lock edges; both rebuilt on update; tests highlights_sit_on_their_locks, highlights_follow_yaw, highlight_follows_update"
+  },
+  {
+   "section": 19,
+   "text": "Controlled flyaways.",
+   "status": "done",
+   "evidence": "hair.flyaways n/seed/zones; tests flyaway_count_controlled, flyaway_seed_changes_placement, flyaway_zones_controlled"
+  },
+  {
+   "section": 19,
+   "text": "Detection of detached ribbons, repeated spikes, and helmet-like masses.",
+   "status": "done",
+   "evidence": "checks/hair.py HAIR_DETACHED_LOCK, HAIR_REPEATED_SPIKES, HAIR_HELMET, HAIR_NO_CLEARANCE, HAIR_NO_TIERS; planted defects in test_hair t_detectors flag, real styles pass"
+  },
+  {
+   "section": 19,
+   "text": "Hair edits that preserve attachment and character identity.",
+   "status": "done",
+   "evidence": "hair_edit op rebuilds in place and verifies roots (HAIR_EDIT_ROOT_MOVED) and silhouette IoU (HAIR_EDIT_IDENTITY); update on the head op or one lock item (mira_lk_<lock>) rebuilds mass, divisions, shades and highlights; tests t_edits"
+  }
+ ]
+}

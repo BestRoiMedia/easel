@@ -1,0 +1,414 @@
+{
+ "pen": 1,
+ "w": 320,
+ "h": 280,
+ "seed": 4,
+ "lint_ignore": [
+  "NEAR_MISS"
+ ],
+ "light": [
+  -0.6,
+  -0.8
+ ],
+ "silhouette": false,
+ "palette": {
+  "ink": "#1d1520",
+  "paper": "#f6efdf",
+  "wood": "#b9733b",
+  "stone": "#8f8b9e",
+  "cloth": "#d9534a",
+  "plum": "#8a4f9e"
+ },
+ "weights": {
+  "outer": 5,
+  "inner": 2.4,
+  "detail": 1.3,
+  "hair": 0.8
+ },
+ "parts": [
+  {
+   "id": "brush_ink",
+   "stroke": {
+    "points": [
+     [
+      20,
+      24
+     ],
+     [
+      70,
+      14
+     ],
+     [
+      130,
+      32
+     ],
+     [
+      190,
+      20
+     ]
+    ],
+    "weight": 7,
+    "brush": "ink",
+    "pressure": [
+     0.6,
+     1,
+     0.9,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "brush_marker",
+   "stroke": {
+    "points": [
+     [
+      20,
+      50
+     ],
+     [
+      70,
+      40
+     ],
+     [
+      130,
+      58
+     ],
+     [
+      190,
+      46
+     ]
+    ],
+    "weight": 7,
+    "brush": "marker",
+    "pressure": [
+     0.6,
+     1,
+     0.9,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "brush_dry",
+   "stroke": {
+    "points": [
+     [
+      20,
+      76
+     ],
+     [
+      70,
+      66
+     ],
+     [
+      130,
+      84
+     ],
+     [
+      190,
+      72
+     ]
+    ],
+    "weight": 7,
+    "brush": "dry",
+    "pressure": [
+     0.6,
+     1,
+     0.9,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "brush_pencil",
+   "stroke": {
+    "points": [
+     [
+      20,
+      102
+     ],
+     [
+      70,
+      92
+     ],
+     [
+      130,
+      110
+     ],
+     [
+      190,
+      98
+     ]
+    ],
+    "weight": 3,
+    "brush": "pencil",
+    "pressure": [
+     0.6,
+     1,
+     0.9,
+     0.5
+    ]
+   }
+  },
+  {
+   "id": "sw_hatch",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     12,
+     130,
+     58,
+     58
+    ],
+    "r": 6,
+    "wobble": 0.6
+   },
+   "fill": "paper",
+   "shade": {
+    "cel": 0.0
+   },
+   "line": "inner",
+   "silhouette": false,
+   "hatch": {
+    "where": "all",
+    "angle": 45,
+    "spacing": 4
+   }
+  },
+  {
+   "id": "sw_cross",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     80,
+     130,
+     58,
+     58
+    ],
+    "r": 6,
+    "wobble": 0.6
+   },
+   "fill": "paper",
+   "shade": {
+    "cel": 0.0
+   },
+   "line": "inner",
+   "silhouette": false,
+   "hatch": {
+    "where": "all",
+    "angle": 45,
+    "spacing": 4,
+    "cross": true
+   }
+  },
+  {
+   "id": "sw_stipple",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     148,
+     130,
+     58,
+     58
+    ],
+    "r": 6,
+    "wobble": 0.6
+   },
+   "fill": "paper",
+   "shade": {
+    "cel": 0.0
+   },
+   "line": "inner",
+   "silhouette": false,
+   "stipple": {
+    "where": "all",
+    "spacing": 3,
+    "r": 0.6
+   }
+  },
+  {
+   "id": "sw_wood",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     12,
+     198,
+     58,
+     58
+    ],
+    "r": 6,
+    "wobble": 0.6
+   },
+   "fill": "wood",
+   "shade": {
+    "cel": 0.0
+   },
+   "line": "inner",
+   "silhouette": false,
+   "texture": {
+    "type": "wood",
+    "spacing": 4.5,
+    "knots": 1
+   }
+  },
+  {
+   "id": "sw_stone",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     80,
+     198,
+     58,
+     58
+    ],
+    "r": 6,
+    "wobble": 0.6
+   },
+   "fill": "stone",
+   "shade": {
+    "cel": 0.0
+   },
+   "line": "inner",
+   "silhouette": false,
+   "texture": {
+    "type": "stone",
+    "cracks": 3,
+    "pits": 5
+   }
+  },
+  {
+   "id": "sw_cloth",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     148,
+     198,
+     58,
+     58
+    ],
+    "r": 6,
+    "wobble": 0.6
+   },
+   "fill": "cloth",
+   "shade": {
+    "cel": 0.0
+   },
+   "line": "inner",
+   "silhouette": false,
+   "texture": {
+    "type": "cloth",
+    "pins": [
+     [
+      158,
+      206,
+      55
+     ],
+     [
+      198,
+      208,
+      120
+     ]
+    ],
+    "count": 3,
+    "length": 0.7
+   }
+  },
+  {
+   "id": "cel_ball",
+   "shape": {
+    "type": "ellipse",
+    "c": [
+     262,
+     60
+    ],
+    "r": 34
+   },
+   "fill": "plum",
+   "shade": {
+    "cel": 0.3,
+    "deep": 0.12,
+    "rim": 0.04,
+    "highlight": "spec"
+   },
+   "line": "inner",
+   "silhouette": false
+  },
+  {
+   "id": "limb",
+   "shape": {
+    "type": "tube",
+    "points": [
+     [
+      236,
+      140
+     ],
+     [
+      286,
+      160
+     ],
+     [
+      262,
+      206
+     ]
+    ],
+    "widths": [
+     22,
+     17,
+     13
+    ]
+   },
+   "folds": true,
+   "fill": "plum",
+   "shade": {
+    "cel": 0.28,
+    "highlight": "band"
+   },
+   "line": "inner",
+   "silhouette": false
+  },
+  {
+   "id": "cube_back",
+   "shape": {
+    "type": "rect",
+    "xywh": [
+     234,
+     222,
+     50,
+     40
+    ],
+    "r": 4
+   },
+   "fill": "stone",
+   "shade": {
+    "cel": 0.2
+   },
+   "line": "inner",
+   "silhouette": false
+  },
+  {
+   "id": "cube_front",
+   "shape": {
+    "type": "ellipse",
+    "c": [
+     278,
+     256
+    ],
+    "r": 16
+   },
+   "fill": "plum",
+   "shade": {
+    "cel": 0.3
+   },
+   "line": "inner",
+   "silhouette": false
+  },
+  {
+   "id": "ao",
+   "occlusion": {
+    "behind": "cube_back",
+    "front": "cube_front",
+    "radius": 7
+   }
+  }
+ ]
+}

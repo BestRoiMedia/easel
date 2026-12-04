@@ -1,0 +1,18 @@
+{
+ "name": "easel quality benchmark seed (SPEC section 42, phase 2)",
+ "purpose": "Repeatable evidence that development improves drawing, seeded with mistakes Mitch actually caught. It measures what it can and asks for looking at everything else. There is no single beauty score and there never should be.",
+ "runner": "benchmark/run.py (list, show, score, assess, record-format, report, selftest). Run from easel/ with <TOOLS_DIR>/.venv/bin/python",
+ "cases": {
+  "regression": "cases/R0*.json: brief, plain-words failure, evidence paths, expected state, automatic checks with stated confidence, calibration count and limits, and what requires looking.",
+  "brief": "cases/briefs.json: tiers 1 to 4 across section 42's list; each has explicit content requirements and required close-up crops.",
+  "evidence": "evidence/: copies of images that lived in temporary or downloaded folders (Mira's PNG only; its scripts are not copied). Repo paths are referenced directly."
+ },
+ "status_values": {
+  "automatic": "PASS measured and nothing found; WARN heuristic concern; FAIL engine gate; UNMEASURED not measurable on this document and not a pass.",
+  "review_status": "unreviewed until a visual assessment is recorded with assess; score writes unreviewed and is never PASS."
+ },
+ "visual_assessment": "Four separate judgements: construction, readability, appeal, finish; each judgement, evidence and confidence. Section 44's questions are answered individually. Numeric score fields are rejected.",
+ "held_out_policy": "Briefs with held_out true must not be used to tune recipes. Say so in any recipe-tuning record. Held-out status is by convention; nothing can enforce that a developer has not looked.",
+ "adding_cases": "Add a JSON file under cases/ with a new id; run.py validates fields on load and selftest checks evidence exists. Copy any evidence from temporary locations into evidence/CASE/. If a check has not been calibrated on drawings, set calibration_n to null and state it in limits. A check that does not catch the real example must say so in limits.",
+ "known_gaps": ["The torn-arm automatic check needs a keylib verdict via --external; a .easel still is largely blind to it.", "Automatic hand, body-blob and ribbon-hair checks do not detect the real Kai and Vesna defects; those cases depend on looking.", "Comparison with permitted reference targets is not built: no target list has been approved yet.", "Calibration is a handful of drawings, not statistics."]
+}

@@ -1,0 +1,306 @@
+{
+ "reviewer": {
+  "kind": "ai",
+  "name": "claude-opus-5.5 (easel phase 23 agent, read every page)"
+ },
+ "pages": [
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p01_full.png",
+   "code": "HC3T",
+   "saw": "The whole picture: Kai with a diagonal red staff, boots cut off at the canvas bottom and the ponytail and staff end cut off at the right edge."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p02_00_overview.png",
+   "code": "CATL",
+   "saw": "Overview with numbered crop boxes over the figure; no software findings listed, four crops were dropped over budget including the sash tail."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p03_01_face.png",
+   "code": "7K36",
+   "saw": "Face close-up: big amber eyes, angled lids, small mouth on the jaw shadow, hair spikes over the brow; the eyes agree in size and gaze."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p04_02_hand_1.png",
+   "code": "HGCE",
+   "saw": "Upper hand on the staff with registration view: four sausage fingers over the wrap, no separate thumb can be identified anywhere on the hand."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p05_03_hand_2.png",
+   "code": "D9VK",
+   "saw": "Lower hand: four similar lozenge fingers in a row with a second row of fingertips peeking under; again no readable thumb."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p06_04_grip_1.png",
+   "code": "NFQA",
+   "saw": "Grip contact of the upper hand: fingers cover the staff wrap convincingly but the wrist block is angular and the fingers are identical capsules."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p07_05_hips.png",
+   "code": "PWFJ",
+   "saw": "Hips: a V-shaped notch of trousers hangs below the sash, a thin stray ink line runs through it and a thick diagonal stray stroke ends in the thigh; the red pouch sits like a sausage on the leg."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p08_06_neck_shoulders.png",
+   "code": "XFGX",
+   "saw": "Neck and shoulders: high collar and diagonal sash read correctly, the staff crosses in front; a lumpy bump on the bust side of the vest outline."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p09_07_overlap_pants_all_sash.png",
+   "code": "EWNY",
+   "saw": "Sash and hip crossing at 24x: ink lines bunch into a knot where trousers, sash and pouch meet, with a small sliver of pale paint and a line that overshoots the join."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p10_08_clothing_pants_all.png",
+   "code": "QJJ9",
+   "saw": "Trousers: long legs with a very wide stance, knee creases only small marks, no boots visible below the cream cuffs because the canvas ends there."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p11_09_sizes.png",
+   "code": "6Y4Q",
+   "saw": "Sizes: reads at 512 and 64; at 48 and 32 the staff breaks into dashes and the hair mass is the largest shape in the picture."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p12_10_values.png",
+   "code": "77QD",
+   "saw": "Values: figure separates from the mid-grey ground; the silhouette shows a clear pose, with the hair mass as heavy as the torso at the right edge."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p13_11_passes.png",
+   "code": "TVCF",
+   "saw": "Passes: contour lines vary in weight, fills are coherent, lighting pass puts shadow consistently on the figure's right side."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p14_12_construction.png",
+   "code": "T9TK",
+   "saw": "Construction guides: skeleton and joints fit the figure and the cross-sections follow the limbs, the pelvis boxes sit well above the V notch of the trousers."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p15_13_alpha.png",
+   "code": "T6R7",
+   "saw": "Alpha edge page: the staff tip on five backgrounds with no visible coloured fringe; only the staff end was sampled."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p16_exports.png",
+   "code": "3LJG",
+   "saw": "Exports: working and exported images look the same and the difference panel is completely black; every readback says match, strokes has no reader."
+  },
+  {
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p17_corrections_1.png",
+   "code": "AGWU",
+   "saw": "Corrections page shows the whole figure for both brief corrections because no entity kai.hand_l or kai.hair resolved in this document, so close-up judgement comes from the hand pages."
+  }
+ ],
+ "answers": [
+  {
+   "question": "request",
+   "answer": "no",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p01_full.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p02_00_overview.png"
+   ],
+   "note": "The brief asks for a full figure braced low with the ponytail whipping behind her. The boots are cut off by the bottom edge and the ponytail and staff are cut by the right edge, and the stance is wide but the hips sit high rather than low."
+  },
+  {
+   "question": "reads",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p11_09_sizes.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p12_10_values.png"
+   ],
+   "note": "Silhouette and value pages show a fighter with a staff at a glance; the pose reads in black even at 64 px, although the hair is an oversized mass."
+  },
+  {
+   "question": "pose_expression",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p03_01_face.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p02_00_overview.png"
+   ],
+   "note": "The face carries a focused, determined look and the eyes agree, but the body is stiff and the wide stance has no bend to show weight going low."
+  },
+  {
+   "question": "anatomy",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p07_05_hips.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p14_12_construction.png"
+   ],
+   "note": "Arms and shoulders hold together, but the legs are very long against the torso and the trouser notch below the sash does not describe a pelvis; the pelvis construction sits well above it."
+  },
+  {
+   "question": "clothing",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p09_07_overlap_pants_all_sash.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p10_08_clothing_pants_all.png"
+   ],
+   "note": "The vest and cuffs fit, but the trouser crotch is a pointed flap below the sash and the red pouch rides on the thigh with no strap or weight."
+  },
+  {
+   "question": "hands",
+   "answer": "no",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p04_02_hand_1.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p05_03_hand_2.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p06_04_grip_1.png"
+   ],
+   "note": "Neither hand has a readable thumb; the fingers are identical capsules, and the lower hand has a second row of fingertips that makes no anatomical sense even though the staff itself is gripped."
+  },
+  {
+   "question": "volume",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p03_01_face.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p13_11_passes.png"
+   ],
+   "note": "Hair has highlight and shadow shapes near the head, but the ponytail becomes a flat oversized banner that loses volume as it runs off the canvas; the trousers barely describe the legs."
+  },
+  {
+   "question": "light",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p12_10_values.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p13_11_passes.png"
+   ],
+   "note": "The lighting pass puts shadow on the same side of the head, torso and legs, and the cel values stay consistent across materials."
+  },
+  {
+   "question": "hierarchy",
+   "answer": "partly",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p02_00_overview.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p12_10_values.png"
+   ],
+   "note": "The face and staff lead the eye, but the cropped hair mass at the right edge is the largest dark shape and pulls attention off the figure."
+  },
+  {
+   "question": "gaps",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p09_07_overlap_pants_all_sash.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p06_04_grip_1.png"
+   ],
+   "note": "Yes, they are visible: ink knots and a pale sliver where trousers, sash and pouch meet, a stray diagonal stroke in the thigh, and the canvas edge clipping the feet."
+  },
+  {
+   "question": "size",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p11_09_sizes.png"
+   ],
+   "note": "At the 512 px target from the brief, the character and staff are clear; at 48 and below the staff breaks up, but that is smaller than the target."
+  },
+  {
+   "question": "exports",
+   "answer": "yes",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p16_exports.png"
+   ],
+   "note": "The difference panel is black for the PNG, and the readback column shows a match for each raster and layered format."
+  },
+  {
+   "question": "corrections",
+   "answer": "no",
+   "crops": [
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p17_corrections_1.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p04_02_hand_1.png",
+    "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p02_00_overview.png"
+   ],
+   "note": "The ponytail leaves the back of the head at about brow height with no tie, not at a crown tie point, and the thumb requested in round three cannot be found on either hand."
+  }
+ ],
+ "corrections": [
+  {
+   "id": "c1",
+   "holds": "no",
+   "note": "No thumb is identifiable on either hand page, so the requested wrapping thumb cannot be said to be there."
+  },
+  {
+   "id": "c2",
+   "holds": "no",
+   "note": "The tail joins the back of the head at about brow height on the overview, with no tie point at the crown."
+  }
+ ],
+ "dimensions": {
+  "construction": {
+   "judgement": "flawed",
+   "evidence": "Pelvis notch and legs on the hips page do not describe a body under the trousers, and neither hand has a thumb.",
+   "confidence": "high"
+  },
+  "readability": {
+   "judgement": "mostly_sound",
+   "evidence": "Silhouette and 64 px views read as a staff fighter; the oversized hair competes.",
+   "confidence": "high"
+  },
+  "appeal": {
+   "judgement": "mostly_sound",
+   "evidence": "The face has charm and the staff diagonal is energetic; the stiff legs and hair banner weaken it.",
+   "confidence": "medium"
+  },
+  "finish": {
+   "judgement": "flawed",
+   "evidence": "Stray ink strokes and knotted line joins at the hips, and the framing cuts off the feet and the hair.",
+   "confidence": "high"
+  }
+ },
+ "findings": [
+  {
+   "code": "FIGURE_CROPPED",
+   "class": "definite",
+   "kind": "construction",
+   "region": "character",
+   "detail": "The brief asks for a full figure, the canvas bottom cuts both boots and the right edge cuts the ponytail and staff.",
+   "confidence": 0.95,
+   "evidence": "Boots end at the canvas edge on the full picture; hair and staff run off the right edge.",
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p01_full.png",
+   "at": [
+    160,
+    400
+   ]
+  },
+  {
+   "code": "HANDS_NO_THUMB",
+   "class": "definite",
+   "kind": "construction",
+   "region": "hand",
+   "detail": "Both hands read as a row of four capsule fingers with no thumb; the lower hand has a second row of fingertips.",
+   "confidence": 0.8,
+   "evidence": "Hand 1 and hand 2 close-ups show four fingers only; the correction c1 asks for a thumb that wraps the staff.",
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p05_03_hand_2.png",
+   "at": [
+    265,
+    270
+   ]
+  },
+  {
+   "code": "STRAY_INK_HIPS",
+   "class": "definite",
+   "kind": "finish",
+   "region": "garment",
+   "detail": "A thin line through the crotch notch and a thick diagonal stroke in the thigh, unrelated to any form; ink joins bunch at the sash, trouser and pouch crossing.",
+   "confidence": 0.8,
+   "evidence": "Hips close-up and the 24x overlap crop.",
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p07_05_hips.png",
+   "at": [
+    190,
+    275
+   ]
+  },
+  {
+   "code": "PONYTAIL_NOT_FROM_CROWN",
+   "class": "definite",
+   "kind": "construction",
+   "region": "character",
+   "detail": "Correction c2 (ponytail starts at the crown tie point) does not hold: the tail leaves the back of the head at brow height with no tie point.",
+   "confidence": 0.7,
+   "evidence": "Overview and the full picture show the hair mass joining behind the head with no tie.",
+   "page": "/private/tmp/claude-501/-Users-mitch-Desktop-work-Games/dfcbc03e-1679-44ff-acb1-6a5a97c23c2b/scratchpad/review_demo/kai.easel/controller/pages/final_04f0a2d2a4/p02_00_overview.png",
+   "at": [
+    240,
+    160
+   ]
+  }
+ ],
+ "verdict": "not_ready",
+ "limits": "One static view. The two corrections have no entities in this document, so the corrections page could only show the whole figure and c1/c2 were judged from the hand and overview pages. Likeness to the bible was not checked. Appeal is one reader's response. The hair pose in motion cannot be judged from a still."
+}

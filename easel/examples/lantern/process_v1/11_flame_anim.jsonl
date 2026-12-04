@@ -1,0 +1,11 @@
+# --- separate the light source from its light, then put both on the timeline as cels
+{"op":"layer","name":"flame_glow","kind":"vector","below":"flame","frame":0}
+{"op":"move_items","targets":["glass_glow","shelf_light","front_light"],"to":"flame_glow"}
+{"op":"layer","name":"flame","frame":0}
+{"op":"timeline","frames":4,"fps":24,"xsheet":{"xsheet":1,"name":"lantern_flame","fps":24,"loop":true,"min_hold":2,"drawings":{"a":"000","b":"001","c":"002","d":"003"},"timeline":[{"random":["a","b","c","d"],"frames":24,"on":3,"seed":5,"note":"flame boil on threes"}]},"label":"timeline"}
+{"op":"cel","from":"flame","to":"flame@1","frame":1,"edits":[{"target":"flame","set":{"shape":{"points":[[122,121.5],[127,143],[126,156],[120,163.5],[114,156],[114,143.5]]}}},{"target":"flame_core","set":{"shape":{"points":[[121,137],[123.6,151],[120,160],[116.6,151]]}}}]}
+{"op":"cel","from":"flame","to":"flame@2","frame":2,"edits":[{"target":"flame","set":{"shape":{"points":[[120.5,127],[127.5,144],[126.5,156.5],[120,163.5],[113.5,156.5],[112.5,144]]}}},{"target":"flame_core","set":{"shape":{"points":[[120.3,141.5],[123.8,151.5],[120,160],[116.4,151.5]]}}}]}
+{"op":"cel","from":"flame","to":"flame@3","frame":3,"edits":[{"target":"flame","set":{"shape":{"points":[[118,122.5],[126,143.5],[126,156],[120,163.5],[114,156],[113,143]]}}},{"target":"flame_core","set":{"shape":{"points":[[119,138],[123.4,151],[120,160],[116.4,151]]}}}]}
+{"op":"cel","from":"flame_glow","to":"flame_glow@1","frame":1,"edits":[{"target":"glass_glow","set":{"r":35.5,"opacity":0.8}},{"target":"shelf_light","set":{"opacity":0.48}}]}
+{"op":"cel","from":"flame_glow","to":"flame_glow@2","frame":2,"edits":[{"target":"glass_glow","set":{"r":33,"opacity":0.7}},{"target":"shelf_light","set":{"opacity":0.42}},{"target":"front_light","set":{"opacity":0.29}}]}
+{"op":"cel","from":"flame_glow","to":"flame_glow@3","frame":3,"edits":[{"target":"glass_glow","set":{"r":34.8,"opacity":0.77}},{"target":"shelf_light","set":{"opacity":0.46}}]}

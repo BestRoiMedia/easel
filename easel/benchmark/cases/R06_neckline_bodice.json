@@ -1,0 +1,26 @@
+{
+ "id": "R06",
+ "kind": "regression",
+ "title": "Neckline and bodice errors",
+ "brief": "A woman in a strapless fitted gown, front or three-quarter, with the neckline resting on the bust and dipping at the centre of the chest.",
+ "failure": "The garment does not follow the body. On Vesna's authored portrait the neckline slides diagonally up to one shoulder, leaving the other side of the chest bare and the dip well off the sternum. On the earlier Vesna rounds and on Mira, the bodice edge ignores the chest shape and the shading shows forms that the garment does not have; Mira's straps sit as loose flaps and stray marks appear on the bodice front.",
+ "source": {"caught_by": "Mitch; phase notes name 'the Vesna neckline'", "version": "Vesna authored v1; Mira corrected", "where": "spec_status.json phase 2 notes; SPEC_AUTONOMOUS.md section 16; Mira README ('final arms and bodice corrections')", "uncertainty": "the detailed defect description is what the images show; no written note records exactly what Mitch said about each one."},
+ "evidence": [
+  {"path": "benchmark/evidence/R06_neckline_bodice/vesna_authored_v1.png", "shows": "neckline runs diagonally from the left bust up to the right shoulder"},
+  {"path": "benchmark/evidence/R06_neckline_bodice/r0_full.png", "shows": "early portrait round: bodice edge, chest and shoulders disconnected from the arms"},
+  {"path": "benchmark/evidence/R06_neckline_bodice/r5_final_full.png", "shows": "later round: dip centred on the chest, sweetheart shape, still rather flat"},
+  {"path": "benchmark/evidence/R04_helmet_ribbon_hair/mira_corrected.png", "shows": "bodice with straps, seams, shading and the mark cluster at lower left"}
+ ],
+ "replay": {"bad": {"ops": "examples/vesna/vesna_authored_v1.ops.jsonl", "canvas": [720, 900], "ppu": 1.5, "seed": 7}, "note": "canvas inferred from the 1080x1350 render at ppu 1.5. The real seed is not recorded; 7 is a placeholder."},
+ "expected": "A symmetric design dips at the sternum, rises equally on both sides and sits on the bust surface, covering the torso at the sides. Shading follows the garment's form and folds. An asymmetric design is declared as one with --marks asymmetric_neckline and judged by eye.",
+ "automatic": [
+  {"id": "portrait_gates", "kind": "engine_codes", "codes": ["PORTRAIT_NECKLINE_STERNUM", "PORTRAIT_TORSO_EXPOSED", "PORTRAIT_SHADE_ESCAPE", "PORTRAIT_STRAND_ACROSS"], "applies_if": "portrait", "what": "portrait.py relationship checks: neckline dip on the sternum, torso covered, shading stays on its owner, thin strand across the body", "confidence": "high", "calibration_n": null, "limits": "tested by portrait selftest cases, not calibrated on drawings in this benchmark; only runs on documents made with the portrait op; a hand-placed drawing is UNMEASURED."},
+  {"id": "neckline_shape", "kind": "neckline_shape", "what": "garment top edge: where the dip falls relative to the sternum and whether the two sides match", "confidence": "low", "calibration_n": 3, "limits": "needs a palette colour named for the garment and a sternum (anchor or marks). The asymmetric rise measures left and right at fixed distances, so a pose turned hard to one side can trigger it. Blind to whether the edge follows the bust surface."}
+ ],
+ "requires_looking": ["whether the neckline sits on the chest surface rather than across it", "whether the dip lands on the sternum for the current turn", "shoulder straps and their attachment", "whether bodice shading follows the same forms as the body", "seam and closure alignment"],
+ "required_crops": [
+  {"name": "neckline", "why": "dip, rise and edge against the chest", "anchors": ["body.*.neck_pit", "fig.*.neck", "head.*.chin"], "box_heads": [3.4, 1.8], "offset_heads": [0, 1.0], "fallback_frac": [0.1, 0.45, 0.8, 0.3]},
+  {"name": "bodice_front", "why": "seams, shading and any stray marks", "anchors": ["fig.*.waist", "body.*.waist_c"], "box_heads": [3.2, 3.0], "offset_heads": [0, -0.6], "fallback_frac": [0.2, 0.55, 0.6, 0.4]},
+  {"name": "shoulder_strap", "why": "strap attachment and shoulder coverage", "anchors": ["fig.*.sh_n", "body.*.shoulder_r"], "box_heads": [1.8, 1.6], "fallback_frac": [0.55, 0.4, 0.35, 0.25]}
+ ]
+}

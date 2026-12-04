@@ -1,0 +1,70 @@
+{
+ "updates": [
+  {
+   "section": 31,
+   "text": "Thicken an arm while preserving its joints.",
+   "status": "done",
+   "evidence": "semantic thicken_arm: rig body via a_arm_r item update (depend.resolve_target accepts body_part), legacy limb ops; proved on two figures and a limb doc, joints measured unchanged (max_joint_move 0), other arm untouched"
+  },
+  {
+   "section": 31,
+   "text": "Turn a head while preserving identity.",
+   "status": "done",
+   "evidence": "semantic turn_head: head and portrait ops, body_yaw held on portrait; identity_q_equal true on head, only pose keys changed; read before/after crops"
+  },
+  {
+   "section": 31,
+   "text": "Change a gaze target.",
+   "status": "done",
+   "evidence": "semantic gaze: point, anchor, entity or viewer; head and portrait; only eye items change (checked), read crop"
+  },
+  {
+   "section": 31,
+   "text": "Fit a sleeve to a bent elbow.",
+   "status": "partial",
+   "evidence": "semantic fit_sleeve: sleeve_ease bumped by the bend, optional drapery alternative, refused when elbow not bent or garment sleeveless; two figures. Partial: the visible change is a small loosening (arm exposure unchanged, 0.0599 vs 0.0598 of the arm); the fit itself comes from the garment being built on the rig. Elbow compression folds need the drape alternative, which re-derives the whole garment and looked busy on the bodice when read"
+  },
+  {
+   "section": 31,
+   "text": "Reshape a neckline while maintaining coverage.",
+   "status": "done",
+   "evidence": "semantic reshape_neckline: garment neckline shape and depth with coverage and clamp checks, portrait depth backend; refuses past coverage limit with a clamp alternative"
+  },
+  {
+   "section": 31,
+   "text": "Rebuild a grip around a handle.",
+   "status": "done",
+   "evidence": "semantic rebuild_grip: from a drawn handle (bar, pipe), a held_prop, or numbers; hand solved around the handle radius; finger contact and on-axis gap measured; refused when too thick or not a handle"
+  },
+  {
+   "section": 31,
+   "text": "Simplify foliage into readable masses.",
+   "status": "done",
+   "evidence": "semantic simplify_foliage: tree3d and scatter3d lod ladder; pieces measured falling, read before and after renders"
+  },
+  {
+   "section": 31,
+   "text": "Change a material.",
+   "status": "done",
+   "evidence": "semantic change_material: material_pass swap (construction and light items untouched), garment material, or a new per-surface pass; refused for unknown materials"
+  },
+  {
+   "section": 31,
+   "text": "Move a light and update shadows.",
+   "status": "done",
+   "evidence": "semantic move_light: light_guide or global light; shadow centroid shift measured; ambiguity for several guides; refused when no light or no shading"
+  },
+  {
+   "section": 31,
+   "text": "Increase depth separation.",
+   "status": "partial",
+   "evidence": "semantic increase_depth: landscape haze, edge_pass atmosphere, or a veil above named far layers; far band toward haze and far contrast measured. Partial: strong on a layered drawing, measured but faint when read on a short-range landscape (far band 216 m goes 14% to 41% haze; far_to_haze 0.578 to 0.523)"
+  },
+  {
+   "section": 31,
+   "text": "Preserve everything outside a named region.",
+   "status": "done",
+   "evidence": "semantic preserve wrapper and a preserve key on any command: 8-bit canvas diff is zero outside an entity, item or box, else the edit is refused and rolled back"
+  }
+ ]
+}

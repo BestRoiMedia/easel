@@ -1,0 +1,160 @@
+{
+ "id": "horror",
+ "kind": "horror",
+ "source_spec": "TEMPLATES/costumes_props_effects_scenes.md (+ templates_measure/props marks)",
+ "provenance_rule": "a value is MEASURED when its dict carries mean/sd/n with provenance 'measured...'; bare numbers and [lo, hi] ranges are book/estimated (cites in 'source'/'provenance')",
+ "data": {
+  "template": "horror",
+  "ghost": {
+   "keep": [
+    "shoulder_width",
+    "head_shape"
+   ],
+   "head_scale_max": 1.0,
+   "alpha": [
+    0.35,
+    0.6
+   ],
+   "outline_breaks": 0.3,
+   "fade_feet_frac": [
+    0.15,
+    0.25
+   ],
+   "bg_shift": 0.15,
+   "halo": 6,
+   "see_through_min": 0.35,
+   "human_iou": [
+    0.55,
+    0.8
+   ],
+   "source": "book [HR] p44-48; numbers estimated"
+  },
+  "haunted_object": {
+   "add_only": [
+    "eyes",
+    "mouth"
+   ],
+   "eyes": [
+    "blank",
+    "pinpoint",
+    "black_hole",
+    "glow",
+    "none"
+   ],
+   "mouth": [
+    "bean",
+    "rectangle",
+    "triangle",
+    "circle"
+   ],
+   "grime": "short_slanted",
+   "source": "book [HR] p12,p16-17,p60-61"
+  },
+  "distort": {
+   "routes": [
+    "vague",
+    "wrong"
+   ],
+   "max_operators": 2,
+   "elongate": [
+    1.5,
+    3.0
+   ],
+   "misplace_hu": [
+    0.05,
+    0.15
+   ],
+   "mouth_width": [
+    1.5,
+    2.0
+   ],
+   "chin_scale": 0.6,
+   "decay_stage": [
+    0,
+    3
+   ],
+   "source": "book [HR] p10-15,p40-41,p55-57,p100-101; amounts estimated"
+  },
+  "eye_glow": {
+   "eye_w_over_head": [
+    0.04,
+    0.08
+   ],
+   "glow_steps": [
+    2,
+    3
+   ],
+   "glow_r_over_eye_h": [
+    2,
+    4
+   ],
+   "mass_max_value": 0.35,
+   "source": "book [HR] p9,p13,p67; numbers estimated"
+  },
+  "under_light": {
+   "key_below_chin_hu": [
+    0.3,
+    0.8
+   ],
+   "falloff": "hard",
+   "levels": [
+    0.55,
+    0.25
+   ],
+   "rim_w": 0.03,
+   "rim": "shadow_side",
+   "shadow_components": [
+    2,
+    6
+   ],
+   "soft_edge_max": 0.4,
+   "requires_painted_source": true,
+   "source": "book [HR] p12"
+  },
+  "room": {
+   "mean_value": [
+    0.18,
+    0.32
+   ],
+   "max_frac_above_0.6": 0.4,
+   "falloff_bands": [
+    3,
+    4
+   ],
+   "source": "book [HR] p10,p46; numbers estimated"
+  },
+  "anomaly": {
+   "anchors": [
+    "window",
+    "drawer",
+    "under_furniture",
+    "doorway",
+    "curtain"
+   ],
+   "anchor_value_quartile": "darkest",
+   "per_room": [
+    1,
+    3
+   ],
+   "contrast": [
+    0.08,
+    0.25
+   ],
+   "looming_scale_min": 1.5,
+   "negative_space_min": 0.25,
+   "source": "book [HR] p8-9,p30; CLAUDE.md placement rule; numbers estimated"
+  },
+  "checks": [
+   "GHOST_SEE_THROUGH",
+   "SILHOUETTE_HUMAN_NOT_QUITE",
+   "HORROR_LIGHT_SOURCE",
+   "SHADOW_SHAPE",
+   "VALUE_KEY",
+   "VALUE_FALLOFF",
+   "ANOMALY_COUNT",
+   "ANOMALY_CONTRAST",
+   "NEGATIVE_SPACE",
+   "SPOT_BLACKS"
+  ]
+ }
+}

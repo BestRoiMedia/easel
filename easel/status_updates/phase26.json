@@ -1,0 +1,124 @@
+{
+ "updates": [
+  {
+   "section": 4,
+   "text": "Produce several distinct composition thumbnails.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): window_ghost: 6 thumbnails from the brief, 5 mutually different by registered measure; vesna and kai run too; no hand-typed geometry. Read the sheets."
+  },
+  {
+   "section": 4,
+   "text": "Vary framing, camera, subject placement, gesture, and depth.",
+   "status": "partial",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Knobs vary all five and alternatives differ in measured head_x, head size, horizon, planes. A bound brief limits it: vesna binds shot, angle and view, so strategies needing those are reported as blocked unless --loosen."
+  },
+  {
+   "section": 4,
+   "text": "Preserve mandatory content across alternatives.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): measure() audits subjects and requirements from drawn items, relations such as bars over the ghost; planted subject out of frame FAILs and cannot win."
+  },
+  {
+   "section": 4,
+   "text": "Render silhouettes and three-value studies.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): silhouette, 3-value and read-size panels per alternative, value bands from the render; read on sheets."
+  },
+  {
+   "section": 4,
+   "text": "Inspect negative spaces and overlap clarity.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): negative share, pieces, air per side; L* step across each shared edge of the subject; planted merge caught, clean version not."
+  },
+  {
+   "section": 4,
+   "text": "Evaluate narrative readability and focal hierarchy.",
+   "status": "partial",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Salience hierarchy, and named narrative questions with evidence. The question set is coarse and nearly always passes; the real judgement is the recorded look."
+  },
+  {
+   "section": 4,
+   "text": "Identify awkward crops, tangencies, and competing shapes.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): CROP_AT_JOINT, CROP_SLIVER, TANGENT, TANGENT_FRAME, SKEWER, COMPETING_SHAPE, FLOATING_PROP; planted cases in tests. Thresholds marked estimated."
+  },
+  {
+   "section": 4,
+   "text": "Compare alternatives at the intended viewing size.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Each alternative's ops replayed at the brief's target_px, saved alone at true size, plus one sheet (scale stated when reduced to fit) and a 96px read."
+  },
+  {
+   "section": 4,
+   "text": "Select a composition with a recorded rationale.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): select stores rationale, what was seen, rejected list in explore.json; test reads it back after reopening."
+  },
+  {
+   "section": 4,
+   "text": "Preserve rejected alternatives for inexpensive reconsideration.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Every alternative stays a branch of explore_thumbs.easel; reconsider re-adopts with the same ops and same head (test)."
+  },
+  {
+   "section": 36,
+   "text": "Branches for framing, pose, expression, lighting, palette, and design.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): branch_domain for all six on one drawing; test."
+  },
+  {
+   "section": 36,
+   "text": "Controlled parameter variations.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): study() sweeps one knob; verified nothing else changes."
+  },
+  {
+   "section": 36,
+   "text": "Equal-scale comparison sheets.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): write_sheets: all thumbnails at one ppu; test checks equal size."
+  },
+  {
+   "section": 36,
+   "text": "One-variable studies when diagnosing a problem.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Planted horizon through the eyes: study shows SKEWER at 0.32 and gone at 0.8."
+  },
+  {
+   "section": 36,
+   "text": "Candidate ranking against explicit criteria.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Nine named criteria, weights from brief goals, FAILs cannot win. Ranking is advisory: on window_ghost it preferred a staging I rejected by eye."
+  },
+  {
+   "section": 36,
+   "text": "Visual confirmation before adopting a candidate.",
+   "status": "partial",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): select refuses without a recorded look at the candidate's current branch head and a description. It cannot prove the sheet was truly read."
+  },
+  {
+   "section": 36,
+   "text": "Preservation of user requirements across branches.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): Bound fields held in every proposal and branch; prohibited change refused (expression smile, no smile); mandatory audit per branch."
+  },
+  {
+   "section": 36,
+   "text": "Recorded selection rationale.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): decisions in explore.json with history."
+  },
+  {
+   "section": 36,
+   "text": "Cheap rollback.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): rollback and reconsider move only the branch pointer; test."
+  },
+  {
+   "section": 36,
+   "text": "Detection when alternatives are effectively identical.",
+   "status": "done",
+   "evidence": "explore.py + tests/test_explore.py (54 cases): distance(): identical, mirror, value_only, minor, composition; planted near-identical, mirror and value-only pairs named; run drops identical proposals."
+  }
+ ]
+}

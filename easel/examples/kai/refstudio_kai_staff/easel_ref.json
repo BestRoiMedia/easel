@@ -1,0 +1,1330 @@
+{
+ "front": {
+  "doll_joints": {
+   "pelvis": [
+    384.935,
+    631.39
+   ],
+   "neck": [
+    384.89,
+    244.36
+   ],
+   "head_c": [
+    384.74,
+    111.14999999999999
+   ],
+   "crown": [
+    384.73,
+    57.79
+   ],
+   "sh_n": [
+    499.89,
+    308.12
+   ],
+   "el_n": [
+    653.25,
+    389.05
+   ],
+   "wr_n": [
+    666.83,
+    456.14
+   ],
+   "hd_n": [
+    615.48,
+    502.85
+   ],
+   "sh_f": [
+    269.82,
+    308.12
+   ],
+   "el_f": [
+    129.44,
+    387.51
+   ],
+   "wr_f": [
+    185.84,
+    245.47
+   ],
+   "hd_f": [
+    214.55,
+    181.56
+   ],
+   "hip_n": [
+    453.72,
+    631.39
+   ],
+   "kn_n": [
+    588.94,
+    825.56
+   ],
+   "an_n": [
+    701.62,
+    1101.8
+   ],
+   "toe_n": [
+    693.62,
+    1147.07
+   ],
+   "hip_f": [
+    316.15,
+    631.39
+   ],
+   "kn_f": [
+    175.62,
+    868.85
+   ],
+   "an_f": [
+    121.79,
+    1063.73
+   ],
+   "toe_f": [
+    144.46,
+    1104.31
+   ]
+  },
+  "near_arm": "L",
+  "near_leg": "L",
+  "hands": {
+   "L": {
+    "points": {
+     "wrist": [
+      666.83,
+      456.14
+     ],
+     "thumb_cmc": [
+      640.37,
+      456.55
+     ],
+     "thumb_mcp": [
+      628.83,
+      471.31
+     ],
+     "thumb_ip": [
+      613.47,
+      490.48
+     ],
+     "thumb_tip": [
+      605.67,
+      507.56
+     ],
+     "index_mcp": [
+      614.59,
+      474.94
+     ],
+     "index_pip": [
+      605.04,
+      489.97
+     ],
+     "index_dip": [
+      600.89,
+      495.07
+     ],
+     "index_tip": [
+      599.3,
+      496.49
+     ],
+     "middle_mcp": [
+      629.32,
+      485.18
+     ],
+     "middle_pip": [
+      615.99,
+      503.89
+     ],
+     "middle_dip": [
+      613.77,
+      506.03
+     ],
+     "middle_tip": [
+      615.48,
+      502.85
+     ],
+     "ring_mcp": [
+      640.88,
+      492.78
+     ],
+     "ring_pip": [
+      628.57,
+      508.69
+     ],
+     "ring_dip": [
+      624.77,
+      513.03
+     ],
+     "ring_tip": [
+      623.63,
+      513.64
+     ],
+     "pinky_mcp": [
+      651.8,
+      500.77
+     ],
+     "pinky_pip": [
+      642.4,
+      512.14
+     ],
+     "pinky_dip": [
+      638.03,
+      517.64
+     ],
+     "pinky_tip": [
+      633.17,
+      523.62
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": true,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": false,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": false,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": false,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "index",
+     "ring",
+     "middle",
+     "thumb"
+    ]
+   },
+   "R": {
+    "points": {
+     "wrist": [
+      185.84,
+      245.47
+     ],
+     "thumb_cmc": [
+      177.7,
+      218.12
+     ],
+     "thumb_mcp": [
+      188.66,
+      204.31
+     ],
+     "thumb_ip": [
+      202.41,
+      184.42
+     ],
+     "thumb_tip": [
+      216.15,
+      171.14
+     ],
+     "index_mcp": [
+      186.24,
+      183.19
+     ],
+     "index_pip": [
+      197.72,
+      169.75
+     ],
+     "index_dip": [
+      201.87,
+      166.53
+     ],
+     "index_tip": [
+      203.44,
+      167.47
+     ],
+     "middle_mcp": [
+      200.3,
+      193.44
+     ],
+     "middle_pip": [
+      214.31,
+      176.0
+     ],
+     "middle_dip": [
+      216.39,
+      176.18
+     ],
+     "middle_tip": [
+      214.55,
+      181.56
+     ],
+     "ring_mcp": [
+      211.08,
+      202.24
+     ],
+     "ring_pip": [
+      222.7,
+      186.53
+     ],
+     "ring_dip": [
+      226.3,
+      184.12
+     ],
+     "ring_tip": [
+      227.23,
+      185.69
+     ],
+     "pinky_mcp": [
+      222.19,
+      210.98
+     ],
+     "pinky_pip": [
+      230.22,
+      198.8
+     ],
+     "pinky_dip": [
+      234.46,
+      194.28
+     ],
+     "pinky_tip": [
+      239.12,
+      189.64
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": true,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": false,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": false,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": false,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "ring",
+     "index",
+     "middle",
+     "thumb"
+    ]
+   }
+  },
+  "facing": {
+   "yaw_deg": 0.2,
+   "label": "front"
+  },
+  "size": [
+   800,
+   1200
+  ]
+ },
+ "three_quarter": {
+  "doll_joints": {
+   "pelvis": [
+    396.36,
+    630.6
+   ],
+   "neck": [
+    389.51,
+    253.53
+   ],
+   "head_c": [
+    369.395,
+    124.475
+   ],
+   "crown": [
+    368.08,
+    72.61
+   ],
+   "sh_n": [
+    483.47,
+    311.94
+   ],
+   "el_n": [
+    622.47,
+    387.97
+   ],
+   "wr_n": [
+    559.25,
+    455.97
+   ],
+   "hd_n": [
+    511.33,
+    503.34
+   ],
+   "sh_f": [
+    289.77,
+    319.43
+   ],
+   "el_f": [
+    143.52,
+    399.44
+   ],
+   "wr_f": [
+    156.04,
+    264.09
+   ],
+   "hd_f": [
+    176.37,
+    202.34
+   ],
+   "hip_n": [
+    454.39,
+    630.84
+   ],
+   "kn_n": [
+    488.04,
+    823.71
+   ],
+   "an_n": [
+    599.49,
+    1104.8
+   ],
+   "toe_n": [
+    544.0,
+    1147.86
+   ],
+   "hip_f": [
+    338.33,
+    630.36
+   ],
+   "kn_f": [
+    230.14,
+    856.03
+   ],
+   "an_f": [
+    268.7,
+    1041.7
+   ],
+   "toe_f": [
+    250.47,
+    1080.24
+   ]
+  },
+  "near_arm": "L",
+  "near_leg": "L",
+  "hands": {
+   "L": {
+    "points": {
+     "wrist": [
+      559.25,
+      455.97
+     ],
+     "thumb_cmc": [
+      529.04,
+      456.9
+     ],
+     "thumb_mcp": [
+      524.57,
+      471.74
+     ],
+     "thumb_ip": [
+      513.0,
+      491.03
+     ],
+     "thumb_tip": [
+      503.93,
+      508.13
+     ],
+     "index_mcp": [
+      490.33,
+      475.77
+     ],
+     "index_pip": [
+      482.77,
+      490.82
+     ],
+     "index_dip": [
+      486.83,
+      495.87
+     ],
+     "index_tip": [
+      495.17,
+      497.23
+     ],
+     "middle_mcp": [
+      500.88,
+      485.77
+     ],
+     "middle_pip": [
+      492.44,
+      504.5
+     ],
+     "middle_dip": [
+      500.44,
+      506.59
+     ],
+     "middle_tip": [
+      511.33,
+      503.34
+     ],
+     "ring_mcp": [
+      511.32,
+      493.18
+     ],
+     "ring_pip": [
+      503.4,
+      509.14
+     ],
+     "ring_dip": [
+      508.64,
+      513.45
+     ],
+     "ring_tip": [
+      517.24,
+      514.01
+     ],
+     "pinky_mcp": [
+      523.48,
+      501.0
+     ],
+     "pinky_pip": [
+      515.99,
+      512.43
+     ],
+     "pinky_dip": [
+      516.63,
+      517.93
+     ],
+     "pinky_tip": [
+      518.49,
+      523.9
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": true,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": false,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": false,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": false,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": false,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "ring",
+     "middle",
+     "index",
+     "thumb"
+    ]
+   },
+   "R": {
+    "points": {
+     "wrist": [
+      156.04,
+      264.09
+     ],
+     "thumb_cmc": [
+      143.28,
+      238.68
+     ],
+     "thumb_mcp": [
+      157.2,
+      225.01
+     ],
+     "thumb_ip": [
+      169.87,
+      205.5
+     ],
+     "thumb_tip": [
+      178.74,
+      192.33
+     ],
+     "index_mcp": [
+      135.09,
+      205.7
+     ],
+     "index_pip": [
+      144.87,
+      192.45
+     ],
+     "index_dip": [
+      155.3,
+      188.98
+     ],
+     "index_tip": [
+      165.62,
+      189.52
+     ],
+     "middle_mcp": [
+      144.09,
+      214.86
+     ],
+     "middle_pip": [
+      158.16,
+      197.62
+     ],
+     "middle_dip": [
+      169.09,
+      197.42
+     ],
+     "middle_tip": [
+      176.37,
+      202.34
+     ],
+     "ring_mcp": [
+      152.94,
+      222.74
+     ],
+     "ring_pip": [
+      164.83,
+      207.24
+     ],
+     "ring_dip": [
+      175.68,
+      204.56
+     ],
+     "ring_tip": [
+      185.36,
+      205.74
+     ],
+     "pinky_mcp": [
+      164.17,
+      230.5
+     ],
+     "pinky_pip": [
+      171.28,
+      218.57
+     ],
+     "pinky_dip": [
+      178.81,
+      213.97
+     ],
+     "pinky_tip": [
+      188.25,
+      209.18
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": false,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": true,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": true,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": true,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "ring",
+     "middle",
+     "thumb",
+     "index"
+    ]
+   }
+  },
+  "facing": {
+   "yaw_deg": 30.1,
+   "label": "three_quarter"
+  },
+  "size": [
+   800,
+   1200
+  ]
+ },
+ "hand_R": {
+  "doll_joints": {
+   "pelvis": [
+    1157.65,
+    2354.79
+   ],
+   "neck": [
+    1179.02,
+    470.71
+   ],
+   "head_c": [
+    1253.415,
+    -220.735
+   ],
+   "crown": [
+    1258.68,
+    -510.57
+   ],
+   "sh_n": [
+    609.0,
+    800.41
+   ],
+   "el_n": [
+    -153.7,
+    1366.87
+   ],
+   "wr_n": [
+    165.81,
+    612.47
+   ],
+   "hd_n": [
+    363.16,
+    178.21
+   ],
+   "sh_f": [
+    1777.99,
+    800.41
+   ],
+   "el_f": [
+    2524.34,
+    1195.9
+   ],
+   "wr_f": [
+    3441.98,
+    2047.4
+   ],
+   "hd_f": [
+    3130.29,
+    2395.68
+   ],
+   "hip_n": [
+    821.32,
+    2354.79
+   ],
+   "kn_n": [
+    136.49,
+    3433.26
+   ],
+   "an_n": [
+    -40.09,
+    3387.67
+   ],
+   "toe_n": [
+    22.09,
+    3926.98
+   ],
+   "hip_f": [
+    1493.98,
+    2354.79
+   ],
+   "kn_f": [
+    2948.96,
+    4626.09
+   ],
+   "an_f": [
+    3532.75,
+    6176.14
+   ],
+   "toe_f": [
+    4404.82,
+    8283.59
+   ]
+  },
+  "near_arm": "R",
+  "near_leg": "R",
+  "hands": {
+   "L": {
+    "points": {
+     "wrist": [
+      3441.98,
+      2047.4
+     ],
+     "thumb_cmc": [
+      3365.38,
+      2116.84
+     ],
+     "thumb_mcp": [
+      3199.92,
+      2162.35
+     ],
+     "thumb_ip": [
+      3068.7,
+      2273.74
+     ],
+     "thumb_tip": [
+      3046.4,
+      2414.87
+     ],
+     "index_mcp": [
+      3443.6,
+      2435.31
+     ],
+     "index_pip": [
+      3357.72,
+      2540.62
+     ],
+     "index_dip": [
+      3201.72,
+      2479.92
+     ],
+     "index_tip": [
+      3046.8,
+      2374.61
+     ],
+     "middle_mcp": [
+      3598.69,
+      2544.45
+     ],
+     "middle_pip": [
+      3438.69,
+      2644.77
+     ],
+     "middle_dip": [
+      3258.15,
+      2529.76
+     ],
+     "middle_tip": [
+      3130.29,
+      2395.68
+     ],
+     "ring_mcp": [
+      3682.26,
+      2598.98
+     ],
+     "ring_pip": [
+      3534.8,
+      2681.52
+     ],
+     "ring_dip": [
+      3360.52,
+      2598.62
+     ],
+     "ring_tip": [
+      3204.31,
+      2484.47
+     ],
+     "pinky_mcp": [
+      3717.21,
+      2624.94
+     ],
+     "pinky_pip": [
+      3631.51,
+      2701.08
+     ],
+     "pinky_dip": [
+      3518.84,
+      2680.62
+     ],
+     "pinky_tip": [
+      3381.03,
+      2642.95
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": true,
+     "thumb_mcp": true,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": true,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": true,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": false,
+     "ring_tip": false,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": false,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "index",
+     "thumb",
+     "middle",
+     "ring",
+     "pinky"
+    ]
+   },
+   "R": {
+    "points": {
+     "wrist": [
+      165.81,
+      612.47
+     ],
+     "thumb_cmc": [
+      106.29,
+      437.36
+     ],
+     "thumb_mcp": [
+      184.82,
+      333.47
+     ],
+     "thumb_ip": [
+      278.5,
+      196.3
+     ],
+     "thumb_tip": [
+      373.36,
+      106.22
+     ],
+     "index_mcp": [
+      160.77,
+      199.41
+     ],
+     "index_pip": [
+      248.7,
+      96.43
+     ],
+     "index_dip": [
+      278.35,
+      72.92
+     ],
+     "index_tip": [
+      287.03,
+      80.77
+     ],
+     "middle_mcp": [
+      269.06,
+      280.2
+     ],
+     "middle_pip": [
+      375.21,
+      144.08
+     ],
+     "middle_dip": [
+      382.86,
+      143.12
+     ],
+     "middle_tip": [
+      363.16,
+      178.21
+     ],
+     "ring_mcp": [
+      352.5,
+      348.1
+     ],
+     "ring_pip": [
+      439.24,
+      224.38
+     ],
+     "ring_dip": [
+      456.23,
+      201.3
+     ],
+     "ring_tip": [
+      451.95,
+      207.32
+     ],
+     "pinky_mcp": [
+      435.66,
+      411.36
+     ],
+     "pinky_pip": [
+      495.91,
+      317.45
+     ],
+     "pinky_dip": [
+      521.1,
+      278.73
+     ],
+     "pinky_tip": [
+      545.56,
+      239.73
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": true,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": false,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": false,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": false,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "index",
+     "ring",
+     "middle",
+     "thumb"
+    ]
+   }
+  },
+  "facing": {
+   "yaw_deg": -18.0,
+   "label": "front"
+  },
+  "size": [
+   700,
+   700
+  ]
+ },
+ "hand_L": {
+  "doll_joints": {
+   "pelvis": [
+    -892.04,
+    1062.38
+   ],
+   "neck": [
+    -926.97,
+    -976.69
+   ],
+   "head_c": [
+    -1049.475,
+    -1854.835
+   ],
+   "crown": [
+    -1058.19,
+    -2174.85
+   ],
+   "sh_n": [
+    -328.71,
+    -652.74
+   ],
+   "el_n": [
+    500.43,
+    -207.66
+   ],
+   "wr_n": [
+    602.52,
+    97.85
+   ],
+   "hd_n": [
+    216.86,
+    447.36
+   ],
+   "sh_f": [
+    -1572.68,
+    -652.74
+   ],
+   "el_f": [
+    -2784.52,
+    -304.15
+   ],
+   "wr_f": [
+    -2971.99,
+    -1467.75
+   ],
+   "hd_f": [
+    -2806.26,
+    -1975.25
+   ],
+   "hip_n": [
+    -535.11,
+    1062.38
+   ],
+   "kn_n": [
+    16.35,
+    2882.67
+   ],
+   "an_n": [
+    844.18,
+    4681.83
+   ],
+   "toe_n": [
+    880.34,
+    6513.94
+   ],
+   "hip_f": [
+    -1248.97,
+    1062.38
+   ],
+   "kn_f": [
+    -1914.3,
+    2242.58
+   ],
+   "an_f": [
+    -1540.84,
+    2518.79
+   ],
+   "toe_f": [
+    -1687.93,
+    2961.83
+   ]
+  },
+  "near_arm": "L",
+  "near_leg": "L",
+  "hands": {
+   "L": {
+    "points": {
+     "wrist": [
+      602.52,
+      97.85
+     ],
+     "thumb_cmc": [
+      402.46,
+      94.09
+     ],
+     "thumb_mcp": [
+      319.0,
+      210.11
+     ],
+     "thumb_ip": [
+      207.1,
+      352.76
+     ],
+     "thumb_tip": [
+      145.17,
+      481.62
+     ],
+     "index_mcp": [
+      174.83,
+      231.55
+     ],
+     "index_pip": [
+      95.83,
+      358.53
+     ],
+     "index_dip": [
+      80.23,
+      396.08
+     ],
+     "index_tip": [
+      90.37,
+      400.78
+     ],
+     "middle_mcp": [
+      296.76,
+      318.82
+     ],
+     "middle_pip": [
+      188.35,
+      475.62
+     ],
+     "middle_dip": [
+      188.26,
+      481.57
+     ],
+     "middle_tip": [
+      216.86,
+      447.36
+     ],
+     "ring_mcp": [
+      396.27,
+      383.9
+     ],
+     "ring_pip": [
+      294.3,
+      516.07
+     ],
+     "ring_dip": [
+      273.86,
+      539.29
+     ],
+     "ring_tip": [
+      276.84,
+      530.42
+     ],
+     "pinky_mcp": [
+      489.92,
+      449.69
+     ],
+     "pinky_pip": [
+      411.07,
+      544.36
+     ],
+     "pinky_dip": [
+      377.53,
+      582.45
+     ],
+     "pinky_tip": [
+      343.29,
+      619.23
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": true,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": true,
+     "index_tip": false,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": false,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": false,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "index",
+     "ring",
+     "middle",
+     "thumb"
+    ]
+   },
+   "R": {
+    "points": {
+     "wrist": [
+      -2971.99,
+      -1467.75
+     ],
+     "thumb_cmc": [
+      -3165.56,
+      -1744.59
+     ],
+     "thumb_mcp": [
+      -2972.53,
+      -1786.45
+     ],
+     "thumb_ip": [
+      -2836.13,
+      -1913.08
+     ],
+     "thumb_tip": [
+      -2773.45,
+      -2039.13
+     ],
+     "index_mcp": [
+      -3452.15,
+      -2238.75
+     ],
+     "index_pip": [
+      -3337.54,
+      -2340.66
+     ],
+     "index_dip": [
+      -3133.56,
+      -2250.03
+     ],
+     "index_tip": [
+      -2927.79,
+      -2107.82
+     ],
+     "middle_mcp": [
+      -3387.24,
+      -2186.41
+     ],
+     "middle_pip": [
+      -3194.43,
+      -2285.72
+     ],
+     "middle_dip": [
+      -2968.44,
+      -2138.66
+     ],
+     "middle_tip": [
+      -2806.26,
+      -1975.25
+     ],
+     "ring_mcp": [
+      -3287.12,
+      -2106.03
+     ],
+     "ring_pip": [
+      -3123.93,
+      -2197.19
+     ],
+     "ring_dip": [
+      -2917.18,
+      -2094.72
+     ],
+     "ring_tip": [
+      -2731.96,
+      -1958.89
+     ],
+     "pinky_mcp": [
+      -3134.29,
+      -1995.04
+     ],
+     "pinky_pip": [
+      -3050.34,
+      -2086.96
+     ],
+     "pinky_dip": [
+      -2922.95,
+      -2062.02
+     ],
+     "pinky_tip": [
+      -2767.88,
+      -2017.65
+     ]
+    },
+    "visible": {
+     "wrist": true,
+     "thumb_cmc": false,
+     "thumb_mcp": false,
+     "thumb_ip": false,
+     "thumb_tip": true,
+     "index_mcp": true,
+     "index_pip": true,
+     "index_dip": false,
+     "index_tip": false,
+     "middle_mcp": true,
+     "middle_pip": true,
+     "middle_dip": true,
+     "middle_tip": false,
+     "ring_mcp": true,
+     "ring_pip": true,
+     "ring_dip": true,
+     "ring_tip": true,
+     "pinky_mcp": true,
+     "pinky_pip": true,
+     "pinky_dip": true,
+     "pinky_tip": true
+    },
+    "tips_near_to_far": [
+     "pinky",
+     "ring",
+     "middle",
+     "thumb",
+     "index"
+    ]
+   }
+  },
+  "facing": {
+   "yaw_deg": 26.6,
+   "label": "front"
+  },
+  "size": [
+   700,
+   700
+  ]
+ }
+}

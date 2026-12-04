@@ -1,0 +1,496 @@
+{
+ "canvas": [
+  1400,
+  880
+ ],
+ "ops": [
+  {
+   "op": "camera3d",
+   "name": "cam",
+   "eye": [
+    -6,
+    17,
+    -38
+   ],
+   "height": 17,
+   "yaw": 8,
+   "pitch": -6,
+   "fov": 50,
+   "horizon_frac": 0.34,
+   "horizon_locked": true
+  },
+  {
+   "op": "land_env",
+   "camera": "cam",
+   "time": "day",
+   "season": "autumn",
+   "place": "small_town"
+  },
+  {
+   "op": "sky3d",
+   "camera": "cam"
+  },
+  {
+   "op": "cloud3d",
+   "camera": "cam",
+   "name": "cumuli",
+   "kind": "cumulus",
+   "alt": 1500,
+   "at": [
+    0,
+    4500
+   ],
+   "size": [
+    1500,
+    480
+   ],
+   "count": 7,
+   "spread": [
+    12000,
+    7000
+   ],
+   "seed": 2
+  },
+  {
+   "op": "terrain3d",
+   "camera": "cam",
+   "name": "land",
+   "seed": 21,
+   "base": 2,
+   "hills": [
+    {
+     "at": [
+      -40,
+      70
+     ],
+     "h": 18,
+     "r": [
+      60,
+      40
+     ]
+    },
+    {
+     "at": [
+      48,
+      54
+     ],
+     "h": 14,
+     "r": [
+      40,
+      32
+     ]
+    },
+    {
+     "at": [
+      10,
+      170
+     ],
+     "h": 34,
+     "r": [
+      130,
+      60
+     ]
+    },
+    {
+     "at": [
+      -120,
+      220
+     ],
+     "h": 46,
+     "r": [
+      90,
+      70
+     ]
+    },
+    {
+     "at": [
+      160,
+      240
+     ],
+     "h": 55,
+     "r": [
+      110,
+      90
+     ]
+    }
+   ],
+   "ridges": [
+    {
+     "line": [
+      [
+       -900,
+       1250
+      ],
+      [
+       -300,
+       1050
+      ],
+      [
+       300,
+       1180
+      ],
+      [
+       950,
+       1000
+      ]
+     ],
+     "h": 150,
+     "r": 260,
+     "rough": 0.5
+    }
+   ],
+   "channels": [
+    {
+     "line": [
+      [
+       -4,
+       -40
+      ],
+      [
+       6,
+       18
+      ],
+      [
+       -14,
+       52
+      ],
+      [
+       12,
+       90
+      ],
+      [
+       -22,
+       150
+      ],
+      [
+       40,
+       230
+      ]
+     ],
+     "w": 18,
+     "depth": 3.6
+    }
+   ],
+   "patches": [
+    {
+     "poly": [
+      [
+       18,
+       32
+      ],
+      [
+       60,
+       30
+      ],
+      [
+       66,
+       64
+      ],
+      [
+       22,
+       62
+      ]
+     ],
+     "material": "field"
+    },
+    {
+     "poly": [
+      [
+       -92,
+       40
+      ],
+      [
+       -44,
+       38
+      ],
+      [
+       -40,
+       74
+      ],
+      [
+       -90,
+       78
+      ]
+     ],
+     "material": "field"
+    },
+    {
+     "poly": [
+      [
+       -20,
+       130
+      ],
+      [
+       46,
+       124
+      ],
+      [
+       50,
+       160
+      ],
+      [
+       -16,
+       168
+      ]
+     ],
+     "material": "field"
+    }
+   ],
+   "noise": [
+    {
+     "amp": 0.7,
+     "wl": 17
+    },
+    {
+     "amp": 0.22,
+     "wl": 5
+    }
+   ],
+   "water": {
+    "level": -0.2
+   },
+   "tuft_spacing": 34,
+   "beach_m": 0.3
+  },
+  {
+   "op": "path3d",
+   "camera": "cam",
+   "name": "lane",
+   "points": [
+    [
+     -30,
+     -32
+    ],
+    [
+     -22,
+     0
+    ],
+    [
+     -30,
+     26
+    ],
+    [
+     -16,
+     48
+    ],
+    [
+     -4,
+     76
+    ],
+    [
+     8,
+     100
+    ],
+    [
+     -2,
+     140
+    ],
+    [
+     8,
+     180
+    ]
+   ],
+   "w": 3.0
+  },
+  {
+   "op": "site3d",
+   "camera": "cam",
+   "name": "house_a",
+   "at": [
+    -34,
+    42
+   ],
+   "rot": 24,
+   "w": 9,
+   "d": 6.5,
+   "h": 3.2,
+   "bays": {
+    "n": 3,
+    "door": 1,
+    "upper": 3.5,
+    "shutters": 1
+   },
+   "roof": {
+    "pitch": 42,
+    "overhang": 0.35
+   },
+   "chimney": {
+    "x": 2.2,
+    "z": 2.6
+   },
+   "steps": {
+    "n": 2
+   },
+   "wall_material": "plaster"
+  },
+  {
+   "op": "site3d",
+   "camera": "cam",
+   "name": "house_b",
+   "at": [
+    -6,
+    56
+   ],
+   "rot": -18,
+   "w": 7,
+   "d": 5.5,
+   "h": 2.8,
+   "bays": {
+    "n": 3,
+    "door": 1
+   },
+   "roof": {
+    "pitch": 45,
+    "overhang": 0.3,
+    "material": "shingle"
+   },
+   "wall_material": "plaster",
+   "chimney": {
+    "x": -1.8,
+    "z": 2
+   }
+  },
+  {
+   "op": "site3d",
+   "camera": "cam",
+   "name": "house_c",
+   "at": [
+    28,
+    78
+   ],
+   "rot": 8,
+   "w": 10,
+   "d": 7,
+   "h": 3.5,
+   "bays": {
+    "n": 4,
+    "door": 1
+   },
+   "roof": {
+    "pitch": 40,
+    "overhang": 0.4
+   },
+   "wall_material": "plaster"
+  },
+  {
+   "op": "site3d",
+   "camera": "cam",
+   "name": "house_d",
+   "at": [
+    -60,
+    92
+   ],
+   "rot": 38,
+   "w": 8,
+   "d": 6,
+   "h": 3,
+   "bays": {
+    "n": 3,
+    "door": 1
+   },
+   "roof": {
+    "pitch": 44
+   },
+   "wall_material": "plaster"
+  },
+  {
+   "op": "site3d",
+   "camera": "cam",
+   "name": "house_e",
+   "at": [
+    -3,
+    128
+   ],
+   "rot": -10,
+   "w": 8,
+   "d": 6.5,
+   "h": 3.1,
+   "bays": {
+    "n": 3,
+    "door": 1
+   },
+   "roof": {
+    "pitch": 44
+   },
+   "wall_material": "plaster"
+  },
+  {
+   "op": "scatter3d",
+   "camera": "cam",
+   "name": "orchard",
+   "kind": "tree",
+   "species": {
+    "oak": 3,
+    "poplar": 1,
+    "birch": 1
+   },
+   "region": [
+    [
+     -130,
+     -8
+    ],
+    [
+     90,
+     -10
+    ],
+    [
+     170,
+     240
+    ],
+    [
+     -200,
+     250
+    ]
+   ],
+   "count": 42,
+   "spacing": 14,
+   "h": [
+    9,
+    16
+   ],
+   "avoid": [
+    "lane",
+    "house_a",
+    "house_b",
+    "house_c",
+    "house_d",
+    "house_e"
+   ],
+   "seed": 6
+  },
+  {
+   "op": "tree3d",
+   "camera": "cam",
+   "name": "nearoak",
+   "species": "oak",
+   "at": [
+    18,
+    6
+   ],
+   "h": 15,
+   "seed": 9
+  },
+  {
+   "op": "story3d",
+   "camera": "cam",
+   "name": "details",
+   "brief": "the village at harvest in autumn, home and warm",
+   "path": "lane",
+   "site": "house_b"
+  },
+  {
+   "op": "water3d",
+   "camera": "cam",
+   "name": "river",
+   "terrain": "land",
+   "level": -0.2,
+   "chop": 0.2,
+   "foam": 0.15,
+   "swell": [
+    0.3,
+    1.0
+   ],
+   "seed": 4
+  }
+ ]
+}

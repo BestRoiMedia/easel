@@ -1,0 +1,480 @@
+{
+ "id": "heads.constructed_head",
+ "versions": {
+  "1.0.0": {
+   "assessments": [],
+   "evaluations": [
+    {
+     "auto": "FAIL",
+     "body": "ad82061751e2cbba",
+     "cases": [
+      {
+       "auto": "FAIL",
+       "case": "teen_short_up",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/teen_short_up.png",
+       "sha": "df2a013f02789ef5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "elder_profile",
+       "gates": [
+        {
+         "detail": "GEOSException: UnsupportedOperationException: getX called on empty Point\n",
+         "gate": "engine_codes",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/elder_profile.png",
+       "sha": "c24b4cb1c894767a",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "curly_front_joy",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, NEAR_MISS, PALETTE_OFF, SILHOUETTE_CONTRAST, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/curly_front_joy.png",
+       "sha": "5a708b8014685c30",
+       "warnings": []
+      },
+      {
+       "auto": "FAIL",
+       "case": "bun_angry_threeq",
+       "gates": [
+        {
+         "detail": "engine FAIL codes: LINE_NO_HIERARCHY, PALETTE_OFF, SILHOUETTE_LOCAL",
+         "gate": "engine_codes",
+         "measured": {
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "HAIR_HELMET",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "FAIL"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/bun_angry_threeq.png",
+       "sha": "0b660b6e02583c72",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:14:37"
+    },
+    {
+     "auto": "PASS",
+     "body": "ad82061751e2cbba",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "teen_short_up",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/teen_short_up.png",
+       "sha": "df2a013f02789ef5",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "elder_profile",
+       "gates": [
+        {
+         "detail": "GEOSException: UnsupportedOperationException: getX called on empty Point\n",
+         "gate": "engine_codes",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/elder_profile.png",
+       "sha": "c24b4cb1c894767a",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "curly_front_joy",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "PALETTE_OFF",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/curly_front_joy.png",
+       "sha": "5a708b8014685c30",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "bun_angry_threeq",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "PALETTE_OFF",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "HAIR_HELMET",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/bun_angry_threeq.png",
+       "sha": "0b660b6e02583c72",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:17:18"
+    },
+    {
+     "auto": "PASS",
+     "body": "d37b149984a4c247",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "teen_short_up",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/teen_short_up.png",
+       "sha": "420e48bb26ff3c9f",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "elder_profile",
+       "gates": [
+        {
+         "detail": "GEOSException: UnsupportedOperationException: getX called on empty Point\n",
+         "gate": "engine_codes",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/elder_profile.png",
+       "sha": "ab0d40cab95df8c6",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "curly_front_joy",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/curly_front_joy.png",
+       "sha": "e19f9c1bbf4a51d4",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "bun_angry_threeq",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "HAIR_HELMET",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/bun_angry_threeq.png",
+       "sha": "2ae8833e27b5c6d1",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:19:17"
+    },
+    {
+     "auto": "PASS",
+     "body": "d37b149984a4c247",
+     "cases": [
+      {
+       "auto": "PASS",
+       "case": "teen_short_up",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "FILLS_UNCOVERED",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/teen_short_up.png",
+       "sha": "420e48bb26ff3c9f",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "elder_profile",
+       "gates": [
+        {
+         "detail": "GEOSException: UnsupportedOperationException: getX called on empty Point\n",
+         "gate": "engine_codes",
+         "measured": {},
+         "status": "UNMEASURED"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/elder_profile.png",
+       "sha": "ab0d40cab95df8c6",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "curly_front_joy",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_CONTRAST",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "CURVE_CIRCULAR",
+           "FILLS_SLIVER",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT",
+           "REPEAT",
+           "RHYTHM_CONTINUITY",
+           "VALUE_EXTREMES",
+           "VALUE_MASSES",
+           "VALUE_NARROW"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/curly_front_joy.png",
+       "sha": "e19f9c1bbf4a51d4",
+       "warnings": []
+      },
+      {
+       "auto": "PASS",
+       "case": "bun_angry_threeq",
+       "gates": [
+        {
+         "detail": "no construction FAIL codes",
+         "gate": "engine_codes",
+         "measured": {
+          "style_fails": [
+           "LINE_NO_HIERARCHY",
+           "NEAR_MISS",
+           "SILHOUETTE_LOCAL"
+          ],
+          "warns": [
+           "CROSS_HARSH",
+           "EDGE_RUN",
+           "FILLS_DOUBLE_OUTLINE",
+           "FILLS_SLIVER",
+           "HAIR_HELMET",
+           "HEAD_FAR_EYE_OUTSIDE",
+           "LIGHT_CROSS_FORM",
+           "LINE_LIGHT_SIDE",
+           "MATERIAL_FLAT"
+          ]
+         },
+         "status": "PASS"
+        }
+       ],
+       "png": "heads.constructed_head/eval/1.0.0/bun_angry_threeq.png",
+       "sha": "2ae8833e27b5c6d1",
+       "warnings": []
+      }
+     ],
+     "when": "2026-11-08T19:25:13"
+    }
+   ],
+   "failure_pairs": [
+    {
+     "bad": null,
+     "confirmed": null,
+     "good": null,
+     "id": "boat_collar_block",
+     "note": "seen in today's renders; judged by looking"
+    }
+   ],
+   "history": [],
+   "regressions": [
+    {
+     "body": "d37b149984a4c247",
+     "name": "default",
+     "params": {},
+     "png": "regress/1.0.0/default.png",
+     "sha": "be94ff354424cf87"
+    }
+   ],
+   "status": "experimental"
+  }
+ }
+}

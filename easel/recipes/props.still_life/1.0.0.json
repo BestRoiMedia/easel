@@ -1,0 +1,424 @@
+{
+ "id": "props.still_life",
+ "version": "1.0.0",
+ "domain": "props",
+ "title": "Tabletop still life from 3D props with a light",
+ "summary": "A table, placed props and a key light from one camera; each object is an editable prop3d with its real shadow.",
+ "canvas": {
+  "w": "=w",
+  "h": "=w*.75",
+  "ppu": 2,
+  "seed": 7
+ },
+ "derive": {},
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "w": {
+   "type": "number",
+   "default": 800,
+   "min": 360,
+   "max": 1600,
+   "source": "estimated",
+   "note": ""
+  },
+  "cam_height": {
+   "type": "number",
+   "default": 1.5,
+   "min": 0.9,
+   "max": 2.2,
+   "source": "estimated",
+   "note": "eye height in metres"
+  },
+  "backdrop": {
+   "type": "color",
+   "default": "#d9cdb4",
+   "source": "choice",
+   "note": ""
+  },
+  "cam_pitch": {
+   "type": "number",
+   "default": 15,
+   "min": 0,
+   "max": 30,
+   "source": "estimated",
+   "note": ""
+  },
+  "cam_x": {
+   "type": "number",
+   "default": 0,
+   "min": -1.2,
+   "max": 1.2,
+   "source": "estimated",
+   "note": "camera offset for a 2-point view"
+  },
+  "props": {
+   "type": "list",
+   "default": [
+    {
+     "type": "lantern",
+     "x": -0.25,
+     "z": -0.05
+    },
+    {
+     "type": "mug",
+     "x": 0.08,
+     "z": 0.1
+    },
+    {
+     "type": "vase",
+     "x": 0.42,
+     "z": -0.05
+    }
+   ],
+   "source": "choice",
+   "note": "placed on the table top"
+  },
+  "wood": {
+   "type": "color",
+   "default": "#9b6b3f",
+   "source": "choice",
+   "note": ""
+  },
+  "cream": {
+   "type": "color",
+   "default": "#e8dcc2",
+   "source": "choice",
+   "note": ""
+  },
+  "key_x": {
+   "type": "number",
+   "default": -0.48,
+   "min": -1,
+   "max": 1,
+   "source": "estimated",
+   "note": "light3d x"
+  },
+  "key_y": {
+   "type": "number",
+   "default": 0.74,
+   "min": 0.2,
+   "max": 1,
+   "source": "estimated",
+   "note": ""
+  },
+  "key_z": {
+   "type": "number",
+   "default": -0.46,
+   "min": -1,
+   "max": 0.5,
+   "source": "estimated",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Palette, camera and horizon",
+   "check": "horizon at eye height",
+   "ops": [
+    {
+     "op": "palette",
+     "colors": {
+      "ink": "#221b2a",
+      "wood": "=wood",
+      "cream": "=cream",
+      "glass": "#c9dde0",
+      "stone": "#8c8982",
+      "backdrop": "=backdrop"
+     }
+    },
+    {
+     "op": "layer",
+     "name": "backdrop",
+     "kind": "vector"
+    },
+    {
+     "op": "shape",
+     "layer": "backdrop",
+     "id": "{{p}}wall",
+     "shape": {
+      "type": "rect",
+      "xywh": [
+       0,
+       0,
+       "=w",
+       "=w*.75"
+      ]
+     },
+     "fill": "backdrop",
+     "line": null
+    },
+    {
+     "op": "camera3d",
+     "name": "cam",
+     "preset": "normal",
+     "eye": [
+      "=cam_x",
+      "=cam_height",
+      -1.5
+     ],
+     "fov": 44,
+     "pitch": "=-cam_pitch"
+    }
+   ]
+  },
+  {
+   "id": "table",
+   "title": "Table as a solid with a real top surface",
+   "check": "the table sits on its legs in perspective",
+   "ops": [
+    {
+     "op": "prop3d",
+     "camera": "cam",
+     "name": "tbl",
+     "type": "table",
+     "at": [
+      0,
+      0,
+      1.6
+     ],
+     "w": 1.4,
+     "d": 0.8,
+     "h": 0.74,
+     "light3d": [
+      "=key_x",
+      "=key_y",
+      "=key_z"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "props",
+   "title": "Props placed on the table top with contact shadows",
+   "check": "objects sit on the surface; shadows share one direction",
+   "ops": [
+    {
+     "$each": "props",
+     "as": "pr",
+     "do": [
+      {
+       "op": "prop3d",
+       "camera": "cam",
+       "name": "{{p}}p{{i}}",
+       "type": "=pr['type']",
+       "on": "tbl.top",
+       "at_on": [
+        "=pr['x']",
+        "=pr['z']"
+       ],
+       "light3d": [
+        "=key_x",
+        "=key_y",
+        "=key_z"
+       ],
+       "shadow": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "front",
+   "params": {
+    "cam_x": 0
+   }
+  },
+  {
+   "name": "from_left",
+   "params": {
+    "cam_x": -0.9
+   }
+  },
+  {
+   "name": "high",
+   "params": {
+    "cam_height": 2.0,
+    "cam_pitch": 20
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "key_left",
+   "params": {
+    "key_x": -0.48
+   }
+  },
+  {
+   "name": "key_right",
+   "params": {
+    "key_x": 0.55
+   }
+  },
+  {
+   "name": "overhead",
+   "params": {
+    "key_x": 0,
+    "key_y": 0.95,
+    "key_z": -0.1
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "palette",
+   "camera3d",
+   "prop3d"
+  ],
+  "templates": [
+   "templates/props.json"
+  ],
+  "recipes": []
+ },
+ "assumptions": [
+  "Small objects on a table; the table type gives the surface named tbl.top."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Horizon at preset normal = .59",
+    "source": "camera3d docs; DATA/layout (Fowler)",
+    "kind": "book"
+   },
+   {
+    "text": "Prop dimensions are template values",
+    "source": "templates/props.json",
+    "kind": "book"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "cam ranges",
+    "basis": "held-out renders"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Upper-left key by default",
+    "why": "the usual illustrator light"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "camera_up_blank",
+   "what": "A positive camera pitch aims above the table: the props are outside the canvas and nothing is drawn.",
+   "cause": "camera3d pitch sign: negative looks down.",
+   "correction": "cam_pitch is a positive look-down angle in this recipe; the recipe negates it for the camera.",
+   "evidence": [
+    "recipes/props.still_life/failures/camera_up_blank_bad.png"
+   ],
+   "bad": {
+    "cam_pitch": -15
+   },
+   "good": {
+    "cam_pitch": 15
+   },
+   "detector": {
+    "kind": "not_blank",
+    "min_share": 0.03
+   },
+   "note": "this is the blank render from the first draft of this recipe"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "two_mugs_vase",
+    "params": {
+     "props": [
+      {
+       "type": "mug",
+       "x": -0.3,
+       "z": 0.05
+      },
+      {
+       "type": "mug",
+       "x": -0.05,
+       "z": -0.1
+      },
+      {
+       "type": "vase",
+       "x": 0.3,
+       "z": 0.05
+      }
+     ],
+     "cam_x": 0.6,
+     "wood": "#6a4a2c"
+    }
+   },
+   {
+    "name": "lantern_high",
+    "params": {
+     "props": [
+      {
+       "type": "lantern",
+       "x": 0,
+       "z": 0
+      }
+     ],
+     "cam_height": 2.0,
+     "cam_pitch": 22
+    }
+   },
+   {
+    "name": "vase_row_warm",
+    "params": {
+     "props": [
+      {
+       "type": "vase",
+       "x": -0.4,
+       "z": 0
+      },
+      {
+       "type": "vase",
+       "x": 0,
+       "z": 0.1
+      },
+      {
+       "type": "vase",
+       "x": 0.4,
+       "z": 0
+      }
+     ],
+     "key_x": 0.6,
+     "key_y": 0.5,
+     "key_z": -0.6,
+     "wood": "#b8905a"
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes"
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {}
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

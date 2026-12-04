@@ -1,0 +1,467 @@
+{
+ "id": "environments.landscape",
+ "version": "1.0.0",
+ "domain": "environments",
+ "title": "Landscape with terrain, trees, sky on one camera",
+ "summary": "camera3d + terrain3d + tree3d + cloud3d in depth. Fast and reliable; reads as a clean storybook scene, not as painting.",
+ "canvas": {
+  "w": "=w",
+  "h": "=w*.62",
+  "ppu": 1.5,
+  "seed": 7
+ },
+ "derive": {},
+ "params": {
+  "prefix": {
+   "type": "string",
+   "default": "",
+   "source": "choice",
+   "note": ""
+  },
+  "w": {
+   "type": "number",
+   "default": 1000,
+   "min": 400,
+   "max": 1600,
+   "source": "estimated",
+   "note": ""
+  },
+  "season": {
+   "type": "enum",
+   "default": "summer",
+   "source": "book",
+   "note": "",
+   "values": [
+    "spring",
+    "summer",
+    "autumn",
+    "winter"
+   ]
+  },
+  "time": {
+   "type": "enum",
+   "default": "morning",
+   "source": "book",
+   "note": "",
+   "values": [
+    "morning",
+    "day",
+    "evening",
+    "night"
+   ]
+  },
+  "horizon": {
+   "type": "number",
+   "default": 0.62,
+   "min": 0.4,
+   "max": 0.75,
+   "source": "book",
+   "note": "horizon fraction: Fowler .59 normal"
+  },
+  "yaw": {
+   "type": "number",
+   "default": 3,
+   "min": -25,
+   "max": 25,
+   "source": "estimated",
+   "note": ""
+  },
+  "trees": {
+   "type": "int",
+   "default": 28,
+   "min": 0,
+   "max": 90,
+   "source": "choice",
+   "note": ""
+  },
+  "seed": {
+   "type": "int",
+   "default": 3,
+   "min": 0,
+   "max": 9999,
+   "source": "choice",
+   "note": ""
+  },
+  "sun_x": {
+   "type": "number",
+   "default": -0.6,
+   "min": -1,
+   "max": 1,
+   "source": "choice",
+   "note": ""
+  },
+  "hill_h": {
+   "type": "number",
+   "default": 9,
+   "min": 2,
+   "max": 24,
+   "source": "estimated",
+   "note": ""
+  },
+  "has_path": {
+   "type": "bool",
+   "default": true,
+   "source": "choice",
+   "note": ""
+  }
+ },
+ "stages": [
+  {
+   "id": "setup",
+   "title": "Camera, environment and sky",
+   "check": "horizon placed; sky and season agree",
+   "ops": [
+    {
+     "op": "camera3d",
+     "name": "cam",
+     "eye": [
+      0,
+      1.7,
+      -3
+     ],
+     "yaw": "=yaw",
+     "fov": 52,
+     "horizon_frac": "=horizon"
+    },
+    {
+     "op": "land_env",
+     "camera": "cam",
+     "time": "=time",
+     "season": "=season",
+     "sun": [
+      "=sun_x",
+      0.4,
+      -0.6
+     ]
+    },
+    {
+     "op": "sky3d",
+     "camera": "cam"
+    }
+   ]
+  },
+  {
+   "id": "terrain",
+   "title": "Terrain, hills and path in depth",
+   "check": "depth order: far ridges pale, near land strong",
+   "ops": [
+    {
+     "op": "terrain3d",
+     "camera": "cam",
+     "name": "land",
+     "seed": "=seed",
+     "base": 0,
+     "eye_clear": 1.65,
+     "hills": [
+      {
+       "at": [
+        -26,
+        60
+       ],
+       "h": "=hill_h",
+       "r": [
+        24,
+        60
+       ],
+       "rot": 10
+      },
+      {
+       "at": [
+        32,
+        70
+       ],
+       "h": "=hill_h*.7",
+       "r": [
+        20,
+        70
+       ]
+      },
+      {
+       "at": [
+        10,
+        140
+       ],
+       "h": "=hill_h*1.6",
+       "r": [
+        90,
+        40
+       ]
+      }
+     ],
+     "noise": [
+      {
+       "amp": 0.5,
+       "wl": 13
+      }
+     ],
+     "tufts": 0
+    },
+    {
+     "$if": "has_path",
+     "then": [
+      {
+       "op": "path3d",
+       "camera": "cam",
+       "name": "trail",
+       "points": [
+        [
+         0.4,
+         -1
+        ],
+        [
+         1.6,
+         6
+        ],
+        [
+         -0.8,
+         15
+        ],
+        [
+         2.4,
+         26
+        ],
+        [
+         -1.8,
+         44
+        ],
+        [
+         3.2,
+         64
+        ],
+        [
+         0.6,
+         96
+        ],
+        [
+         4,
+         140
+        ]
+       ],
+       "w": 2.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trees",
+   "title": "Trees scattered in depth, a hero tree",
+   "check": "trees shrink and pale with distance; none on the path",
+   "ops": [
+    {
+     "op": "scatter3d",
+     "camera": "cam",
+     "name": "wood",
+     "kind": "tree",
+     "species": {
+      "pine": 5,
+      "birch": 2,
+      "oak": 2
+     },
+     "region": [
+      [
+       -60,
+       16
+      ],
+      [
+       60,
+       16
+      ],
+      [
+       80,
+       220
+      ],
+      [
+       -80,
+       220
+      ]
+     ],
+     "count": "=trees",
+     "spacing": 7.5,
+     "h": [
+      11,
+      20
+     ],
+     "avoid": "=['trail'] if has_path else []",
+     "cluster": 0.3,
+     "seed": "=seed"
+    },
+    {
+     "op": "tree3d",
+     "camera": "cam",
+     "name": "oak1",
+     "species": "oak",
+     "at": [
+      -13,
+      21
+     ],
+     "h": 20,
+     "seed": 5
+    }
+   ]
+  }
+ ],
+ "views": [
+  {
+   "name": "default",
+   "params": {
+    "yaw": 3
+   }
+  },
+  {
+   "name": "turned",
+   "params": {
+    "yaw": -18
+   }
+  },
+  {
+   "name": "high_horizon",
+   "params": {
+    "horizon": 0.72
+   }
+  }
+ ],
+ "lights": [
+  {
+   "name": "morning",
+   "params": {
+    "time": "morning",
+    "sun_x": -0.6
+   }
+  },
+  {
+   "name": "evening",
+   "params": {
+    "time": "evening",
+    "sun_x": 0.7
+   }
+  },
+  {
+   "name": "winter_day",
+   "params": {
+    "time": "day",
+    "season": "winter"
+   }
+  }
+ ],
+ "depends": {
+  "ops": [
+   "camera3d",
+   "land_env",
+   "sky3d",
+   "terrain3d",
+   "path3d",
+   "scatter3d",
+   "tree3d"
+  ],
+  "templates": [],
+  "recipes": []
+ },
+ "assumptions": [
+  "Open country with a path; for coasts and cliffs use cliff3d and the examples/landscape scenes."
+ ],
+ "knowledge": {
+  "facts": [
+   {
+    "text": "Aerial perspective and depth bands are computed by the landscape module",
+    "source": "landscape.py; test_landscape",
+    "kind": "code"
+   }
+  ],
+  "estimates": [
+   {
+    "text": "Tree counts 0-90",
+    "basis": "render time and depth readability"
+   }
+  ],
+  "choices": [
+   {
+    "text": "Pine-birch-oak mix",
+    "why": "silhouette variety"
+   }
+  ]
+ },
+ "failures": [
+  {
+   "id": "flat_bands",
+   "what": "Hills repeat as parallel bands with no focal area.",
+   "cause": "Hills evenly spaced.",
+   "correction": "Use an offset hill and a hero tree with a path leading into the scene.",
+   "evidence": [
+    "recipes/environments.landscape/failures/flat_bands_bad.png"
+   ],
+   "bad": {
+    "trees": 0,
+    "has_path": false
+   },
+   "good": {
+    "trees": 28,
+    "has_path": true
+   },
+   "detector": null,
+   "note": "judged by eye"
+  }
+ ],
+ "evaluation": {
+  "built_from": [
+   {
+    "name": "default",
+    "params": {}
+   }
+  ],
+  "held_out": [
+   {
+    "name": "winter_sparse",
+    "params": {
+     "season": "winter",
+     "time": "day",
+     "trees": 12,
+     "hill_h": 14,
+     "seed": 11
+    }
+   },
+   {
+    "name": "evening_wide",
+    "params": {
+     "time": "evening",
+     "season": "autumn",
+     "trees": 40,
+     "sun_x": 0.7,
+     "yaw": -12,
+     "seed": 42
+    }
+   },
+   {
+    "name": "high_horizon_spring",
+    "params": {
+     "horizon": 0.72,
+     "season": "spring",
+     "time": "morning",
+     "hill_h": 6,
+     "trees": 18,
+     "seed": 7
+    }
+   }
+  ],
+  "gates": [
+   {
+    "kind": "engine_codes"
+   }
+  ]
+ },
+ "regressions": [
+  {
+   "name": "default",
+   "params": {
+    "trees": 8
+   }
+  }
+ ],
+ "changelog": [
+  {
+   "version": "1.0.0",
+   "when": "2026-11-08",
+   "note": "First version."
+  }
+ ]
+}

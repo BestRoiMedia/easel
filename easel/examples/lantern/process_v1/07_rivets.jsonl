@@ -1,0 +1,4 @@
+{"op":"shade","source":"flats","mode":"cel","amount":0.28,"regions":["front"],"id":"front_shade","label":"front_shade_v2"}
+{"op":"layer","name":"rivets","kind":"vector","above":"ink"}
+{"op":"shape","layer":"rivets","id":"rivet_l","shape":{"type":"ellipse","c":[101.6,104.2],"r":2.6},"fill":"brass","shade":{"cel":0.35,"highlight":"spec","hl_size":0.4},"line":"detail"}
+{"op":"shape","layer":"rivets","id":"rivet_r","shape":{"type":"ellipse","c":[138.4,104.2],"r":2.6},"fill":"brass","shade":{"cel":0.35,"highlight":"spec","hl_size":0.4},"line":"detail"}

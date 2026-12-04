@@ -1,0 +1,65 @@
+{
+ "easel_brief": 1,
+ "title": "The ghost at the window",
+ "request": "A ghost looking in through an arched window at night, one candle on the sill. Scary, but quietly: it has been standing there a while.",
+ "subjects": [
+  {
+   "id": "ghost", "entity": "ghost", "kind": "spirit", "name": "the watcher",
+   "description": "pale full-length apparition, shoulders still legible, the body narrowing to a tail",
+   "identifying_features": ["two dark oval eyes and a small dark oval mouth", "a form that dissolves toward its lower end", "the window bars pass in front of it"],
+   "personality": ["patient", "eerie", "lost"],
+   "action": "standing motionless outside the glass",
+   "expression": {"value": "empty, mouth a little open", "origin": "ai", "binding": "choice"},
+   "gaze": "straight in at the room",
+   "focal": ["eyes"]
+  },
+  {
+   "id": "candle", "entity": "candle", "kind": "object", "name": "candle",
+   "description": "a single pale candle burning on the inside sill",
+   "identifying_features": ["low steady flame"],
+   "action": {"value": "burning, nearly still", "origin": "ai", "binding": "choice"},
+   "focal": ["flame"]
+  }
+ ],
+ "story": {
+  "moment": "nobody in the room has noticed yet",
+  "central_character": "ghost"
+ },
+ "mood": "fear",
+ "environment": {
+  "place": "the inside of a dark room looking out through a tall arched window at a night garden",
+  "time_of_day": "night", "season": {"value": "winter", "origin": "ai", "binding": "choice"},
+  "atmosphere": {"value": "still, cold glass, a slight haze outside", "origin": "ai", "binding": "choice"},
+  "weather": {"value": "fog", "origin": "ai", "binding": "choice", "why": "swallows the ghost's lower edge", "explore": ["clear"]}
+ },
+ "camera": {
+  "height": "eye", "angle": "eye_level", "viewpoint": "frontal", "shot": "LS",
+  "framing": {"value": "the whole window, centred on purpose: the arch is the frame", "origin": "ai", "binding": "choice"}
+ },
+ "output": {"w": 480, "h": 560, "ppu": 2.0, "target_px": 960, "use": "game room dressing", "formats": ["png"]},
+ "lighting": {
+  "key": "the candle flame, low on the right", "direction": {"value": "low right, inside the room", "origin": "ai", "binding": "choice"},
+  "quality": "soft", "temperature": "warm",
+  "intent": {"value": "the only warmth is the candle. The ghost carries its own cold light; the two never mix", "origin": "ai", "binding": "choice"}
+ },
+ "colour": {
+  "intent": "blue-gray cold outside, near-black violet room, one small orange flame",
+  "saturation": "restrained",
+  "key_colours": ["cold slate blue", "bone white", "flame orange"], "avoid": ["green", "any saturated colour other than the flame"]
+ },
+ "treatment": {
+  "idiom": "horror_ink",
+  "realism": {"value": 0.4, "origin": "ai", "binding": "choice"}, "exaggeration": {"value": 0.5, "origin": "ai", "binding": "choice"}, "simplification": {"value": 0.65, "origin": "ai", "binding": "choice"}
+ },
+ "requirements": [
+  {"text": "window bars pass in front of the ghost", "entity": "ghost", "attr": "occlusion", "source": "Mitch, lighting placement rule"},
+  {"text": "candle has a real flame on the sill and a glow that falls on it", "entity": "candle", "attr": "flame", "source": "CLAUDE.md lighting placement rule"}
+ ],
+ "prohibitions": [
+  {"text": "do not put a closed outline around the ghost", "entity": "ghost", "attrs": ["line.outline"], "match": ["outline"], "source": "request: quiet, dissolving form"},
+  {"text": "no gore", "match": ["blood", "gore"], "source": "request: quietly scary"}
+ ],
+ "goals": {"mood": 5, "readability": 3, "detail": 1},
+ "goals_origin": "given",
+ "corrections": []
+}

@@ -1,0 +1,106 @@
+{
+ "updates": [
+  {
+   "section": 41,
+   "text": "Native `.easel` documents.",
+   "status": "done",
+   "evidence": "package copies the whole document (history, branches) and it opens from a new location, tests/test_package.py 184/184"
+  },
+  {
+   "section": 41,
+   "text": "Replayable operation exports.",
+   "status": "done",
+   "evidence": "package ops file carries a #!easel-canvas header with engine_level; `export ops` too; rebuilt from ops in a fresh location with 0 differing pixels"
+  },
+  {
+   "section": 41,
+   "text": "Original curves and semantic entities.",
+   "status": "partial",
+   "evidence": "extension point only: export.register_sidecar + set_item_markup, built-in sidecars pick up item['curve'] and st.entities; tested with planted data, no real curves yet (phases 3, 6)"
+  },
+  {
+   "section": 41,
+   "text": "Layered raster and vector exports.",
+   "status": "partial",
+   "evidence": "PSD and SVG read back against the artwork; group opacity/blend still lost in the stack, named per document in limitations"
+  },
+  {
+   "section": 41,
+   "text": "PNG, TIFF, JPEG, SVG, PSD, and PDF where appropriate.",
+   "status": "done",
+   "evidence": "export.deliver; every format read back on poker, a transparent group doc, a timeline doc, lantern, kai; PDF is a raster page"
+  },
+  {
+   "section": 41,
+   "text": "Documented export limitations.",
+   "status": "done",
+   "evidence": "limitations list per format plus per document in each result and in manifest.json"
+  },
+  {
+   "section": 41,
+   "text": "Color-profile preservation.",
+   "status": "done",
+   "evidence": "sRGB ICC embedded in PNG, TIFF, JPEG, PDF, PSD and checked on read-back; SVG is sRGB by definition; easel has only the sRGB working space"
+  },
+  {
+   "section": 41,
+   "text": "High-quality antialiasing.",
+   "status": "done",
+   "evidence": "--aa N supersamples vector layers only; aa_report compares against a 4x render (kai p99 19, lantern p99 26 levels of 255); planted hard edges flagged"
+  },
+  {
+   "section": 41,
+   "text": "Transparent-edge verification.",
+   "status": "done",
+   "evidence": "edge_report on 4 backgrounds, run on the written file; planted white halo and dark fringe caught; 8x crops on black and white read by eye"
+  },
+  {
+   "section": 41,
+   "text": "Appropriate output sizing and print controls.",
+   "status": "partial",
+   "evidence": "--dpi and --print-size honoured and read back in all formats, size previews; no bleed or trim marks"
+  },
+  {
+   "section": 41,
+   "text": "A complete portable working-file package.",
+   "status": "done",
+   "evidence": "easel.py package DOC --out DIR; 6 documents rebuilt from a copied package in a fresh path, original resource hidden, 0 differing pixels"
+  },
+  {
+   "section": 41,
+   "text": "Readback verification that exported files match the intended result.",
+   "status": "done",
+   "evidence": "verify_export per format: bit-exact PNG/TIFF/PDF samples/PSD merged, tolerance for JPEG, resvg for SVG, poppler for the PDF page; 9 planted defects caught"
+  },
+  {
+   "section": 40,
+   "text": "Portable documents and relative resource paths.",
+   "status": "partial",
+   "evidence": "packaged documents resolve bundled files through resources.json from any location; documents that were never packaged still use Games-root paths"
+  },
+  {
+   "section": 40,
+   "text": "Bundled palettes, brushes, references, and recipes.",
+   "status": "done",
+   "evidence": "package resources/ (palettes.json, brushes.json, recipes/) and NAME.easel/resources/"
+  },
+  {
+   "section": 40,
+   "text": "Clear missing-resource and unsupported-feature diagnostics.",
+   "status": "partial",
+   "evidence": "package names the op and path (RESOURCE_MISSING, RESOURCE_REFUSED); the op itself still raises a plain file error outside packaging"
+  },
+  {
+   "section": 40,
+   "text": "Reproducible final rendering.",
+   "status": "partial",
+   "evidence": "package bundles the engine and pins library versions; hash match in a fresh location on this machine, no second machine tried"
+  },
+  {
+   "section": 28,
+   "text": "Working and output color profiles.",
+   "status": "partial",
+   "evidence": "output tagged sRGB and read back; no other working space or conversion"
+  }
+ ]
+}

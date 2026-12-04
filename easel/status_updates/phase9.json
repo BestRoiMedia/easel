@@ -1,0 +1,64 @@
+{
+"updates": [
+{
+"section": 18,
+"text": "Gravity, tension, compression, contact, and support.",
+"status": "partial",
+"evidence": "drapery.py: every fold carries cause {type: gravity|tension|compression|contact|support, by} and supports; seated skirts rest on thigh tops (contact), bridge between thighs (support), fall off the knees (gravity); tests every_fold_has_a_cause_family_and_support on stand/seated/walk. Amounts are estimated; contact is coarse (no chair geometry, no wind)."
+},
+{
+"section": 18,
+"text": "Fold families represented as editable structures.",
+"status": "done",
+"evidence": "Fold dicts (id, family, rank, tube, spine, width, depth, cause, support) editable via drape.edits/add/families; test one_fold_edited + others_unchanged_after_edit; families pipe, zigzag, spiral, half_lock, diaper, inert, pull, gather, pleat (every_family_produced)."
+},
+{
+"section": 18,
+"text": "Cloth behavior appropriate to material.",
+"status": "partial",
+"evidence": "templates/folds.json cloth table for silk, sheer, cotton, linen, twill, knit, wool, leather, stiff, metal (book rows cited, numeric values estimated); test six_materials_resolve, silk_many_narrow_wool_few_wide, materials_differ_pairwise. Close-ups read for silk, linen, cotton, wool, leather. Knit reviewed only through numbers."
+},
+{
+"section": 18,
+"text": "Fold direction tied to the underlying form.",
+"status": "partial",
+"evidence": "pipes hang from a support (DRAPE_UNSUPPORTED direction check); half-locks on the concave side from the actual joint direction, skipped where the concave side faces away from the viewer; pull lines stop at form peaks and run 5-30 deg off axis (DRAPE_PULL_ANGLE/PEAK); reviewed on dress, skirt, coat, trousers close-ups. Ring tube limits at sharp bends remain."
+},
+{
+"section": 18,
+"text": "Large, medium, and small fold hierarchy.",
+"status": "done",
+"evidence": "rank large/medium/small; large and medium displace the surface (RANK_DEPTH), small drawn only; test large_lines_longest, large_folds_widest, DRAPE_HIERARCHY check per tube."
+},
+{
+"section": 18,
+"text": "Simplification appropriate to the style.",
+"status": "done",
+"evidence": "drape.style graphic/anime/painted (templates/folds.json drapery_styles) and density; survival depends only on the fold id so densities nest (three_densities_nest), graphic_style_only_large; one cotton dress rendered at graphic, anime and painted and the three read side by side."
+},
+{
+"section": 18,
+"text": "Thickness at hems and folded edges.",
+"status": "partial",
+"evidence": "{g}_drape_hem band of constant width from material thickness, stitch line for sewn cloth, thickness tick where a thick fold ends; tests hem_band_consistent, hem_thicker_for_wool, DRAPE_HEM_THICK. Folded cuff/lapel edges are not thickened beyond the existing bands."
+},
+{
+"section": 18,
+"text": "Highlights and shadows attached to folds.",
+"status": "done",
+"evidence": "per-fold shadow and crest ribbons in surface coordinates; tests shadow_follows_one_fold_edit, highlight_follows_one_fold_edit; {g}_drape_ridges holds ridge centre lines in the shape materials._fold_lines reads, but no material_pass has been run on it yet."
+},
+{
+"section": 18,
+"text": "Checks for unsupported folds and incompatible crossings.",
+"status": "done",
+"evidence": "checks/drapery.py: DRAPE_UNSUPPORTED, DRAPE_CROSSING, DRAPE_SIDE, DRAPE_COUNT, DRAPE_PULL_ANGLE, DRAPE_PULL_PEAK, DRAPE_STALE, DRAPE_HEM_FLAT, DRAPE_HEM_THICK, DRAPE_HIERARCHY, DRAPE_FLAT_PATCH, DRAPE_ESCAPE; planted unsupported, upward-pipe, orphan, crossing, convex-side, stale and flat hem found in tests/test_drapery.py; no FAIL on stand, bend, walk, seated."
+},
+{
+"section": 18,
+"text": "Local recalculation after pose or garment-fit edits.",
+"status": "partial",
+"evidence": "fold ids and random draws depend only on (seed, tube, family, index), each fold's sig on its spine and the rings under it; depend.update on the figure re-runs the garment and drapery ops and only sleeve_r folds change sig, skirt shadow pieces are identical (only_arm_folds_recomputed, skirt_shapes_untouched_by_elbow_edit). The op re-runs whole; the result is local, not the work."
+}
+]
+}
